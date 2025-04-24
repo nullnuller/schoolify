@@ -120,14 +120,64 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         console.log(`Filtered down to ${filteredSchools.length} schools.`);
+
+        // Update table, charts, and stats with filtered data
         displaySchoolTable(filteredSchools, 'Filtered Results');
-        // Optionally, update charts and stats based on filtered data too
-        // displayTrendCharts(extractTrendData(filteredSchools), 'Filtered Results');
-        // displayStatistics(calculateStatistics(filteredSchools), 'Filtered Results');
-        chartsContainer.innerHTML = '<p>Charts based on filtered data not implemented yet.</p>';
-        statsContainer.innerHTML = '<p>Statistics based on filtered data not implemented yet.</p>';
+
+        // Extract data for charts and stats from filtered results
+        const filteredTrendData = extractTrendData(filteredSchools);
+        const filteredStatistics = calculateStatistics(filteredSchools);
+
+        displayTrendCharts(filteredTrendData, 'Filtered Results');
+        displayStatistics(filteredStatistics, 'Filtered Results');
     }
 
+    // --- Data Extraction for Charts/Stats ---
+    function extractTrendData(schools) {
+        // Placeholder: Actual trend analysis requires historical data not present
+        // For now, let's categorize by rank ranges or return empty
+        console.log("Trend data extraction based on current data structure is limited.");
+        // Example: Count schools in rank bands
+        const rankBands = {
+            'Top 100': schools.filter(s => s.Rank <= 100).length,
+            '101-200': schools.filter(s => s.Rank > 100 && s.Rank <= 200).length,
+            '201+': schools.filter(s => s.Rank > 200).length,
+            'Unranked': schools.filter(s => !s.Rank).length
+        };
+        // This structure might not fit the current chart function perfectly, adjust as needed
+        // Returning empty for now to avoid breaking existing chart logic
+        return { rising: [], falling: [], rankBands: rankBands }; // Modified structure
+    }
+
+    function calculateStatistics(schools) {
+        if (!schools || schools.length === 0) {
+            return { total: 0, types: {}, avgScore: 'N/A' };
+        }
+
+        const stats = {
+            total: schools.length,
+            types: {},
+            totalScore: 0,
+            schoolsWithScore: 0
+        };
+
+        schools.forEach(school => {
+            const type = school.Type || 'Unknown';
+            stats.types[type] = (stats.types[type] || 0) + 1;
+
+            const score = parseFloat(school['VCE Median Study Score']);
+            if (!isNaN(score)) {
+                stats.totalScore += score;
+                stats.schoolsWithScore++;
+            }
+        });
+
+        stats.avgScore = stats.schoolsWithScore > 0
+            ? (stats.totalScore / stats.schoolsWithScore).toFixed(2)
+            : 'N/A';
+
+        return stats;
+    }
 
     // --- Display Functions --- 
     function displaySchoolTable(schools, titleSuffix) { // Changed 'location' to 'titleSuffix'
@@ -193,81 +243,92 @@ document.addEventListener('DOMContentLoaded', () => {
         schoolTableContainer.innerHTML = tableHTML;
     }
 
-    // Keep existing displayTrendCharts and displayStatistics functions for now
-    // They operate on the initially loaded data unless explicitly updated by handleFilter
-    // TODO: Update extractTrendData and calculateStatistics for the final data structure
+    // They are now called by handleFilter with filtered data.
 
-    let rankChart = null; // Store chart instance
+    let rankChart = null; // Store chart instance for rank distribution
+    let typeChart = null; // Store chart instance for type distribution
 
-    function displayTrendCharts(trendData, titleSuffix) { // Changed 'location' to 'titleSuffix'
-        chartsContainer.innerHTML = ''; // Clear previous
-        // Note: Trend data extraction needs update for final data structure
-        if (!trendData || trendData.rising.length === 0 && trendData.falling.length === 0) {
-            chartsContainer.innerHTML = '<p>Trend data calculation needs update for the final dataset.</p>';
+    // --- Display Ranking Trend/Distribution Chart --- 
+    function displayTrendCharts(trendData, titleSuffix) {
+        chartsContainer.innerHTML = ''; // Clear previous charts
+
+        // Use rankBands data from extractTrendData
+        if (!trendData || !trendData.rankBands || Object.keys(trendData.rankBands).reduce((acc, key) => acc + trendData.rankBands[key], 0) === 0) {
+            chartsContainer.innerHTML = `<p>No schools match the criteria for rank distribution (${titleSuffix}).</p>`;
             return;
         }
 
-        chartsContainer.innerHTML = `<h4>Ranking Trends (${titleSuffix}) - Placeholder</h4>`; // Updated title
-
-        // Create canvas for the chart
         const canvas = document.createElement('canvas');
-        canvas.id = 'rankTrendChart';
-        canvas.height = 150; // Adjust height as needed
+        canvas.id = 'rankDistributionChart';
         chartsContainer.appendChild(canvas);
-
         const ctx = canvas.getContext('2d');
 
-        // Destroy previous chart instance if it exists
+        const labels = Object.keys(trendData.rankBands);
+        const data = Object.values(trendData.rankBands);
+
         if (rankChart) {
-            rankChart.destroy();
+            rankChart.destroy(); // Destroy previous chart instance if exists
         }
 
-        // Combine rising and falling for dataset
-        const schoolsToShow = [...trendData.rising.slice(0, 3), ...trendData.falling.slice(0, 3)]; // Show top 3 of each
-        const datasets = schoolsToShow.map((school, index) => ({
-            label: school.name,
-            data: school.rank_history,
-            borderColor: getRandomColor(index),
-            tension: 0.1,
-            fill: false
-        }));
-
-        const labels = ['2019', '2020', '2021', '2022', '2023']; // Assuming 5 years of data
-
         rankChart = new Chart(ctx, {
-            type: 'line',
+            type: 'bar',
             data: {
                 labels: labels,
-                datasets: datasets
+                datasets: [{
+                    label: 'Number of Schools',
+                    data: data,
+                    backgroundColor: [
+                        'rgba(54, 162, 235, 0.6)', // Blue
+                        'rgba(255, 206, 86, 0.6)', // Yellow
+                        'rgba(75, 192, 192, 0.6)', // Teal
+                        'rgba(153, 102, 255, 0.6)' // Purple
+                    ],
+                    borderColor: [
+                        'rgba(54, 162, 235, 1)',
+                        'rgba(255, 206, 86, 1)',
+                        'rgba(75, 192, 192, 1)',
+                        'rgba(153, 102, 255, 1)'
+                    ],
+                    borderWidth: 1
+                }]
             },
             options: {
                 responsive: true,
                 maintainAspectRatio: false,
                 plugins: {
-                    legend: { position: 'top' },
                     title: {
                         display: true,
-                        text: 'Highest Rising/Falling School Rankings'
+                        text: `School Rank Distribution (${titleSuffix})`,
+                        font: { size: 16 }
+                    },
+                    legend: {
+                        display: false // Hide legend as labels are clear
                     }
                 },
                 scales: {
                     y: {
-                        reverse: true, // Lower rank number is better
+                        beginAtZero: true,
                         title: {
                             display: true,
-                            text: 'Rank'
+                            text: 'Number of Schools'
+                        }
+                    },
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Rank Band'
                         }
                     }
                 }
             }
         });
-
     }
 
-    function displayStatistics(stats, titleSuffix) { // Changed 'location' to 'titleSuffix'
-        statsContainer.innerHTML = ''; // Clear previous
-        // Note: Statistics calculation needs update for final data structure
-        if (!stats) {
+    // --- Display Statistics and Type Distribution Chart --- 
+    function displayStatistics(statistics, titleSuffix) {
+        statsContainer.innerHTML = ''; // Clear previous stats
+
+        if (!statistics || statistics.total === 0) {
             statsContainer.innerHTML = '<p>Statistics calculation needs update for the final dataset.</p>';
             return;
         }

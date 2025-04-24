@@ -19,13 +19,19 @@ This file tracks the tasks for the Schoolify project.
 ## Feature Development
 
 - [x] Develop search functionality (by name, rank, suburb, type)
-- [x] Develop filtering options
+- [x] Develop filtering options (UI and basic logic)
+- [x] Implement filtering updates for table, charts, and stats
 - [ ] Develop sorting options
-- [ ] Implement data visualization (e.g., map integration, charts)
+- [x] Implement data visualization (basic charts for rank/type distribution)
+
+## UI/UX Improvements
+
+- [x] Enhance visual appearance with updated CSS
+- [x] Improve layout and responsiveness
 
 ## Documentation & Maintenance
 
 - [ ] Update `README.md` with project details and usage instructions
-- [ ] Maintain `CHANGELOG.md` with significant changes
+- [x] Maintain `CHANGELOG.md` with significant changes
 - [ ] Add comments to code
 - [ ] Write unit tests
