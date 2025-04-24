@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schoolify - Victorian School Insights</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Schoolify Dashboard</h1>
+    </header>
+    <main>
+        <section id="search-section">
+            <label for="location-input">Enter Suburb or Postcode:</label>
+            <input type="text" id="location-input" placeholder="e.g., Craigieburn or 3064">
+            <button id="search-button">Search Schools</button>
+            <div id="filter-section">
+                <label for="rank-min">Min Rank:</label>
+                <input type="number" id="rank-min" placeholder="e.g., 1">
+                <label for="rank-max">Max Rank:</label>
+                <input type="number" id="rank-max" placeholder="e.g., 100">
+                <label for="suburb-filter">Suburb:</label>
+                <input type="text" id="suburb-filter" placeholder="e.g., Carlton">
+                <label for="type-filter">School Type:</label>
+                <select id="type-filter">
+                    <option value="">All</option>
+                    <option value="Public">Public</option>
+                    <option value="Private">Private</option>
+                    <option value="Catholic">Catholic</option>
+                    <option value="Other">Other</option>
+                </select>
+                <button id="filter-button">Apply Filters</button>
+            </div>
+        </section>
+        <section id="results-section">
+            <h2>Top Schools Near You</h2>
+            <div id="school-table-container">
+                <!-- School table will be generated here -->
+            </div>
+            <h2>Ranking Trends</h2>
+            <div id="charts-container">
+                <!-- Trend charts will be generated here -->
+            </div>
+            <h2>School Statistics</h2>
+            <div id="stats-container">
+                <!-- Statistics will be shown here -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Schoolify</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

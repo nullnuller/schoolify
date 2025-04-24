@@ -1,0 +1,1478 @@
+{
+    "schools": [
+        {
+            "id": "BE-1-MelbourneH",
+            "rank": 1,
+            "name": "Melbourne High School",
+            "suburb": "3141",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                1
+            ]
+        },
+        {
+            "id": "BE-2-Mac.Robert",
+            "rank": 2,
+            "name": "Mac.Robertson Girls' High School",
+            "suburb": "3004",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                2
+            ]
+        },
+        {
+            "id": "BE-3-NossalHigh",
+            "rank": 3,
+            "name": "Nossal High School,Berwick,VIC,3806",
+            "suburb": "3806",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                3
+            ]
+        },
+        {
+            "id": "BE-4-SuzanneCor",
+            "rank": 4,
+            "name": "Suzanne Cory High School,Werribee,VIC,3030",
+            "suburb": "3030",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                4
+            ]
+        },
+        {
+            "id": "BE-5-Presbyteri",
+            "rank": 5,
+            "name": "Presbyterian Ladies' College,Burwood,VIC,3125",
+            "suburb": "3125",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                5
+            ]
+        },
+        {
+            "id": "BE-6-FintonaGir",
+            "rank": 6,
+            "name": "Fintona Girls' School,Balwyn,VIC,3103",
+            "suburb": "3103",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                6
+            ]
+        },
+        {
+            "id": "BE-7-BallaratCl",
+            "rank": 7,
+            "name": "Ballarat Clarendon College,Ballarat,VIC,3350",
+            "suburb": "3350",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                7
+            ]
+        },
+        {
+            "id": "BE-8-Huntingtow",
+            "rank": 8,
+            "name": "Huntingtower School,Mount Waverley,VIC,3149",
+            "suburb": "3149",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                8
+            ]
+        },
+        {
+            "id": "BE-9-Camberwell",
+            "rank": 9,
+            "name": "Camberwell Grammar School,Canterbury,VIC,3126",
+            "suburb": "3126",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                9
+            ]
+        },
+        {
+            "id": "BE-10-Haileybury",
+            "rank": 10,
+            "name": "Haileybury College",
+            "suburb": "3173",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                10
+            ]
+        },
+        {
+            "id": "BE-11-Lighthouse",
+            "rank": 11,
+            "name": "Lighthouse Christian College,Cranbourne,VIC,3977",
+            "suburb": "3977",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                11
+            ]
+        },
+        {
+            "id": "BE-12-StAndrewsC",
+            "rank": 12,
+            "name": "St Andrews Christian College,Wantirna South,VIC,3152",
+            "suburb": "3152",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                12
+            ]
+        },
+        {
+            "id": "BE-13-Camberwell",
+            "rank": 13,
+            "name": "Camberwell Girls Grammar School,Canterbury,VIC,3126",
+            "suburb": "3126",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                13
+            ]
+        },
+        {
+            "id": "BE-14-MelbourneG",
+            "rank": 14,
+            "name": "Melbourne Grammar School",
+            "suburb": "3004",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                14
+            ]
+        },
+        {
+            "id": "BE-15-KorowaAngl",
+            "rank": 15,
+            "name": "Korowa Anglican Girls' School,Glen Iris,VIC,3146",
+            "suburb": "3146",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                15
+            ]
+        },
+        {
+            "id": "BE-16-ScotchColl",
+            "rank": 16,
+            "name": "Scotch College,Hawthorn,VIC,3122",
+            "suburb": "3122",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                16
+            ]
+        },
+        {
+            "id": "BE-17-HarkawayHi",
+            "rank": 17,
+            "name": "Harkaway Hills College",
+            "suburb": "3804",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                17
+            ]
+        },
+        {
+            "id": "BE-18-TheKnoxSch",
+            "rank": 18,
+            "name": "The Knox School,Wantirna South,VIC,3152",
+            "suburb": "3152",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                18
+            ]
+        },
+        {
+            "id": "BE-19-LauristonG",
+            "rank": 19,
+            "name": "Lauriston Girls' School,Armadale,VIC,3143",
+            "suburb": "3143",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                19
+            ]
+        },
+        {
+            "id": "BE-20-StMargaret",
+            "rank": 20,
+            "name": "St Margaret's School,Berwick,VIC,3806",
+            "suburb": "3806",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                20
+            ]
+        },
+        {
+            "id": "BE-21-MethodistL",
+            "rank": 21,
+            "name": "Methodist Ladies' College,Kew,VIC,3101",
+            "suburb": "3101",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                21
+            ]
+        },
+        {
+            "id": "BE-22-GlenWaverl",
+            "rank": 22,
+            "name": "Glen Waverley Secondary College",
+            "suburb": "3150",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                22
+            ]
+        },
+        {
+            "id": "BE-23-Strathcona",
+            "rank": 23,
+            "name": "Strathcona Baptist Girls' Grammar School,Canterbury,VIC,3126",
+            "suburb": "3126",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                23
+            ]
+        },
+        {
+            "id": "BE-24-TrinityGra",
+            "rank": 24,
+            "name": "Trinity Grammar School,Kew,VIC,3101",
+            "suburb": "3101",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                24
+            ]
+        },
+        {
+            "id": "BE-25-WaverleyCh",
+            "rank": 25,
+            "name": "Waverley Christian College,Wantirna South,VIC,3152",
+            "suburb": "3152",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                25
+            ]
+        },
+        {
+            "id": "BE-26-IvanhoeGir",
+            "rank": 26,
+            "name": "Ivanhoe Girls' Grammar School,Ivanhoe,VIC,3079",
+            "suburb": "3079",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                26
+            ]
+        },
+        {
+            "id": "BE-27-RuytonGirl",
+            "rank": 27,
+            "name": "Ruyton Girls' School,Kew,VIC,3101",
+            "suburb": "3101",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                27
+            ]
+        },
+        {
+            "id": "BE-28-ToorakColl",
+            "rank": 28,
+            "name": "Toorak College,Mount Eliza,VIC,3930",
+            "suburb": "3930",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                28
+            ]
+        },
+        {
+            "id": "BE-29-ShelfordGi",
+            "rank": 29,
+            "name": "Shelford Girls' Grammar,Caulfield,VIC,3161",
+            "suburb": "3161",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                29
+            ]
+        },
+        {
+            "id": "BE-30-Kilvington",
+            "rank": 30,
+            "name": "Kilvington Grammar School,Ormond,VIC,3204",
+            "suburb": "3204",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                30
+            ]
+        },
+        {
+            "id": "BE-31-YarraValle",
+            "rank": 31,
+            "name": "Yarra Valley Grammar School,Ringwood,VIC,3134",
+            "suburb": "3134",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                31
+            ]
+        },
+        {
+            "id": "BE-32-StLeonard'",
+            "rank": 32,
+            "name": "St Leonard's College,Brighton East,VIC,3187",
+            "suburb": "3187",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                32
+            ]
+        },
+        {
+            "id": "BE-33-Penleighan",
+            "rank": 33,
+            "name": "Penleigh and Essendon Grammar School",
+            "suburb": "3033",
+            "type": "Unknown",
+            "score_2023": 98.0,
+            "rank_history": [
+                33
+            ]
+        },
+        {
+            "id": "BE-34-BalwynHigh",
+            "rank": 34,
+            "name": "Balwyn High School",
+            "suburb": "3104",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                34
+            ]
+        },
+        {
+            "id": "BE-35-BrightonGr",
+            "rank": 35,
+            "name": "Brighton Grammar School,Brighton,VIC,3186",
+            "suburb": "3186",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                35
+            ]
+        },
+        {
+            "id": "BE-36-StCatherin",
+            "rank": 36,
+            "name": "St Catherine's School,Toorak,VIC,3142",
+            "suburb": "3142",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                36
+            ]
+        },
+        {
+            "id": "BE-37-TinternGra",
+            "rank": 37,
+            "name": "Tintern Grammar,Ringwood East,VIC,3135",
+            "suburb": "3135",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                37
+            ]
+        },
+        {
+            "id": "BE-38-EastDoncas",
+            "rank": 38,
+            "name": "East Doncaster Secondary College",
+            "suburb": "3109",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                38
+            ]
+        },
+        {
+            "id": "BE-39-BacchusMar",
+            "rank": 39,
+            "name": "Bacchus Marsh Grammar,Bacchus Marsh,VIC,3340",
+            "suburb": "3340",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                39
+            ]
+        },
+        {
+            "id": "BE-40-BoxHillHig",
+            "rank": 40,
+            "name": "Box Hill High School",
+            "suburb": "3128",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                40
+            ]
+        },
+        {
+            "id": "BE-41-VictorianC",
+            "rank": 41,
+            "name": "Victorian College Of The Arts Secondary School",
+            "suburb": "3006",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                41
+            ]
+        },
+        {
+            "id": "BE-42-MentoneGir",
+            "rank": 42,
+            "name": "Mentone Girls' Grammar School,Mentone,VIC,3194",
+            "suburb": "3194",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                42
+            ]
+        },
+        {
+            "id": "BE-43-MckinnonSe",
+            "rank": 43,
+            "name": "Mckinnon Secondary College",
+            "suburb": "3204",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                43
+            ]
+        },
+        {
+            "id": "BE-44-Westbourne",
+            "rank": 44,
+            "name": "Westbourne Grammar School,Truganina,VIC,3029",
+            "suburb": "3029",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                44
+            ]
+        },
+        {
+            "id": "BE-45-StKevin'sC",
+            "rank": 45,
+            "name": "St Kevin's College,Toorak,VIC,3142",
+            "suburb": "3142",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                45
+            ]
+        },
+        {
+            "id": "BE-46-HighvaleSe",
+            "rank": 46,
+            "name": "Highvale Secondary College",
+            "suburb": "3150",
+            "type": "Unknown",
+            "score_2023": 97.0,
+            "rank_history": [
+                46
+            ]
+        },
+        {
+            "id": "BE-47-WesleyColl",
+            "rank": 47,
+            "name": "Wesley College,Glen Waverley,VIC,3150",
+            "suburb": "3150",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                47
+            ]
+        },
+        {
+            "id": "BE-48-IvanhoeGra",
+            "rank": 48,
+            "name": "Ivanhoe Grammar School,Ivanhoe,VIC,3079",
+            "suburb": "3079",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                48
+            ]
+        },
+        {
+            "id": "BE-49-MelbourneG",
+            "rank": 49,
+            "name": "Melbourne Girls Grammar School,South Yarra,VIC,3141",
+            "suburb": "3141",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                49
+            ]
+        },
+        {
+            "id": "BE-50-AliceMille",
+            "rank": 50,
+            "name": "Alice Miller School",
+            "suburb": "3440",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                50
+            ]
+        },
+        {
+            "id": "BE-51-BialikColl",
+            "rank": 51,
+            "name": "Bialik College,Hawthorn,VIC,3122",
+            "suburb": "3122",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                51
+            ]
+        },
+        {
+            "id": "BE-52-MazenodCol",
+            "rank": 52,
+            "name": "Mazenod College,Mulgrave,VIC,3170",
+            "suburb": "3170",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                52
+            ]
+        },
+        {
+            "id": "BE-53-KardiniaIn",
+            "rank": 53,
+            "name": "Kardinia International College,Bell Post Hill,VIC,3215",
+            "suburb": "3215",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                53
+            ]
+        },
+        {
+            "id": "BE-54-CaulfieldG",
+            "rank": 54,
+            "name": "Caulfield Grammar School,St Kilda East,VIC,3183",
+            "suburb": "3185",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                54
+            ]
+        },
+        {
+            "id": "BE-55-KingswoodC",
+            "rank": 55,
+            "name": "Kingswood College,Box Hill,VIC,3128",
+            "suburb": "3128",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                55
+            ]
+        },
+        {
+            "id": "BE-56-MountWaver",
+            "rank": 56,
+            "name": "Mount Waverley Secondary College",
+            "suburb": "3149",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                56
+            ]
+        },
+        {
+            "id": "BE-57-VermontSec",
+            "rank": 57,
+            "name": "Vermont Secondary College",
+            "suburb": "3133",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                57
+            ]
+        },
+        {
+            "id": "BE-58-LowtherHal",
+            "rank": 58,
+            "name": "Lowther Hall Anglican Grammar School,Essendon,VIC,3040",
+            "suburb": "3040",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                58
+            ]
+        },
+        {
+            "id": "BE-59-SacreCoeur",
+            "rank": 59,
+            "name": "Sacre Coeur,Glen Iris,VIC,3146",
+            "suburb": "3146",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                59
+            ]
+        },
+        {
+            "id": "BE-60-DonvaleChr",
+            "rank": 60,
+            "name": "Donvale Christian College,Donvale,VIC,3111",
+            "suburb": "3111",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                60
+            ]
+        },
+        {
+            "id": "BE-61-OlivetChri",
+            "rank": 61,
+            "name": "Olivet Christian College,Campbells Creek,VIC,3451",
+            "suburb": "3451",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                61
+            ]
+        },
+        {
+            "id": "BE-62-NorthsideC",
+            "rank": 62,
+            "name": "Northside Christian College,Bundoora,VIC,3083",
+            "suburb": "3083",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                62
+            ]
+        },
+        {
+            "id": "BE-63-OxleyColle",
+            "rank": 63,
+            "name": "Oxley College,Chirnside Park,VIC,3116",
+            "suburb": "3116",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                63
+            ]
+        },
+        {
+            "id": "BE-64-SouthernCr",
+            "rank": 64,
+            "name": "Southern Cross Grammar,Caroline Springs,VIC,3023",
+            "suburb": "3023",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                64
+            ]
+        },
+        {
+            "id": "BE-65-LoretoMand",
+            "rank": 65,
+            "name": "Loreto Mandeville Hall,Toorak,VIC,3142",
+            "suburb": "3142",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                65
+            ]
+        },
+        {
+            "id": "BE-66-Canterbury",
+            "rank": 66,
+            "name": "Canterbury Girls Secondary College",
+            "suburb": "3126",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                66
+            ]
+        },
+        {
+            "id": "BE-67-KoonungSec",
+            "rank": 67,
+            "name": "Koonung Secondary College",
+            "suburb": "3129",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                67
+            ]
+        },
+        {
+            "id": "BE-68-GoulburnVa",
+            "rank": 68,
+            "name": "Goulburn Valley Grammar School,Shepparton,VIC,3630",
+            "suburb": "3630",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                68
+            ]
+        },
+        {
+            "id": "BE-69-CareyBapti",
+            "rank": 69,
+            "name": "Carey Baptist Grammar School,Kew,VIC,3101",
+            "suburb": "3101",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                69
+            ]
+        },
+        {
+            "id": "BE-70-StMichael'",
+            "rank": 70,
+            "name": "St Michael's Grammar School,St Kilda,VIC,3182",
+            "suburb": "3182",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                70
+            ]
+        },
+        {
+            "id": "BE-71-ViewbankCo",
+            "rank": 71,
+            "name": "Viewbank College",
+            "suburb": "3084",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                71
+            ]
+        },
+        {
+            "id": "BE-72-HumeAnglic",
+            "rank": 72,
+            "name": "Hume Anglican Grammar,Mickleham,VIC,3064",
+            "suburb": "3064",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                72
+            ]
+        },
+        {
+            "id": "BE-73-HeathdaleC",
+            "rank": 73,
+            "name": "Heathdale Christian College,Werribee,VIC,3030",
+            "suburb": "3030",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                73
+            ]
+        },
+        {
+            "id": "BE-74-Lighthouse",
+            "rank": 74,
+            "name": "Lighthouse Christian College,Keysborough,VIC,3173",
+            "suburb": "3173",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                74
+            ]
+        },
+        {
+            "id": "BE-75-XavierColl",
+            "rank": 75,
+            "name": "Xavier College,Kew,VIC,3101",
+            "suburb": "3101",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                75
+            ]
+        },
+        {
+            "id": "BE-76-Alphington",
+            "rank": 76,
+            "name": "Alphington Grammar School,Alphington,VIC,3078",
+            "suburb": "3078",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                76
+            ]
+        },
+        {
+            "id": "BE-77-NorthcoteH",
+            "rank": 77,
+            "name": "Northcote High School",
+            "suburb": "3070",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                77
+            ]
+        },
+        {
+            "id": "BE-78-University",
+            "rank": 78,
+            "name": "University High School",
+            "suburb": "3052",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                78
+            ]
+        },
+        {
+            "id": "BE-79-SacredHear",
+            "rank": 79,
+            "name": "Sacred Heart Girls' College,Oakleigh,VIC,3166",
+            "suburb": "3166",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                79
+            ]
+        },
+        {
+            "id": "BE-80-BrentwoodS",
+            "rank": 80,
+            "name": "Brentwood Secondary College",
+            "suburb": "3150",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                80
+            ]
+        },
+        {
+            "id": "BE-81-AlamandaK-",
+            "rank": 81,
+            "name": "Alamanda K-9 College,Point Cook,VIC,3030",
+            "suburb": "3030",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                81
+            ]
+        },
+        {
+            "id": "BE-82-CaseyGramm",
+            "rank": 82,
+            "name": "Casey Grammar School,Cranbourne East,VIC,3977",
+            "suburb": "3977",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                82
+            ]
+        },
+        {
+            "id": "BE-83-AuburnHigh",
+            "rank": 83,
+            "name": "Auburn High School,Hawthorn East,VIC,3123",
+            "suburb": "3123",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                83
+            ]
+        },
+        {
+            "id": "BE-84-PeninsulaG",
+            "rank": 84,
+            "name": "Peninsula Grammar,Mount Eliza,VIC,3930",
+            "suburb": "3930",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                84
+            ]
+        },
+        {
+            "id": "BE-85-GenazzanoF",
+            "rank": 85,
+            "name": "Genazzano FCJ College,Kew,VIC,3101",
+            "suburb": "3101",
+            "type": "Unknown",
+            "score_2023": 94.0,
+            "rank_history": [
+                85
+            ]
+        },
+        {
+            "id": "BE-86-GirtonGram",
+            "rank": 86,
+            "name": "Girton Grammar School,Bendigo,VIC,3550",
+            "suburb": "3550",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                86
+            ]
+        },
+        {
+            "id": "BE-87-MaranathaC",
+            "rank": 87,
+            "name": "Maranatha Christian School,Endeavour Hills,VIC,3802",
+            "suburb": "3802",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                87
+            ]
+        },
+        {
+            "id": "BE-88-MelbourneG",
+            "rank": 88,
+            "name": "Melbourne Girls' College",
+            "suburb": "3121",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                88
+            ]
+        },
+        {
+            "id": "BE-89-MentoneGir",
+            "rank": 89,
+            "name": "Mentone Girls Secondary College",
+            "suburb": "3194",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                89
+            ]
+        },
+        {
+            "id": "BE-90-LutherColl",
+            "rank": 90,
+            "name": "Luther College,Croydon,VIC,3136",
+            "suburb": "3136",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                90
+            ]
+        },
+        {
+            "id": "BE-91-GoodNewsLu",
+            "rank": 91,
+            "name": "Good News Lutheran College,Tarneit,VIC,3029",
+            "suburb": "3029",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                91
+            ]
+        },
+        {
+            "id": "BE-92-FirbankGra",
+            "rank": 92,
+            "name": "Firbank Grammar School,Brighton,VIC,3186",
+            "suburb": "3186",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                92
+            ]
+        },
+        {
+            "id": "BE-93-HolyTrinit",
+            "rank": 93,
+            "name": "Holy Trinity Lutheran School,Horsham,VIC,3400",
+            "suburb": "3400",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                93
+            ]
+        },
+        {
+            "id": "BE-94-GeelongGra",
+            "rank": 94,
+            "name": "Geelong Grammar School,Corio,VIC,3214",
+            "suburb": "3214",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                94
+            ]
+        },
+        {
+            "id": "BE-95-TheKingDav",
+            "rank": 95,
+            "name": "The King David School,Armadale,VIC,3143",
+            "suburb": "3143",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                95
+            ]
+        },
+        {
+            "id": "BE-96-SienaColle",
+            "rank": 96,
+            "name": "Siena College,Camberwell,VIC,3124",
+            "suburb": "3124",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                96
+            ]
+        },
+        {
+            "id": "BE-97-Heatherton",
+            "rank": 97,
+            "name": "Heatherton Christian College,Clarinda,VIC,3169",
+            "suburb": "3169",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                97
+            ]
+        },
+        {
+            "id": "BE-98-MentoneGra",
+            "rank": 98,
+            "name": "Mentone Grammar School,Mentone,VIC,3194",
+            "suburb": "3194",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                98
+            ]
+        },
+        {
+            "id": "BE-99-Overnewton",
+            "rank": 99,
+            "name": "Overnewton Anglican Community College,Keilor,VIC,3036",
+            "suburb": "3036",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                99
+            ]
+        },
+        {
+            "id": "BE-100-TheGeelong",
+            "rank": 100,
+            "name": "The Geelong College,Newtown,VIC,3220",
+            "suburb": "3351",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                100
+            ]
+        },
+        {
+            "id": "BE-101-OurLadyofS",
+            "rank": 101,
+            "name": "Our Lady of Sion College,Box Hill,VIC,3128",
+            "suburb": "3128",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                101
+            ]
+        },
+        {
+            "id": "BE-102-ELTHAMColl",
+            "rank": 102,
+            "name": "ELTHAM College,Research,VIC,3095",
+            "suburb": "3095",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                102
+            ]
+        },
+        {
+            "id": "BE-103-StAloysius",
+            "rank": 103,
+            "name": "St Aloysius' College,North Melbourne,VIC,3051",
+            "suburb": "3051",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                103
+            ]
+        },
+        {
+            "id": "BE-104-GlenEiraCo",
+            "rank": 104,
+            "name": "Glen Eira College",
+            "suburb": "3145",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                104
+            ]
+        },
+        {
+            "id": "BE-105-BrightonSe",
+            "rank": 105,
+            "name": "Brighton Secondary College",
+            "suburb": "3187",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                105
+            ]
+        },
+        {
+            "id": "BE-106-BlackburnH",
+            "rank": 106,
+            "name": "Blackburn High School",
+            "suburb": "3130",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                106
+            ]
+        },
+        {
+            "id": "BE-107-CobdenTech",
+            "rank": 107,
+            "name": "Cobden Technical School",
+            "suburb": "3266",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                107
+            ]
+        },
+        {
+            "id": "BE-108-CornishCol",
+            "rank": 108,
+            "name": "Cornish College,Bangholme,VIC,3175",
+            "suburb": "3175",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                108
+            ]
+        },
+        {
+            "id": "BE-109-SiriusColl",
+            "rank": 109,
+            "name": "Sirius College",
+            "suburb": "3047",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                109
+            ]
+        },
+        {
+            "id": "BE-110-PrincesHil",
+            "rank": 110,
+            "name": "Princes Hill Secondary College",
+            "suburb": "3054",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                110
+            ]
+        },
+        {
+            "id": "BE-111-GraceChris",
+            "rank": 111,
+            "name": "Grace Christian College Wodonga",
+            "suburb": "3691",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                111
+            ]
+        },
+        {
+            "id": "BE-112-Sandringha",
+            "rank": 112,
+            "name": "Sandringham College",
+            "suburb": "3191",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                112
+            ]
+        },
+        {
+            "id": "BE-113-CatholicLa",
+            "rank": 113,
+            "name": "Catholic Ladies College,Eltham,VIC,3095",
+            "suburb": "3095",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                113
+            ]
+        },
+        {
+            "id": "BE-114-PrestonHig",
+            "rank": 114,
+            "name": "Preston High School",
+            "suburb": "3072",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                114
+            ]
+        },
+        {
+            "id": "BE-115-GippslandG",
+            "rank": 115,
+            "name": "Gippsland Grammar,Sale,VIC,3850",
+            "suburb": "3850",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                115
+            ]
+        },
+        {
+            "id": "BE-116-OurLadyofM",
+            "rank": 116,
+            "name": "Our Lady of Mercy College,Heidelberg,VIC,3084",
+            "suburb": "3084",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                116
+            ]
+        },
+        {
+            "id": "BE-117-Williamsto",
+            "rank": 117,
+            "name": "Williamstown High School",
+            "suburb": "3016",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                117
+            ]
+        },
+        {
+            "id": "BE-118-BaysideChr",
+            "rank": 118,
+            "name": "Bayside Christian College,Langwarrin South,VIC,3911",
+            "suburb": "3911",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                118
+            ]
+        },
+        {
+            "id": "BE-119-StaroftheS",
+            "rank": 119,
+            "name": "Star of the Sea College,Brighton,VIC,3186",
+            "suburb": "3186",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                119
+            ]
+        },
+        {
+            "id": "BE-120-ChederLevi",
+            "rank": 120,
+            "name": "Cheder Levi Yitzchok Inc",
+            "suburb": "3141",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                120
+            ]
+        },
+        {
+            "id": "BE-121-KewHighSch",
+            "rank": 121,
+            "name": "Kew High School",
+            "suburb": "3102",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                121
+            ]
+        },
+        {
+            "id": "BE-122-LeiblerYav",
+            "rank": 122,
+            "name": "Leibler Yavneh College,Elsternwick,VIC,3185",
+            "suburb": "3162",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                122
+            ]
+        },
+        {
+            "id": "BE-123-StPaul'sAn",
+            "rank": 123,
+            "name": "St Paul's Anglican Grammar School,Warragul,VIC,3820",
+            "suburb": "3820",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                123
+            ]
+        },
+        {
+            "id": "BE-124-AvilaColle",
+            "rank": 124,
+            "name": "Avila College,Mount Waverley,VIC,3149",
+            "suburb": "3149",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                124
+            ]
+        },
+        {
+            "id": "BE-125-AshwoodHig",
+            "rank": 125,
+            "name": "Ashwood High School",
+            "suburb": "3147",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                125
+            ]
+        },
+        {
+            "id": "BE-126-AitkenColl",
+            "rank": 126,
+            "name": "Aitken College,Greenvale,VIC,3059",
+            "suburb": "3059",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                126
+            ]
+        },
+        {
+            "id": "BE-127-BrunswickS",
+            "rank": 127,
+            "name": "Brunswick Secondary College",
+            "suburb": "3056",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                127
+            ]
+        },
+        {
+            "id": "BE-128-MountScopu",
+            "rank": 128,
+            "name": "Mount Scopus Memorial College,Burwood,VIC,3125",
+            "suburb": "3125",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                128
+            ]
+        },
+        {
+            "id": "BE-129-OurLadyoft",
+            "rank": 129,
+            "name": "Our Lady of the Sacred Heart College,Bentleigh,VIC,3204",
+            "suburb": "3204",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                129
+            ]
+        },
+        {
+            "id": "BE-130-CreekStree",
+            "rank": 130,
+            "name": "Creek Street Christian College,Bendigo,VIC,3550",
+            "suburb": "3550",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                130
+            ]
+        },
+        {
+            "id": "BE-131-KillesterC",
+            "rank": 131,
+            "name": "Killester College,Springvale,VIC,3171",
+            "suburb": "3171",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                131
+            ]
+        },
+        {
+            "id": "BE-132-HillcrestC",
+            "rank": 132,
+            "name": "Hillcrest Christian College,Clyde North,VIC,3978",
+            "suburb": "3978",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                132
+            ]
+        },
+        {
+            "id": "BE-133-IslamicCol",
+            "rank": 133,
+            "name": "Islamic College Of Melbourne,Tarneit,VIC,3029",
+            "suburb": "3029",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                133
+            ]
+        },
+        {
+            "id": "BE-134-StColumba'",
+            "rank": 134,
+            "name": "St Columba's College,Essendon,VIC,3040",
+            "suburb": "3040",
+            "type": "Unknown",
+            "score_2023": 90.0,
+            "rank_history": [
+                134
+            ]
+        }
+    ]
+}
