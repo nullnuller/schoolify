@@ -21,8 +21,10 @@ This file tracks the tasks for the Schoolify project.
 - [x] Develop search functionality (by name, rank, suburb, type)
 - [x] Develop filtering options (UI and basic logic)
 - [x] Implement filtering updates for table, charts, and stats
-- [ ] Develop sorting options
+- [x] Develop sorting options (by Rank, Name, Suburb, Type, Score, Distance)
 - [x] Implement data visualization (basic charts for rank/type distribution)
+- [ ] Implement distance calculation and display (requires Lat/Lon in data)
+- [ ] Integrate map view (requires Lat/Lon and potentially API key)
 
 ## UI/UX Improvements
 
