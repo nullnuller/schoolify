@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.0] - 2024-07-30
+### Added
+- Implemented geocoding functionality in `add_geocodes.py`.
+  - Uses a primary lookup based on Australian postcode data (`au_postcodes.csv`).
+  - Falls back to using the Nominatim geocoding service for addresses not found in the primary lookup.
+  - Includes rate limiting for Nominatim to respect usage policies.
+  - Saves schools that failed geocoding to `data/failed_geocoding.json`.
+- Updated `README.md` to describe the new geocoding step in the data processing pipeline.
+
 ## [0.2.1] - 2024-07-28
 ### Fixed
 - Corrected JavaScript errors in `script.js` preventing search and filter functionality from working.
@@ -14,11 +23,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2024-07-29
+### Added
+- Replaced the non-functional distance slider with a functional rank slider in `index.html` and `script.js`.
+- Implemented filtering logic based on the selected maximum rank in `script.js`.
+- Updated the initial state of the rank slider to default to the maximum rank found in the data.
+- Researched free geocoding options (APIs/databases like Geoapify, geocode.maps.co, Nominatim) for future address-to-coordinate conversion.
+
 ## [0.3.0] - 2024-07-28
 ### Added
 - Implemented table sorting functionality in `script.js` for Rank, School Name, Suburb, Type, VCE Score, and Distance.
 - Added placeholder geocoding and distance calculation functions in `script.js`.
 - Added 'Distance (km)' column to the school results table.
+- Researched free geocoding APIs/databases (e.g., Geoapify, Google Geocoding API, geocode.maps.co) for converting addresses/suburbs to coordinates.
 
 ### Fixed
 - Resolved various JavaScript errors and structural issues in `script.js` related to event listeners and initial data loading.
