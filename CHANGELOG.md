@@ -23,6 +23,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2024-07-30
+### Added
+- Ran comprehensive data scraper (`comprehensive_scraper.py`) to merge Better Education rankings with Victorian government school data.
+- Executed geocoding script (`add_geocodes.py`) to add coordinates to school entries, saving results to `data/school_data_final.json` and failures to `data/failed_geocoding.json`.
+- Ran database update script (`update_database.py`) to refresh frontend data sources (`school_data_final.json`, `geocode-db.js`).
+
+### Fixed
+- Noted an error during `update_database.py` execution: `Error updating geocode database: 'js\\geocode-db.js' and 'js\\geocode-db.js' are the same file`. This needs investigation in `update_database.py`.
+
 ## [0.4.0] - 2024-07-29
 ### Added
 - Replaced the non-functional distance slider with a functional rank slider in `index.html` and `script.js`.
