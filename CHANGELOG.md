@@ -1,15 +1,22 @@
 # Changelog
-## [0.3.1] - 2024-07-29
-### Fixed
-- Fixed module export error for `recalculateRankingsWithCustomWeights` function in data.js
-- Removed redundant import in events.js to prevent conflicts
-
 ## [0.3.0] - 2024-07-28
 ### Fixed
-- Resolved various JavaScript errors and structural issues in `script.js` related to event listeners and initial data loading.
+- Moved script.js to the correct js/ directory to match import references
+- Fixed statistics calculation error where averageDistance.toFixed was not a function
+- Enhanced statistics display with more detailed information and better visualization
+
+### Changed
+- Improved statistics display with grid layout and categorized information
+- Added more detailed distance analysis in statistics
+
+### Todo
+- Add more filtering options for school comparison
+- Implement school comparison feature
+- Add trend analysis for school rankings over time
+- Improve map visualization with clustering for dense areas
+- Add export functionality for filtered school data
 
 ## [0.2.0] - 2024-07-27
-
 ### Changed
 - Enhanced UI styling in `style.css` for a more modern look and feel.
 - Updated `script.js` to ensure filtering applies to the school table, rank distribution chart, and statistics/type distribution chart.
