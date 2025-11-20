@@ -1,2 +1,6 @@
 requests
 beautifulsoup4
+thefuzz
+python-Levenshtein
+pandas
+openpyxl

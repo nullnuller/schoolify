@@ -1,0 +1,1880 @@
+{
+    "schools": [
+        {
+            "id": "BE-1-MelbourneH",
+            "rank": 1,
+            "name": "Melbourne High School",
+            "suburb": "3141",
+            "type": "Public",
+            "score_2023": 97.0,
+            "rank_history": [
+                1
+            ],
+            "suburb_name": "South Yarra",
+            "latitude": -37.8333,
+            "longitude": 144.9833
+        },
+        {
+            "id": "BE-2-Mac.Robert",
+            "rank": 2,
+            "name": "Mac.Robertson Girls' High School",
+            "suburb": "3004",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                2
+            ],
+            "suburb_name": "Melbourne",
+            "latitude": -37.814,
+            "longitude": 144.9633
+        },
+        {
+            "id": "BE-3-NossalHigh",
+            "rank": 3,
+            "name": "Nossal High School",
+            "suburb": "3806",
+            "type": "Public",
+            "score_2023": 96.0,
+            "rank_history": [
+                3
+            ],
+            "suburb_name": "Harkaway",
+            "latitude": -38.0,
+            "longitude": 145.35
+        },
+        {
+            "id": "BE-4-SuzanneCor",
+            "rank": 4,
+            "name": "Suzanne Cory High School",
+            "suburb": "3030",
+            "type": "Public",
+            "score_2023": 96.0,
+            "rank_history": [
+                4
+            ],
+            "suburb_name": "Point Cook",
+            "latitude": -37.9148,
+            "longitude": 144.7509
+        },
+        {
+            "id": "BE-5-Presbyteri",
+            "rank": 5,
+            "name": "Presbyterian Ladies' College",
+            "suburb": "3125",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                5
+            ],
+            "suburb_name": "Burwood",
+            "latitude": -37.8505,
+            "longitude": 145.0949
+        },
+        {
+            "id": "BE-6-FintonaGir",
+            "rank": 6,
+            "name": "Fintona Girls' School",
+            "suburb": "3103",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                6
+            ],
+            "suburb_name": "Balwyn",
+            "latitude": -37.8117,
+            "longitude": 145.081
+        },
+        {
+            "id": "BE-7-BallaratCl",
+            "rank": 7,
+            "name": "Ballarat Clarendon College",
+            "suburb": "3350",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                7
+            ],
+            "suburb_name": "Brown Hill",
+            "latitude": -37.55,
+            "longitude": 143.9
+        },
+        {
+            "id": "BE-8-Huntingtow",
+            "rank": 8,
+            "name": "Huntingtower School",
+            "suburb": "3149",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                8
+            ],
+            "suburb_name": "Syndal",
+            "latitude": -37.8742,
+            "longitude": 145.1479
+        },
+        {
+            "id": "BE-9-Camberwell",
+            "rank": 9,
+            "name": "Camberwell Grammar School",
+            "suburb": "3126",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                9
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-10-Haileybury",
+            "rank": 10,
+            "name": "Haileybury College",
+            "suburb": "3173",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                10
+            ],
+            "suburb_name": "Keysborough",
+            "latitude": -37.9912,
+            "longitude": 145.1739
+        },
+        {
+            "id": "BE-11-Lighthouse",
+            "rank": 11,
+            "name": "Lighthouse Christian College",
+            "suburb": "3977",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                11
+            ],
+            "suburb_name": "Botanic Ridge",
+            "latitude": -38.1392,
+            "longitude": 145.2684
+        },
+        {
+            "id": "BE-12-StAndrewsC",
+            "rank": 12,
+            "name": "St Andrews Christian College",
+            "suburb": "3152",
+            "type": "Catholic",
+            "score_2023": 99.0,
+            "rank_history": [
+                12
+            ],
+            "suburb_name": "Wantirna South",
+            "latitude": -37.8833,
+            "longitude": 145.2167
+        },
+        {
+            "id": "BE-13-Camberwell",
+            "rank": 13,
+            "name": "Camberwell Girls Grammar School",
+            "suburb": "3126",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                13
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-14-MelbourneG",
+            "rank": 14,
+            "name": "Melbourne Grammar School",
+            "suburb": "3004",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                14
+            ],
+            "suburb_name": "Melbourne",
+            "latitude": -37.814,
+            "longitude": 144.9633
+        },
+        {
+            "id": "BE-15-KorowaAngl",
+            "rank": 15,
+            "name": "Korowa Anglican Girls' School",
+            "suburb": "3146",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                15
+            ],
+            "suburb_name": "Glen Iris",
+            "latitude": -37.8667,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-16-ScotchColl",
+            "rank": 16,
+            "name": "Scotch College",
+            "suburb": "3122",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                16
+            ],
+            "suburb_name": "Glenferrie South",
+            "latitude": -37.8344,
+            "longitude": 145.0397
+        },
+        {
+            "id": "BE-17-HarkawayHi",
+            "rank": 17,
+            "name": "Harkaway Hills College",
+            "suburb": "3804",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                17
+            ],
+            "suburb_name": "Narre Warren North",
+            "latitude": -37.9833,
+            "longitude": 145.3167
+        },
+        {
+            "id": "BE-18-TheKnoxSch",
+            "rank": 18,
+            "name": "The Knox School",
+            "suburb": "3152",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                18
+            ],
+            "suburb_name": "Wantirna South",
+            "latitude": -37.8833,
+            "longitude": 145.2167
+        },
+        {
+            "id": "BE-19-LauristonG",
+            "rank": 19,
+            "name": "Lauriston Girls' School",
+            "suburb": "3143",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                19
+            ],
+            "suburb_name": "Armadale",
+            "latitude": -37.8554,
+            "longitude": 145.0205
+        },
+        {
+            "id": "BE-20-StMargaret",
+            "rank": 20,
+            "name": "St Margaret's School",
+            "suburb": "3806",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                20
+            ],
+            "suburb_name": "Harkaway",
+            "latitude": -38.0,
+            "longitude": 145.35
+        },
+        {
+            "id": "BE-21-MethodistL",
+            "rank": 21,
+            "name": "Methodist Ladies' College",
+            "suburb": "3101",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                21
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-22-GlenWaverl",
+            "rank": 22,
+            "name": "Glen Waverley Secondary College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                22
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-23-Strathcona",
+            "rank": 23,
+            "name": "Strathcona Baptist Girls' Grammar School",
+            "suburb": "3126",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                23
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-24-TrinityGra",
+            "rank": 24,
+            "name": "Trinity Grammar School",
+            "suburb": "3101",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                24
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-25-WaverleyCh",
+            "rank": 25,
+            "name": "Waverley Christian College",
+            "suburb": "3152",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                25
+            ],
+            "suburb_name": "Wantirna South",
+            "latitude": -37.8833,
+            "longitude": 145.2167
+        },
+        {
+            "id": "BE-26-IvanhoeGir",
+            "rank": 26,
+            "name": "Ivanhoe Girls' Grammar School",
+            "suburb": "3079",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                26
+            ],
+            "suburb_name": "Ivanhoe",
+            "latitude": -37.769,
+            "longitude": 145.0431
+        },
+        {
+            "id": "BE-27-RuytonGirl",
+            "rank": 27,
+            "name": "Ruyton Girls' School",
+            "suburb": "3101",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                27
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-28-ToorakColl",
+            "rank": 28,
+            "name": "Toorak College",
+            "suburb": "3930",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                28
+            ],
+            "suburb_name": "Mount Eliza",
+            "latitude": -38.1833,
+            "longitude": 145.0833
+        },
+        {
+            "id": "BE-29-ShelfordGi",
+            "rank": 29,
+            "name": "Shelford Girls' Grammar",
+            "suburb": "3161",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                29
+            ],
+            "suburb_name": "Caulfield North",
+            "latitude": -37.8739,
+            "longitude": 145.0249
+        },
+        {
+            "id": "BE-30-Kilvington",
+            "rank": 30,
+            "name": "Kilvington Grammar School",
+            "suburb": "3204",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                30
+            ],
+            "suburb_name": "Ormond",
+            "latitude": -37.9039,
+            "longitude": 145.0415
+        },
+        {
+            "id": "BE-31-YarraValle",
+            "rank": 31,
+            "name": "Yarra Valley Grammar School",
+            "suburb": "3134",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                31
+            ],
+            "suburb_name": "Warrandyte South",
+            "latitude": -37.7667,
+            "longitude": 145.25
+        },
+        {
+            "id": "BE-32-StLeonard'",
+            "rank": 32,
+            "name": "St Leonard's College",
+            "suburb": "3187",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                32
+            ],
+            "suburb_name": "North Road",
+            "latitude": -37.9667,
+            "longitude": 145.0167
+        },
+        {
+            "id": "BE-33-Penleighan",
+            "rank": 33,
+            "name": "Penleigh and Essendon Grammar School",
+            "suburb": "3033",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                33
+            ],
+            "suburb_name": "Keilor East",
+            "latitude": -37.7326,
+            "longitude": 144.865
+        },
+        {
+            "id": "BE-34-BalwynHigh",
+            "rank": 34,
+            "name": "Balwyn High School",
+            "suburb": "3104",
+            "type": "Public",
+            "score_2023": 97.0,
+            "rank_history": [
+                34
+            ],
+            "suburb_name": "Balwyn North",
+            "latitude": -37.7909,
+            "longitude": 145.0939
+        },
+        {
+            "id": "BE-35-BrightonGr",
+            "rank": 35,
+            "name": "Brighton Grammar School",
+            "suburb": "3186",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                35
+            ],
+            "suburb_name": "Dendy",
+            "latitude": -37.895,
+            "longitude": 145.0191
+        },
+        {
+            "id": "BE-36-StCatherin",
+            "rank": 36,
+            "name": "St Catherine's School",
+            "suburb": "3142",
+            "type": "Catholic",
+            "score_2023": 97.0,
+            "rank_history": [
+                36
+            ],
+            "suburb_name": "Toorak",
+            "latitude": -37.8416,
+            "longitude": 145.0144
+        },
+        {
+            "id": "BE-37-TinternGra",
+            "rank": 37,
+            "name": "Tintern Grammar",
+            "suburb": "3135",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                37
+            ],
+            "suburb_name": "Bedford Road",
+            "latitude": -37.8213,
+            "longitude": 145.2489
+        },
+        {
+            "id": "BE-38-EastDoncas",
+            "rank": 38,
+            "name": "East Doncaster Secondary College",
+            "suburb": "3109",
+            "type": "Catholic",
+            "score_2023": 97.0,
+            "rank_history": [
+                38
+            ],
+            "suburb_name": "Tunstall Square Po",
+            "latitude": -37.7795,
+            "longitude": 145.1638
+        },
+        {
+            "id": "BE-39-BacchusMar",
+            "rank": 39,
+            "name": "Bacchus Marsh Grammar",
+            "suburb": "3340",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                39
+            ],
+            "suburb_name": "Staughton Vale",
+            "latitude": -37.85,
+            "longitude": 144.2833
+        },
+        {
+            "id": "BE-40-BoxHillHig",
+            "rank": 40,
+            "name": "Box Hill High School",
+            "suburb": "3128",
+            "type": "Public",
+            "score_2023": 97.0,
+            "rank_history": [
+                40
+            ],
+            "suburb_name": "Box Hill South",
+            "latitude": -37.8324,
+            "longitude": 145.121
+        },
+        {
+            "id": "BE-41-VictorianC",
+            "rank": 41,
+            "name": "Victorian College Of The Arts Secondary School",
+            "suburb": "3006",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                41
+            ],
+            "suburb_name": "South Wharf",
+            "latitude": -37.8253,
+            "longitude": 144.9522
+        },
+        {
+            "id": "BE-42-MentoneGir",
+            "rank": 42,
+            "name": "Mentone Girls' Grammar School",
+            "suburb": "3194",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                42
+            ],
+            "suburb_name": "Mentone",
+            "latitude": -37.9833,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-43-MckinnonSe",
+            "rank": 43,
+            "name": "Mckinnon Secondary College",
+            "suburb": "3204",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                43
+            ],
+            "suburb_name": "Ormond",
+            "latitude": -37.9039,
+            "longitude": 145.0415
+        },
+        {
+            "id": "BE-44-Westbourne",
+            "rank": 44,
+            "name": "Westbourne Grammar School",
+            "suburb": "3029",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                44
+            ],
+            "suburb_name": "Truganina",
+            "latitude": -37.8167,
+            "longitude": 144.75
+        },
+        {
+            "id": "BE-45-StKevin'sC",
+            "rank": 45,
+            "name": "St Kevin's College",
+            "suburb": "3142",
+            "type": "Catholic",
+            "score_2023": 97.0,
+            "rank_history": [
+                45
+            ],
+            "suburb_name": "Toorak",
+            "latitude": -37.8416,
+            "longitude": 145.0144
+        },
+        {
+            "id": "BE-46-HighvaleSe",
+            "rank": 46,
+            "name": "Highvale Secondary College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                46
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-47-WesleyColl",
+            "rank": 47,
+            "name": "Wesley College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                47
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-48-IvanhoeGra",
+            "rank": 48,
+            "name": "Ivanhoe Grammar School",
+            "suburb": "3079",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                48
+            ],
+            "suburb_name": "Ivanhoe",
+            "latitude": -37.769,
+            "longitude": 145.0431
+        },
+        {
+            "id": "BE-49-MelbourneG",
+            "rank": 49,
+            "name": "Melbourne Girls Grammar School",
+            "suburb": "3141",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                49
+            ],
+            "suburb_name": "South Yarra",
+            "latitude": -37.8333,
+            "longitude": 144.9833
+        },
+        {
+            "id": "BE-50-AliceMille",
+            "rank": 50,
+            "name": "Alice Miller School",
+            "suburb": "3440",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                50
+            ],
+            "suburb_name": "Macedon",
+            "latitude": -37.4196,
+            "longitude": 144.5624
+        },
+        {
+            "id": "BE-51-BialikColl",
+            "rank": 51,
+            "name": "Bialik College",
+            "suburb": "3122",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                51
+            ],
+            "suburb_name": "Glenferrie South",
+            "latitude": -37.8344,
+            "longitude": 145.0397
+        },
+        {
+            "id": "BE-52-MazenodCol",
+            "rank": 52,
+            "name": "Mazenod College",
+            "suburb": "3170",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                52
+            ],
+            "suburb_name": "Waverley Gardens",
+            "latitude": -37.9167,
+            "longitude": 145.2
+        },
+        {
+            "id": "BE-53-KardiniaIn",
+            "rank": 53,
+            "name": "Kardinia International College",
+            "suburb": "3215",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                53
+            ],
+            "suburb_name": "Geelong North",
+            "latitude": -38.1,
+            "longitude": 144.3667
+        },
+        {
+            "id": "BE-54-CaulfieldG",
+            "rank": 54,
+            "name": "Caulfield Grammar School",
+            "suburb": "3185",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                54
+            ],
+            "suburb_name": "Elsternwick",
+            "latitude": -37.8864,
+            "longitude": 145.0025
+        },
+        {
+            "id": "BE-55-KingswoodC",
+            "rank": 55,
+            "name": "Kingswood College",
+            "suburb": "3128",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                55
+            ],
+            "suburb_name": "Box Hill South",
+            "latitude": -37.8324,
+            "longitude": 145.121
+        },
+        {
+            "id": "BE-56-MountWaver",
+            "rank": 56,
+            "name": "Mount Waverley Secondary College",
+            "suburb": "3149",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                56
+            ],
+            "suburb_name": "Syndal",
+            "latitude": -37.8742,
+            "longitude": 145.1479
+        },
+        {
+            "id": "BE-57-VermontSec",
+            "rank": 57,
+            "name": "Vermont Secondary College",
+            "suburb": "3133",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                57
+            ],
+            "suburb_name": "Vermont",
+            "latitude": -37.8362,
+            "longitude": 145.1943
+        },
+        {
+            "id": "BE-58-LowtherHal",
+            "rank": 58,
+            "name": "Lowther Hall Anglican Grammar School",
+            "suburb": "3040",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                58
+            ],
+            "suburb_name": "Essendon",
+            "latitude": -37.7667,
+            "longitude": 144.9167
+        },
+        {
+            "id": "BE-59-SacreCoeur",
+            "rank": 59,
+            "name": "Sacre Coeur",
+            "suburb": "3146",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                59
+            ],
+            "suburb_name": "Glen Iris",
+            "latitude": -37.8667,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-60-DonvaleChr",
+            "rank": 60,
+            "name": "Donvale Christian College",
+            "suburb": "3111",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                60
+            ],
+            "suburb_name": "Donvale",
+            "latitude": -37.7891,
+            "longitude": 145.1749
+        },
+        {
+            "id": "BE-61-OlivetChri",
+            "rank": 61,
+            "name": "Olivet Christian College",
+            "suburb": "3451",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                61
+            ],
+            "suburb_name": "Gower",
+            "latitude": -37.1426,
+            "longitude": 144.1861
+        },
+        {
+            "id": "BE-62-NorthsideC",
+            "rank": 62,
+            "name": "Northside Christian College",
+            "suburb": "3083",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                62
+            ],
+            "suburb_name": "Kingsbury",
+            "latitude": -37.7141,
+            "longitude": 145.0351
+        },
+        {
+            "id": "BE-63-OxleyColle",
+            "rank": 63,
+            "name": "Oxley College",
+            "suburb": "3116",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                63
+            ],
+            "suburb_name": "Chirnside Park",
+            "latitude": -37.7386,
+            "longitude": 145.3143
+        },
+        {
+            "id": "BE-64-SouthernCr",
+            "rank": 64,
+            "name": "Southern Cross Grammar",
+            "suburb": "3023",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                64
+            ],
+            "suburb_name": "Deer Park",
+            "latitude": -37.7667,
+            "longitude": 144.7833
+        },
+        {
+            "id": "BE-65-LoretoMand",
+            "rank": 65,
+            "name": "Loreto Mandeville Hall",
+            "suburb": "3142",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                65
+            ],
+            "suburb_name": "Toorak",
+            "latitude": -37.8416,
+            "longitude": 145.0144
+        },
+        {
+            "id": "BE-66-Canterbury",
+            "rank": 66,
+            "name": "Canterbury Girls Secondary College",
+            "suburb": "3126",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                66
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-67-KoonungSec",
+            "rank": 67,
+            "name": "Koonung Secondary College",
+            "suburb": "3129",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                67
+            ],
+            "suburb_name": "Box Hill North",
+            "latitude": -37.8027,
+            "longitude": 145.1266
+        },
+        {
+            "id": "BE-68-GoulburnVa",
+            "rank": 68,
+            "name": "Goulburn Valley Grammar School",
+            "suburb": "3630",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                68
+            ],
+            "suburb_name": "Shepparton",
+            "latitude": -36.3805,
+            "longitude": 145.3987
+        },
+        {
+            "id": "BE-69-CareyBapti",
+            "rank": 69,
+            "name": "Carey Baptist Grammar School",
+            "suburb": "3101",
+            "type": "Catholic",
+            "score_2023": 95.0,
+            "rank_history": [
+                69
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-70-StMichael'",
+            "rank": 70,
+            "name": "St Michael's Grammar School",
+            "suburb": "3182",
+            "type": "Catholic",
+            "score_2023": 95.0,
+            "rank_history": [
+                70
+            ],
+            "suburb_name": "St Kilda West",
+            "latitude": -37.8599,
+            "longitude": 144.9711
+        },
+        {
+            "id": "BE-71-ViewbankCo",
+            "rank": 71,
+            "name": "Viewbank College",
+            "suburb": "3084",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                71
+            ],
+            "suburb_name": "Viewbank",
+            "latitude": -37.7399,
+            "longitude": 145.0932
+        },
+        {
+            "id": "BE-72-HumeAnglic",
+            "rank": 72,
+            "name": "Hume Anglican Grammar",
+            "suburb": "3064",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                72
+            ],
+            "suburb_name": "Kalkallo",
+            "latitude": -37.5333,
+            "longitude": 144.95
+        },
+        {
+            "id": "BE-73-HeathdaleC",
+            "rank": 73,
+            "name": "Heathdale Christian College",
+            "suburb": "3030",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                73
+            ],
+            "suburb_name": "Point Cook",
+            "latitude": -37.9148,
+            "longitude": 144.7509
+        },
+        {
+            "id": "BE-74-Lighthouse",
+            "rank": 74,
+            "name": "Lighthouse Christian College",
+            "suburb": "3173",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                74
+            ],
+            "suburb_name": "Keysborough",
+            "latitude": -37.9912,
+            "longitude": 145.1739
+        },
+        {
+            "id": "BE-75-XavierColl",
+            "rank": 75,
+            "name": "Xavier College",
+            "suburb": "3101",
+            "type": "Catholic",
+            "score_2023": 94.0,
+            "rank_history": [
+                75
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-76-Alphington",
+            "rank": 76,
+            "name": "Alphington Grammar School",
+            "suburb": "3078",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                76
+            ],
+            "suburb_name": "Alphington",
+            "latitude": -37.7804,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-77-NorthcoteH",
+            "rank": 77,
+            "name": "Northcote High School",
+            "suburb": "3070",
+            "type": "Public",
+            "score_2023": 94.0,
+            "rank_history": [
+                77
+            ],
+            "suburb_name": "Northcote South",
+            "latitude": -37.7667,
+            "longitude": 145.0
+        },
+        {
+            "id": "BE-78-University",
+            "rank": 78,
+            "name": "University High School",
+            "suburb": "3052",
+            "type": "Public",
+            "score_2023": 94.0,
+            "rank_history": [
+                78
+            ],
+            "suburb_name": "Parkville",
+            "latitude": -37.7833,
+            "longitude": 144.95
+        },
+        {
+            "id": "BE-79-SacredHear",
+            "rank": 79,
+            "name": "Sacred Heart Girls' College",
+            "suburb": "3166",
+            "type": "Catholic",
+            "score_2023": 94.0,
+            "rank_history": [
+                79
+            ],
+            "suburb_name": "Oakleigh East",
+            "latitude": -37.9,
+            "longitude": 145.1167
+        },
+        {
+            "id": "BE-80-BrentwoodS",
+            "rank": 80,
+            "name": "Brentwood Secondary College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                80
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-81-AlamandaK-",
+            "rank": 81,
+            "name": "Alamanda K-9 College",
+            "suburb": "3030",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                81
+            ],
+            "suburb_name": "Point Cook",
+            "latitude": -37.9148,
+            "longitude": 144.7509
+        },
+        {
+            "id": "BE-82-CaseyGramm",
+            "rank": 82,
+            "name": "Casey Grammar School",
+            "suburb": "3977",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                82
+            ],
+            "suburb_name": "Botanic Ridge",
+            "latitude": -38.1392,
+            "longitude": 145.2684
+        },
+        {
+            "id": "BE-83-AuburnHigh",
+            "rank": 83,
+            "name": "Auburn High School",
+            "suburb": "3123",
+            "type": "Public",
+            "score_2023": 94.0,
+            "rank_history": [
+                83
+            ],
+            "suburb_name": "Auburn",
+            "latitude": -37.8167,
+            "longitude": 145.05
+        },
+        {
+            "id": "BE-84-PeninsulaG",
+            "rank": 84,
+            "name": "Peninsula Grammar",
+            "suburb": "3930",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                84
+            ],
+            "suburb_name": "Mount Eliza",
+            "latitude": -38.1833,
+            "longitude": 145.0833
+        },
+        {
+            "id": "BE-85-GenazzanoF",
+            "rank": 85,
+            "name": "Genazzano FCJ College",
+            "suburb": "3101",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                85
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-86-GirtonGram",
+            "rank": 86,
+            "name": "Girton Grammar School",
+            "suburb": "3550",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                86
+            ],
+            "suburb_name": "Flora Hill",
+            "latitude": -36.7812,
+            "longitude": 144.2956
+        },
+        {
+            "id": "BE-87-MaranathaC",
+            "rank": 87,
+            "name": "Maranatha Christian School",
+            "suburb": "3802",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                87
+            ],
+            "suburb_name": "Endeavour Hills",
+            "latitude": -37.977,
+            "longitude": 145.2587
+        },
+        {
+            "id": "BE-88-MelbourneG",
+            "rank": 88,
+            "name": "Melbourne Girls' College",
+            "suburb": "3121",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                88
+            ],
+            "suburb_name": "Burnley",
+            "latitude": -37.8286,
+            "longitude": 145.0077
+        },
+        {
+            "id": "BE-89-MentoneGir",
+            "rank": 89,
+            "name": "Mentone Girls Secondary College",
+            "suburb": "3194",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                89
+            ],
+            "suburb_name": "Mentone",
+            "latitude": -37.9833,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-90-LutherColl",
+            "rank": 90,
+            "name": "Luther College",
+            "suburb": "3136",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                90
+            ],
+            "suburb_name": "Croydon North",
+            "latitude": -37.7833,
+            "longitude": 145.3
+        },
+        {
+            "id": "BE-91-GoodNewsLu",
+            "rank": 91,
+            "name": "Good News Lutheran College",
+            "suburb": "3029",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                91
+            ],
+            "suburb_name": "Truganina",
+            "latitude": -37.8167,
+            "longitude": 144.75
+        },
+        {
+            "id": "BE-92-FirbankGra",
+            "rank": 92,
+            "name": "Firbank Grammar School",
+            "suburb": "3186",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                92
+            ],
+            "suburb_name": "Dendy",
+            "latitude": -37.895,
+            "longitude": 145.0191
+        },
+        {
+            "id": "BE-93-HolyTrinit",
+            "rank": 93,
+            "name": "Holy Trinity Lutheran School",
+            "suburb": "3400",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                93
+            ],
+            "suburb_name": "Horsham",
+            "latitude": -36.7113,
+            "longitude": 142.1998
+        },
+        {
+            "id": "BE-94-GeelongGra",
+            "rank": 94,
+            "name": "Geelong Grammar School",
+            "suburb": "3214",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                94
+            ],
+            "suburb_name": "Norlane",
+            "latitude": -38.1014,
+            "longitude": 144.3542
+        },
+        {
+            "id": "BE-95-TheKingDav",
+            "rank": 95,
+            "name": "The King David School",
+            "suburb": "3143",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                95
+            ],
+            "suburb_name": "Armadale",
+            "latitude": -37.8554,
+            "longitude": 145.0205
+        },
+        {
+            "id": "BE-96-SienaColle",
+            "rank": 96,
+            "name": "Siena College",
+            "suburb": "3124",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                96
+            ],
+            "suburb_name": "Camberwell North",
+            "latitude": -37.8248,
+            "longitude": 145.0705
+        },
+        {
+            "id": "BE-97-Heatherton",
+            "rank": 97,
+            "name": "Heatherton Christian College",
+            "suburb": "3169",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                97
+            ],
+            "suburb_name": "Clarinda",
+            "latitude": -37.9333,
+            "longitude": 145.1167
+        },
+        {
+            "id": "BE-98-MentoneGra",
+            "rank": 98,
+            "name": "Mentone Grammar School",
+            "suburb": "3194",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                98
+            ],
+            "suburb_name": "Mentone",
+            "latitude": -37.9833,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-99-Overnewton",
+            "rank": 99,
+            "name": "Overnewton Anglican Community College",
+            "suburb": "3036",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                99
+            ],
+            "suburb_name": "Keilor North",
+            "latitude": -37.6963,
+            "longitude": 144.8047
+        },
+        {
+            "id": "BE-100-TheGeelong",
+            "rank": 100,
+            "name": "The Geelong College",
+            "suburb": "3351",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                100
+            ],
+            "suburb_name": "Chepstowe",
+            "latitude": -37.5833,
+            "longitude": 143.5
+        },
+        {
+            "id": "BE-101-OurLadyofS",
+            "rank": 101,
+            "name": "Our Lady of Sion College",
+            "suburb": "3128",
+            "type": "Catholic",
+            "score_2023": 92.0,
+            "rank_history": [
+                101
+            ],
+            "suburb_name": "Box Hill South",
+            "latitude": -37.8324,
+            "longitude": 145.121
+        },
+        {
+            "id": "BE-102-ELTHAMColl",
+            "rank": 102,
+            "name": "ELTHAM College",
+            "suburb": "3095",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                102
+            ],
+            "suburb_name": "Research",
+            "latitude": -37.7,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-103-StAloysius",
+            "rank": 103,
+            "name": "St Aloysius' College",
+            "suburb": "3051",
+            "type": "Catholic",
+            "score_2023": 92.0,
+            "rank_history": [
+                103
+            ],
+            "suburb_name": "North Melbourne",
+            "latitude": -37.8,
+            "longitude": 144.9667
+        },
+        {
+            "id": "BE-104-GlenEiraCo",
+            "rank": 104,
+            "name": "Glen Eira College",
+            "suburb": "3145",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                104
+            ],
+            "suburb_name": "Malvern East",
+            "latitude": -37.874,
+            "longitude": 145.0425
+        },
+        {
+            "id": "BE-105-BrightonSe",
+            "rank": 105,
+            "name": "Brighton Secondary College",
+            "suburb": "3187",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                105
+            ],
+            "suburb_name": "North Road",
+            "latitude": -37.9667,
+            "longitude": 145.0167
+        },
+        {
+            "id": "BE-106-BlackburnH",
+            "rank": 106,
+            "name": "Blackburn High School",
+            "suburb": "3130",
+            "type": "Public",
+            "score_2023": 92.0,
+            "rank_history": [
+                106
+            ],
+            "suburb_name": "Blackburn North",
+            "latitude": -37.8093,
+            "longitude": 145.1518
+        },
+        {
+            "id": "BE-107-CobdenTech",
+            "rank": 107,
+            "name": "Cobden Technical School",
+            "suburb": "3266",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                107
+            ],
+            "suburb_name": "Jancourt East",
+            "latitude": -38.4143,
+            "longitude": 143.1039
+        },
+        {
+            "id": "BE-108-CornishCol",
+            "rank": 108,
+            "name": "Cornish College",
+            "suburb": "3175",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                108
+            ],
+            "suburb_name": "Dandenong East",
+            "latitude": -37.9833,
+            "longitude": 145.2
+        },
+        {
+            "id": "BE-109-SiriusColl",
+            "rank": 109,
+            "name": "Sirius College",
+            "suburb": "3047",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                109
+            ],
+            "suburb_name": "Dallas",
+            "latitude": -37.6708,
+            "longitude": 144.9354
+        },
+        {
+            "id": "BE-110-PrincesHil",
+            "rank": 110,
+            "name": "Princes Hill Secondary College",
+            "suburb": "3054",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                110
+            ],
+            "suburb_name": "Princes Hill",
+            "latitude": -37.7818,
+            "longitude": 144.9666
+        },
+        {
+            "id": "BE-111-GraceChris",
+            "rank": 111,
+            "name": "Grace Christian College Wodonga",
+            "suburb": "3691",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                111
+            ],
+            "suburb_name": "Killara",
+            "latitude": -36.1396,
+            "longitude": 146.9514
+        },
+        {
+            "id": "BE-112-Sandringha",
+            "rank": 112,
+            "name": "Sandringham College",
+            "suburb": "3191",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                112
+            ],
+            "suburb_name": "Sandringham",
+            "latitude": -37.95,
+            "longitude": 145.0
+        },
+        {
+            "id": "BE-113-CatholicLa",
+            "rank": 113,
+            "name": "Catholic Ladies College",
+            "suburb": "3095",
+            "type": "Catholic",
+            "score_2023": 92.0,
+            "rank_history": [
+                113
+            ],
+            "suburb_name": "Research",
+            "latitude": -37.7,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-114-PrestonHig",
+            "rank": 114,
+            "name": "Preston High School",
+            "suburb": "3072",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                114
+            ],
+            "suburb_name": "Preston",
+            "latitude": -37.75,
+            "longitude": 145.0167
+        },
+        {
+            "id": "BE-115-GippslandG",
+            "rank": 115,
+            "name": "Gippsland Grammar",
+            "suburb": "3850",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                115
+            ],
+            "suburb_name": "Wurruk",
+            "latitude": -38.1167,
+            "longitude": 147.0333
+        },
+        {
+            "id": "BE-116-OurLadyofM",
+            "rank": 116,
+            "name": "Our Lady of Mercy College",
+            "suburb": "3084",
+            "type": "Catholic",
+            "score_2023": 91.0,
+            "rank_history": [
+                116
+            ],
+            "suburb_name": "Viewbank",
+            "latitude": -37.7399,
+            "longitude": 145.0932
+        },
+        {
+            "id": "BE-117-Williamsto",
+            "rank": 117,
+            "name": "Williamstown High School",
+            "suburb": "3016",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                117
+            ],
+            "suburb_name": "Williamstown North",
+            "latitude": -37.8552,
+            "longitude": 144.8826
+        },
+        {
+            "id": "BE-118-BaysideChr",
+            "rank": 118,
+            "name": "Bayside Christian College",
+            "suburb": "3911",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                118
+            ],
+            "suburb_name": "Langwarrin South",
+            "latitude": -38.1987,
+            "longitude": 145.1807
+        },
+        {
+            "id": "BE-119-StaroftheS",
+            "rank": 119,
+            "name": "Star of the Sea College",
+            "suburb": "3186",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                119
+            ],
+            "suburb_name": "Dendy",
+            "latitude": -37.895,
+            "longitude": 145.0191
+        },
+        {
+            "id": "BE-120-ChederLevi",
+            "rank": 120,
+            "name": "Cheder Levi Yitzchok Inc",
+            "suburb": "3141",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                120
+            ],
+            "suburb_name": "South Yarra",
+            "latitude": -37.8333,
+            "longitude": 144.9833
+        },
+        {
+            "id": "BE-121-KewHighSch",
+            "rank": 121,
+            "name": "Kew High School",
+            "suburb": "3102",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                121
+            ],
+            "suburb_name": "Kew East",
+            "latitude": -37.7976,
+            "longitude": 145.0538
+        },
+        {
+            "id": "BE-122-LeiblerYav",
+            "rank": 122,
+            "name": "Leibler Yavneh College",
+            "suburb": "3162",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                122
+            ],
+            "suburb_name": "Caulfield South",
+            "latitude": -37.8956,
+            "longitude": 145.026
+        },
+        {
+            "id": "BE-123-StPaul'sAn",
+            "rank": 123,
+            "name": "St Paul's Anglican Grammar School",
+            "suburb": "3820",
+            "type": "Catholic",
+            "score_2023": 91.0,
+            "rank_history": [
+                123
+            ],
+            "suburb_name": "Warragul",
+            "latitude": -38.1591,
+            "longitude": 145.9312
+        },
+        {
+            "id": "BE-124-AvilaColle",
+            "rank": 124,
+            "name": "Avila College",
+            "suburb": "3149",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                124
+            ],
+            "suburb_name": "Syndal",
+            "latitude": -37.8742,
+            "longitude": 145.1479
+        },
+        {
+            "id": "BE-125-AshwoodHig",
+            "rank": 125,
+            "name": "Ashwood High School",
+            "suburb": "3147",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                125
+            ],
+            "suburb_name": "Ashwood",
+            "latitude": -37.8666,
+            "longitude": 145.1055
+        },
+        {
+            "id": "BE-126-AitkenColl",
+            "rank": 126,
+            "name": "Aitken College",
+            "suburb": "3059",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                126
+            ],
+            "suburb_name": "Greenvale",
+            "latitude": -37.6333,
+            "longitude": 144.8667
+        },
+        {
+            "id": "BE-127-BrunswickS",
+            "rank": 127,
+            "name": "Brunswick Secondary College",
+            "suburb": "3056",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                127
+            ],
+            "suburb_name": "Brunswick",
+            "latitude": -37.7667,
+            "longitude": 144.9667
+        },
+        {
+            "id": "BE-128-MountScopu",
+            "rank": 128,
+            "name": "Mount Scopus Memorial College",
+            "suburb": "3125",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                128
+            ],
+            "suburb_name": "Burwood",
+            "latitude": -37.8505,
+            "longitude": 145.0949
+        },
+        {
+            "id": "BE-129-OurLadyoft",
+            "rank": 129,
+            "name": "Our Lady of the Sacred Heart College",
+            "suburb": "3204",
+            "type": "Catholic",
+            "score_2023": 90.0,
+            "rank_history": [
+                129
+            ],
+            "suburb_name": "Ormond",
+            "latitude": -37.9039,
+            "longitude": 145.0415
+        },
+        {
+            "id": "BE-130-CreekStree",
+            "rank": 130,
+            "name": "Creek Street Christian College",
+            "suburb": "3550",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                130
+            ],
+            "suburb_name": "Flora Hill",
+            "latitude": -36.7812,
+            "longitude": 144.2956
+        },
+        {
+            "id": "BE-131-KillesterC",
+            "rank": 131,
+            "name": "Killester College",
+            "suburb": "3171",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                131
+            ],
+            "suburb_name": "Sandown Village",
+            "latitude": -37.9457,
+            "longitude": 145.1581
+        },
+        {
+            "id": "BE-132-HillcrestC",
+            "rank": 132,
+            "name": "Hillcrest Christian College",
+            "suburb": "3978",
+            "type": "Catholic",
+            "score_2023": 90.0,
+            "rank_history": [
+                132
+            ],
+            "suburb_name": "Clyde North",
+            "latitude": -38.1167,
+            "longitude": 145.3333
+        },
+        {
+            "id": "BE-133-IslamicCol",
+            "rank": 133,
+            "name": "Islamic College Of Melbourne",
+            "suburb": "3029",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                133
+            ],
+            "suburb_name": "Truganina",
+            "latitude": -37.8167,
+            "longitude": 144.75
+        },
+        {
+            "id": "BE-134-StColumba'",
+            "rank": 134,
+            "name": "St Columba's College",
+            "suburb": "3040",
+            "type": "Catholic",
+            "score_2023": 90.0,
+            "rank_history": [
+                134
+            ],
+            "suburb_name": "Essendon",
+            "latitude": -37.7667,
+            "longitude": 144.9167
+        }
+    ]
+}

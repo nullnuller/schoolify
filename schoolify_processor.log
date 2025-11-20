@@ -1,0 +1,343 @@
+2025-05-14 19:44:17,531 - INFO - === Starting Schoolify Data Processing ===
+2025-05-14 19:44:17,532 - INFO - === Downloading Australian Postcodes Data ===
+2025-05-14 19:44:17,534 - INFO - File already exists: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\aus_postcodes.csv
+2025-05-14 19:44:17,534 - INFO - Extracting Victorian suburbs...
+2025-05-14 19:44:17,704 - INFO - Extracted 3229 Victorian suburbs
+2025-05-14 19:44:17,705 - INFO - Creating geocode cache...
+2025-05-14 19:44:17,737 - INFO - Created geocode cache with 0 entries
+2025-05-14 19:44:17,738 - INFO - === Fetching Victorian Government School Data ===
+2025-05-14 19:44:17,781 - INFO - Loaded 1 schools from existing file
+2025-05-14 19:44:17,781 - INFO - === Fetching Better Education School Rankings ===
+2025-05-14 19:44:17,838 - INFO - Using 2304 schools from existing data as base
+2025-05-14 19:44:17,838 - INFO - === Merging School Data from Different Sources ===
+2025-05-14 19:44:17,840 - INFO - Merged school data: 0 added, 0 updated
+2025-05-14 19:44:17,840 - INFO - === Adding Geocodes to Schools ===
+2025-05-14 19:44:17,841 - INFO - Loaded geocode cache with 0 entries
+2025-05-14 19:44:17,844 - INFO - Processed 100/2304 schools
+2025-05-14 19:44:17,844 - INFO - Processed 200/2304 schools
+2025-05-14 19:44:17,845 - INFO - Processed 300/2304 schools
+2025-05-14 19:44:17,846 - INFO - Processed 400/2304 schools
+2025-05-14 19:44:17,847 - INFO - Processed 500/2304 schools
+2025-05-14 19:44:17,849 - INFO - Processed 600/2304 schools
+2025-05-14 19:44:17,850 - INFO - Processed 700/2304 schools
+2025-05-14 19:44:17,850 - INFO - Processed 800/2304 schools
+2025-05-14 19:44:17,852 - INFO - Processed 900/2304 schools
+2025-05-14 19:44:17,852 - INFO - Processed 1000/2304 schools
+2025-05-14 19:44:17,853 - INFO - Processed 1100/2304 schools
+2025-05-14 19:44:17,854 - INFO - Processed 1200/2304 schools
+2025-05-14 19:44:17,856 - INFO - Processed 1300/2304 schools
+2025-05-14 19:44:17,857 - INFO - Processed 1400/2304 schools
+2025-05-14 19:44:17,858 - INFO - Processed 1500/2304 schools
+2025-05-14 19:44:17,858 - INFO - Processed 1600/2304 schools
+2025-05-14 19:44:17,860 - INFO - Processed 1700/2304 schools
+2025-05-14 19:44:17,861 - INFO - Processed 1800/2304 schools
+2025-05-14 19:44:17,863 - INFO - Processed 1900/2304 schools
+2025-05-14 19:44:17,863 - INFO - Processed 2000/2304 schools
+2025-05-14 19:44:17,865 - INFO - Processed 2100/2304 schools
+2025-05-14 19:44:17,866 - INFO - Processed 2200/2304 schools
+2025-05-14 19:44:17,868 - INFO - Processed 2300/2304 schools
+2025-05-14 19:44:17,938 - INFO - Geocoding complete: 0 already had coordinates, 0 newly geocoded, 2304 failed
+2025-05-14 19:44:17,940 - INFO - === Processing VCAA Achievement Data ===
+2025-05-14 19:44:17,998 - ERROR - Error processing VCAA data for 2021: could not convert string to float: '-'
+2025-05-14 19:44:18,256 - ERROR - Error processing VCAA data for 2022: 'School'
+2025-05-14 19:44:18,504 - ERROR - Error processing VCAA data for 2023: could not convert string to float: '-'
+2025-05-14 19:44:18,555 - ERROR - Error processing VCAA data for 2024: could not convert string to float: '-'
+2025-05-14 19:44:18,567 - INFO - === Calculating School Rankings ===
+2025-05-14 19:44:18,570 - INFO - Calculated rankings for 0 secondary schools
+2025-05-14 19:44:18,580 - INFO - === Generating Geocode Database ===
+2025-05-14 19:44:18,655 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\geocode-db.js.20250514_194418.bak
+2025-05-14 19:44:18,657 - ERROR - Error generating geocode database: expected '}' before end of string
+2025-05-14 19:44:18,900 - INFO - === Updating Database with Comprehensive Data ===
+2025-05-14 19:44:18,910 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\school_data_final.json.20250514_194418.bak
+2025-05-14 19:44:18,941 - INFO - Loaded 2304 schools from existing database
+2025-05-14 19:44:19,157 - INFO - Updated database: 0 schools added, 2114 schools updated
+2025-05-14 19:44:19,163 - INFO - === Schoolify Data Processing Complete ===
+2025-05-14 20:02:57,285 - INFO - === Starting Schoolify Data Processing ===
+2025-05-14 20:02:57,286 - INFO - === Downloading Australian Postcodes Data ===
+2025-05-14 20:02:57,287 - INFO - File already exists: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\aus_postcodes.csv
+2025-05-14 20:02:57,288 - INFO - Extracting Victorian suburbs...
+2025-05-14 20:02:57,477 - INFO - Extracted 3229 Victorian suburbs
+2025-05-14 20:02:57,478 - INFO - Creating geocode cache...
+2025-05-14 20:02:57,482 - INFO - Created geocode cache with 0 entries
+2025-05-14 20:02:57,484 - INFO - === Fetching Victorian Government School Data ===
+2025-05-14 20:02:57,529 - INFO - Loaded 1 schools from existing file
+2025-05-14 20:02:57,531 - INFO - === Fetching Better Education School Rankings ===
+2025-05-14 20:02:57,617 - INFO - Using 2114 schools from existing data as base
+2025-05-14 20:02:57,618 - INFO - === Merging School Data from Different Sources ===
+2025-05-14 20:02:57,622 - INFO - Merged school data: 0 added, 0 updated
+2025-05-14 20:02:57,623 - INFO - === Adding Geocodes to Schools ===
+2025-05-14 20:02:57,625 - INFO - Loaded geocode cache with 0 entries
+2025-05-14 20:02:57,627 - INFO - Processed 100/2114 schools
+2025-05-14 20:02:57,630 - INFO - Processed 200/2114 schools
+2025-05-14 20:02:57,632 - INFO - Processed 300/2114 schools
+2025-05-14 20:02:57,634 - INFO - Processed 400/2114 schools
+2025-05-14 20:02:57,636 - INFO - Processed 500/2114 schools
+2025-05-14 20:02:57,639 - INFO - Processed 600/2114 schools
+2025-05-14 20:02:57,641 - INFO - Processed 700/2114 schools
+2025-05-14 20:02:57,643 - INFO - Processed 800/2114 schools
+2025-05-14 20:02:57,644 - INFO - Processed 900/2114 schools
+2025-05-14 20:02:57,645 - INFO - Processed 1000/2114 schools
+2025-05-14 20:02:57,648 - INFO - Processed 1100/2114 schools
+2025-05-14 20:02:57,650 - INFO - Processed 1200/2114 schools
+2025-05-14 20:02:57,652 - INFO - Processed 1300/2114 schools
+2025-05-14 20:02:57,654 - INFO - Processed 1400/2114 schools
+2025-05-14 20:02:57,656 - INFO - Processed 1500/2114 schools
+2025-05-14 20:02:57,657 - INFO - Processed 1600/2114 schools
+2025-05-14 20:02:57,657 - INFO - Processed 1700/2114 schools
+2025-05-14 20:02:57,659 - INFO - Processed 1800/2114 schools
+2025-05-14 20:02:57,660 - INFO - Processed 1900/2114 schools
+2025-05-14 20:02:57,662 - INFO - Processed 2000/2114 schools
+2025-05-14 20:02:57,663 - INFO - Processed 2100/2114 schools
+2025-05-14 20:02:57,733 - INFO - Geocoding complete: 0 already had coordinates, 0 newly geocoded, 2114 failed
+2025-05-14 20:02:57,735 - INFO - === Processing VCAA Achievement Data ===
+2025-05-14 20:02:57,792 - ERROR - Error processing VCAA data for 2021: could not convert string to float: 'I/D'
+2025-05-14 20:02:58,233 - INFO - Processed VCAA data for 2022: 585 schools
+2025-05-14 20:02:58,280 - ERROR - Error processing VCAA data for 2023: could not convert string to float: 'I/D'
+2025-05-14 20:02:58,335 - ERROR - Error processing VCAA data for 2024: could not convert string to float: 'I/D'
+2025-05-14 20:02:58,365 - INFO - Saved combined VCAA data with 585 records
+2025-05-14 20:02:58,366 - INFO - === Calculating School Rankings ===
+2025-05-14 20:09:06,043 - INFO - === Starting Schoolify Data Processing ===
+2025-05-14 20:09:06,044 - INFO - === Downloading Australian Postcodes Data ===
+2025-05-14 20:09:06,045 - INFO - File already exists: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\aus_postcodes.csv
+2025-05-14 20:09:06,047 - INFO - Extracting Victorian suburbs...
+2025-05-14 20:09:06,337 - INFO - Extracted 3229 Victorian suburbs
+2025-05-14 20:09:06,345 - INFO - Creating geocode cache...
+2025-05-14 20:09:06,358 - INFO - Created geocode cache with 0 entries
+2025-05-14 20:09:06,380 - INFO - === Fetching Victorian Government School Data ===
+2025-05-14 20:09:06,521 - INFO - Loaded 1 schools from existing file
+2025-05-14 20:09:06,532 - INFO - === Fetching Better Education School Rankings ===
+2025-05-14 20:09:06,623 - INFO - Using 2114 schools from existing data as base
+2025-05-14 20:09:06,625 - INFO - === Merging School Data from Different Sources ===
+2025-05-14 20:09:06,628 - INFO - Merged school data: 0 added, 0 updated
+2025-05-14 20:09:06,629 - INFO - === Adding Geocodes to Schools ===
+2025-05-14 20:09:06,630 - INFO - Loaded geocode cache with 0 entries
+2025-05-14 20:09:06,632 - INFO - Processed 100/2114 schools
+2025-05-14 20:09:06,632 - INFO - Processed 200/2114 schools
+2025-05-14 20:09:06,633 - INFO - Processed 300/2114 schools
+2025-05-14 20:09:06,633 - INFO - Processed 400/2114 schools
+2025-05-14 20:09:06,634 - INFO - Processed 500/2114 schools
+2025-05-14 20:09:06,634 - INFO - Processed 600/2114 schools
+2025-05-14 20:09:06,635 - INFO - Processed 700/2114 schools
+2025-05-14 20:09:06,635 - INFO - Processed 800/2114 schools
+2025-05-14 20:09:06,635 - INFO - Processed 900/2114 schools
+2025-05-14 20:09:06,636 - INFO - Processed 1000/2114 schools
+2025-05-14 20:09:06,637 - INFO - Processed 1100/2114 schools
+2025-05-14 20:09:06,637 - INFO - Processed 1200/2114 schools
+2025-05-14 20:09:06,638 - INFO - Processed 1300/2114 schools
+2025-05-14 20:09:06,640 - INFO - Processed 1400/2114 schools
+2025-05-14 20:09:06,640 - INFO - Processed 1500/2114 schools
+2025-05-14 20:09:06,643 - INFO - Processed 1600/2114 schools
+2025-05-14 20:09:06,644 - INFO - Processed 1700/2114 schools
+2025-05-14 20:09:06,645 - INFO - Processed 1800/2114 schools
+2025-05-14 20:09:06,647 - INFO - Processed 1900/2114 schools
+2025-05-14 20:09:06,649 - INFO - Processed 2000/2114 schools
+2025-05-14 20:09:06,651 - INFO - Processed 2100/2114 schools
+2025-05-14 20:09:06,745 - INFO - Geocoding complete: 0 already had coordinates, 0 newly geocoded, 2114 failed
+2025-05-14 20:09:06,750 - INFO - === Processing VCAA Achievement Data ===
+2025-05-14 20:09:06,844 - INFO - Processed VCAA data for 2021: 590 schools
+2025-05-14 20:09:06,915 - ERROR - Error processing VCAA data for 2022: 'School' column not found
+2025-05-14 20:09:06,917 - ERROR - Available columns: ['Adass Israel School', 'Unnamed: 1', 'Unnamed: 2', 'ELSTERNWICK', '5', '4', 'Unnamed: 6', '37', '53', '37.1', '-', '-.1', '-.2', '95', '94', '-.3', '-.4']
+2025-05-14 20:09:06,990 - INFO - Processed VCAA data for 2023: 598 schools
+2025-05-14 20:09:07,045 - INFO - Processed VCAA data for 2024: 602 schools
+2025-05-14 20:09:07,046 - INFO - === Calculating School Rankings ===
+2025-05-14 20:12:43,976 - INFO - === Starting Schoolify Data Processing ===
+2025-05-14 20:12:43,976 - INFO - === Downloading Australian Postcodes Data ===
+2025-05-14 20:12:43,978 - INFO - File already exists: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\aus_postcodes.csv
+2025-05-14 20:12:43,979 - INFO - Extracting Victorian suburbs...
+2025-05-14 20:12:44,209 - INFO - Extracted 3229 Victorian suburbs
+2025-05-14 20:12:44,211 - INFO - Creating geocode cache...
+2025-05-14 20:12:44,214 - INFO - Created geocode cache with 0 entries
+2025-05-14 20:12:44,217 - INFO - === Fetching Victorian Government School Data ===
+2025-05-14 20:12:44,243 - INFO - Loaded 1 schools from existing file
+2025-05-14 20:12:44,246 - INFO - === Fetching Better Education School Rankings ===
+2025-05-14 20:12:44,273 - INFO - Using 2114 schools from existing data as base
+2025-05-14 20:12:44,275 - INFO - === Merging School Data from Different Sources ===
+2025-05-14 20:12:44,279 - INFO - Merged school data: 0 added, 0 updated
+2025-05-14 20:12:44,280 - INFO - === Adding Geocodes to Schools ===
+2025-05-14 20:12:44,284 - INFO - Loaded geocode cache with 0 entries
+2025-05-14 20:12:44,286 - INFO - Processed 100/2114 schools
+2025-05-14 20:12:44,288 - INFO - Processed 200/2114 schools
+2025-05-14 20:12:44,291 - INFO - Processed 300/2114 schools
+2025-05-14 20:12:44,292 - INFO - Processed 400/2114 schools
+2025-05-14 20:12:44,295 - INFO - Processed 500/2114 schools
+2025-05-14 20:12:44,296 - INFO - Processed 600/2114 schools
+2025-05-14 20:12:44,299 - INFO - Processed 700/2114 schools
+2025-05-14 20:12:44,300 - INFO - Processed 800/2114 schools
+2025-05-14 20:12:44,302 - INFO - Processed 900/2114 schools
+2025-05-14 20:12:44,306 - INFO - Processed 1000/2114 schools
+2025-05-14 20:12:44,307 - INFO - Processed 1100/2114 schools
+2025-05-14 20:12:44,307 - INFO - Processed 1200/2114 schools
+2025-05-14 20:12:44,309 - INFO - Processed 1300/2114 schools
+2025-05-14 20:12:44,310 - INFO - Processed 1400/2114 schools
+2025-05-14 20:12:44,311 - INFO - Processed 1500/2114 schools
+2025-05-14 20:12:44,313 - INFO - Processed 1600/2114 schools
+2025-05-14 20:12:44,314 - INFO - Processed 1700/2114 schools
+2025-05-14 20:12:44,316 - INFO - Processed 1800/2114 schools
+2025-05-14 20:12:44,318 - INFO - Processed 1900/2114 schools
+2025-05-14 20:12:44,322 - INFO - Processed 2000/2114 schools
+2025-05-14 20:12:44,323 - INFO - Processed 2100/2114 schools
+2025-05-14 20:12:44,375 - INFO - Geocoding complete: 0 already had coordinates, 0 newly geocoded, 2114 failed
+2025-05-14 20:12:44,377 - INFO - === Processing VCAA Achievement Data ===
+2025-05-14 20:12:44,421 - INFO - Processed VCAA data for 2021: 590 schools
+2025-05-14 20:12:44,436 - ERROR - Error processing VCAA data for 2022: 'School' column not found
+2025-05-14 20:12:44,437 - ERROR - Available columns: ['Adass Israel School', 'Unnamed: 1', 'Unnamed: 2', 'ELSTERNWICK', '5', '4', 'Unnamed: 6', '37', '53', '37.1', '-', '-.1', '-.2', '95', '94', '-.3', '-.4']
+2025-05-14 20:12:44,467 - INFO - Processed VCAA data for 2023: 598 schools
+2025-05-14 20:12:44,499 - INFO - Processed VCAA data for 2024: 602 schools
+2025-05-14 20:12:44,499 - INFO - === Calculating School Rankings ===
+2025-05-14 20:12:44,520 - INFO - === Generating Geocode Database ===
+2025-05-14 20:12:44,526 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\geocode-db.js.20250514_201244.bak
+2025-05-14 20:12:44,531 - INFO - Generated geocode database with 3229 suburbs
+2025-05-14 20:12:44,709 - INFO - === Updating Database with Comprehensive Data ===
+2025-05-14 20:12:44,721 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\school_data_final.json.20250514_201244.bak
+2025-05-14 20:12:44,751 - INFO - Loaded 2114 schools from existing database
+2025-05-14 20:12:44,943 - INFO - Updated database: 0 schools added, 2114 schools updated
+2025-05-14 20:12:44,946 - INFO - === Schoolify Data Processing Complete ===
+2025-05-14 20:23:21,005 - INFO - === Starting Schoolify Data Processing ===
+2025-05-14 20:23:21,006 - INFO - === Downloading Australian Postcodes Data ===
+2025-05-14 20:23:21,008 - INFO - File already exists: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\aus_postcodes.csv
+2025-05-14 20:23:21,010 - INFO - Extracting Victorian suburbs...
+2025-05-14 20:23:21,167 - INFO - Extracted 3229 Victorian suburbs
+2025-05-14 20:23:21,168 - INFO - Creating geocode cache...
+2025-05-14 20:23:21,171 - INFO - Created geocode cache with 0 entries
+2025-05-14 20:23:21,172 - INFO - === Fetching Victorian Government School Data ===
+2025-05-14 20:23:21,192 - INFO - Loaded 1 schools from existing file
+2025-05-14 20:23:21,193 - INFO - === Fetching Better Education School Rankings ===
+2025-05-14 20:23:21,220 - INFO - Using 2114 schools from existing data as base
+2025-05-14 20:23:21,222 - INFO - === Merging School Data from Different Sources ===
+2025-05-14 20:23:21,225 - INFO - Merged school data: 0 added, 0 updated
+2025-05-14 20:23:21,227 - INFO - === Adding Geocodes to Schools ===
+2025-05-14 20:23:21,232 - INFO - Loaded geocode cache with 0 entries
+2025-05-14 20:23:21,233 - INFO - Processed 100/2114 schools
+2025-05-14 20:23:21,238 - INFO - Processed 200/2114 schools
+2025-05-14 20:23:21,241 - INFO - Processed 300/2114 schools
+2025-05-14 20:23:21,243 - INFO - Processed 400/2114 schools
+2025-05-14 20:23:21,246 - INFO - Processed 500/2114 schools
+2025-05-14 20:23:21,248 - INFO - Processed 600/2114 schools
+2025-05-14 20:23:21,250 - INFO - Processed 700/2114 schools
+2025-05-14 20:23:21,251 - INFO - Processed 800/2114 schools
+2025-05-14 20:23:21,253 - INFO - Processed 900/2114 schools
+2025-05-14 20:23:21,255 - INFO - Processed 1000/2114 schools
+2025-05-14 20:23:21,260 - INFO - Processed 1100/2114 schools
+2025-05-14 20:23:21,261 - INFO - Processed 1200/2114 schools
+2025-05-14 20:23:21,262 - INFO - Processed 1300/2114 schools
+2025-05-14 20:23:21,263 - INFO - Processed 1400/2114 schools
+2025-05-14 20:23:21,265 - INFO - Processed 1500/2114 schools
+2025-05-14 20:23:21,265 - INFO - Processed 1600/2114 schools
+2025-05-14 20:23:21,265 - INFO - Processed 1700/2114 schools
+2025-05-14 20:23:21,268 - INFO - Processed 1800/2114 schools
+2025-05-14 20:23:21,269 - INFO - Processed 1900/2114 schools
+2025-05-14 20:23:21,271 - INFO - Processed 2000/2114 schools
+2025-05-14 20:23:21,272 - INFO - Processed 2100/2114 schools
+2025-05-14 20:23:21,313 - INFO - Geocoding complete: 0 already had coordinates, 0 newly geocoded, 2114 failed
+2025-05-14 20:23:21,315 - INFO - === Processing VCAA Achievement Data ===
+2025-05-14 20:23:21,348 - INFO - Processed VCAA data for 2021: 590 schools
+2025-05-14 20:23:21,360 - ERROR - Error processing VCAA data for 2022: 'School' column not found
+2025-05-14 20:23:21,362 - ERROR - Available columns: ['Adass Israel School', 'Unnamed: 1', 'Unnamed: 2', 'ELSTERNWICK', '5', '4', 'Unnamed: 6', '37', '53', '37.1', '-', '-.1', '-.2', '95', '94', '-.3', '-.4']
+2025-05-14 20:23:21,402 - INFO - Processed VCAA data for 2023: 598 schools
+2025-05-14 20:23:21,445 - INFO - Processed VCAA data for 2024: 602 schools
+2025-05-14 20:23:21,446 - INFO - === Calculating School Rankings ===
+2025-05-14 20:32:17,569 - INFO - === Starting Schoolify Data Processing ===
+2025-05-14 20:32:17,570 - INFO - === Downloading Australian Postcodes Data ===
+2025-05-14 20:32:17,571 - INFO - File already exists: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\aus_postcodes.csv
+2025-05-14 20:32:17,572 - INFO - Extracting Victorian suburbs...
+2025-05-14 20:32:17,775 - INFO - Extracted 3229 Victorian suburbs
+2025-05-14 20:32:17,777 - INFO - Creating geocode cache...
+2025-05-14 20:32:17,781 - INFO - Created geocode cache with 0 entries
+2025-05-14 20:32:17,784 - INFO - === Fetching Victorian Government School Data ===
+2025-05-14 20:32:17,871 - INFO - Loaded 1 schools from existing file
+2025-05-14 20:32:17,873 - INFO - === Fetching Better Education School Rankings ===
+2025-05-14 20:32:17,955 - INFO - Using 2114 schools from existing data as base
+2025-05-14 20:32:17,958 - INFO - === Merging School Data from Different Sources ===
+2025-05-14 20:32:17,961 - INFO - Merged school data: 0 added, 0 updated
+2025-05-14 20:32:17,963 - INFO - === Adding Geocodes to Schools ===
+2025-05-14 20:32:17,966 - INFO - Loaded geocode cache with 0 entries
+2025-05-14 20:32:17,968 - INFO - Processed 100/2114 schools
+2025-05-14 20:32:17,969 - INFO - Processed 200/2114 schools
+2025-05-14 20:32:17,971 - INFO - Processed 300/2114 schools
+2025-05-14 20:32:17,973 - INFO - Processed 400/2114 schools
+2025-05-14 20:32:17,978 - INFO - Processed 500/2114 schools
+2025-05-14 20:32:17,980 - INFO - Processed 600/2114 schools
+2025-05-14 20:32:17,982 - INFO - Processed 700/2114 schools
+2025-05-14 20:32:17,986 - INFO - Processed 800/2114 schools
+2025-05-14 20:32:17,988 - INFO - Processed 900/2114 schools
+2025-05-14 20:32:17,990 - INFO - Processed 1000/2114 schools
+2025-05-14 20:32:17,994 - INFO - Processed 1100/2114 schools
+2025-05-14 20:32:17,998 - INFO - Processed 1200/2114 schools
+2025-05-14 20:32:18,001 - INFO - Processed 1300/2114 schools
+2025-05-14 20:32:18,004 - INFO - Processed 1400/2114 schools
+2025-05-14 20:32:18,006 - INFO - Processed 1500/2114 schools
+2025-05-14 20:32:18,009 - INFO - Processed 1600/2114 schools
+2025-05-14 20:32:18,011 - INFO - Processed 1700/2114 schools
+2025-05-14 20:32:18,014 - INFO - Processed 1800/2114 schools
+2025-05-14 20:32:18,018 - INFO - Processed 1900/2114 schools
+2025-05-14 20:32:18,023 - INFO - Processed 2000/2114 schools
+2025-05-14 20:32:18,027 - INFO - Processed 2100/2114 schools
+2025-05-14 20:32:18,172 - INFO - Geocoding complete: 0 already had coordinates, 0 newly geocoded, 2114 failed
+2025-05-14 20:32:18,173 - INFO - === Processing VCAA Achievement Data ===
+2025-05-14 20:32:18,271 - INFO - Processed VCAA data for 2021: 590 schools
+2025-05-14 20:32:18,474 - ERROR - Error processing VCAA data for 2022: 'School' column not found
+2025-05-14 20:32:18,475 - ERROR - Available columns: ['Adass Israel School', 'Unnamed: 1', 'Unnamed: 2', 'ELSTERNWICK', '5', '4', 'Unnamed: 6', '37', '53', '37.1', '-', '-.1', '-.2', '95', '94', '-.3', '-.4']
+2025-05-14 20:32:18,604 - INFO - Processed VCAA data for 2023: 598 schools
+2025-05-14 20:32:18,683 - INFO - Processed VCAA data for 2024: 602 schools
+2025-05-14 20:32:18,684 - INFO - === Calculating School Rankings ===
+2025-05-14 20:32:18,689 - INFO - Calculated rankings for 2114 schools
+2025-05-14 20:32:18,703 - INFO - === Generating Geocode Database ===
+2025-05-14 20:32:18,766 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\geocode-db.js.20250514_203218.bak
+2025-05-14 20:32:18,771 - INFO - Generated geocode database with 3229 suburbs
+2025-05-14 20:32:19,018 - INFO - === Updating Database with Comprehensive Data ===
+2025-05-14 20:32:19,027 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\school_data_final.json.20250514_203219.bak
+2025-05-14 20:32:19,051 - INFO - Loaded 2114 schools from existing database
+2025-05-14 20:32:19,239 - INFO - Updated database: 0 schools added, 2114 schools updated
+2025-05-14 20:32:19,240 - INFO - === Schoolify Data Processing Complete ===
+2025-05-14 20:37:06,537 - INFO - === Starting Schoolify Data Processing ===
+2025-05-14 20:37:06,538 - INFO - === Downloading Australian Postcodes Data ===
+2025-05-14 20:37:06,539 - INFO - File already exists: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\aus_postcodes.csv
+2025-05-14 20:37:06,540 - INFO - Extracting Victorian suburbs...
+2025-05-14 20:37:06,693 - INFO - Extracted 3229 Victorian suburbs
+2025-05-14 20:37:06,694 - INFO - Creating geocode cache...
+2025-05-14 20:37:06,699 - INFO - Created geocode cache with 0 entries
+2025-05-14 20:37:06,700 - INFO - === Fetching Victorian Government School Data ===
+2025-05-14 20:37:06,728 - INFO - Loaded 1 schools from existing file
+2025-05-14 20:37:06,729 - INFO - === Fetching Better Education School Rankings ===
+2025-05-14 20:37:06,761 - INFO - Using 2114 schools from existing data as base
+2025-05-14 20:37:06,762 - INFO - === Merging School Data from Different Sources ===
+2025-05-14 20:37:06,768 - INFO - Merged school data: 0 added, 0 updated
+2025-05-14 20:37:06,772 - INFO - === Adding Geocodes to Schools ===
+2025-05-14 20:37:06,776 - INFO - Loaded geocode cache with 0 entries
+2025-05-14 20:37:06,778 - INFO - Processed 100/2114 schools
+2025-05-14 20:37:06,780 - INFO - Processed 200/2114 schools
+2025-05-14 20:37:06,783 - INFO - Processed 300/2114 schools
+2025-05-14 20:37:06,785 - INFO - Processed 400/2114 schools
+2025-05-14 20:37:06,787 - INFO - Processed 500/2114 schools
+2025-05-14 20:37:06,788 - INFO - Processed 600/2114 schools
+2025-05-14 20:37:06,789 - INFO - Processed 700/2114 schools
+2025-05-14 20:37:06,792 - INFO - Processed 800/2114 schools
+2025-05-14 20:37:06,793 - INFO - Processed 900/2114 schools
+2025-05-14 20:37:06,796 - INFO - Processed 1000/2114 schools
+2025-05-14 20:37:06,799 - INFO - Processed 1100/2114 schools
+2025-05-14 20:37:06,802 - INFO - Processed 1200/2114 schools
+2025-05-14 20:37:06,805 - INFO - Processed 1300/2114 schools
+2025-05-14 20:37:06,810 - INFO - Processed 1400/2114 schools
+2025-05-14 20:37:06,812 - INFO - Processed 1500/2114 schools
+2025-05-14 20:37:06,818 - INFO - Processed 1600/2114 schools
+2025-05-14 20:37:06,821 - INFO - Processed 1700/2114 schools
+2025-05-14 20:37:06,825 - INFO - Processed 1800/2114 schools
+2025-05-14 20:37:06,827 - INFO - Processed 1900/2114 schools
+2025-05-14 20:37:06,830 - INFO - Processed 2000/2114 schools
+2025-05-14 20:37:06,833 - INFO - Processed 2100/2114 schools
+2025-05-14 20:37:06,889 - INFO - Geocoding complete: 0 already had coordinates, 0 newly geocoded, 2114 failed
+2025-05-14 20:37:06,892 - INFO - === Processing VCAA Achievement Data ===
+2025-05-14 20:37:07,055 - INFO - Processed VCAA data for 2021: 590 schools
+2025-05-14 20:37:07,056 - WARNING - VCAA data file for 2022 not found: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\downloads\2022SeniorSecondaryCompletionAndAchievementInformation.csv
+2025-05-14 20:37:07,178 - INFO - Processed VCAA data for 2023: 598 schools
+2025-05-14 20:37:07,263 - INFO - Processed VCAA data for 2024: 602 schools
+2025-05-14 20:37:07,264 - INFO - === Calculating School Rankings ===
+2025-05-14 20:37:07,267 - INFO - Calculated rankings for 2114 schools
+2025-05-14 20:37:07,274 - INFO - === Generating Geocode Database ===
+2025-05-14 20:37:07,280 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\geocode-db.js.20250514_203707.bak
+2025-05-14 20:37:07,287 - INFO - Generated geocode database with 3229 suburbs
+2025-05-14 20:37:07,417 - INFO - === Updating Database with Comprehensive Data ===
+2025-05-14 20:37:07,423 - INFO - Created backup: C:\Users\AMahmood\Downloads\myUtilities\Schoolify\data\backups\school_data_final.json.20250514_203707.bak
+2025-05-14 20:37:07,447 - INFO - Loaded 2114 schools from existing database
+2025-05-14 20:37:07,632 - INFO - Updated database: 0 schools added, 2114 schools updated
+2025-05-14 20:37:07,634 - INFO - === Schoolify Data Processing Complete ===

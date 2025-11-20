@@ -22,28 +22,41 @@ This file tracks the tasks for the Schoolify project.
 - [x] Develop filtering options (UI and basic logic)
 - [x] Implement rank slider filter (UI and logic)
 - [x] Implement filtering updates for table, charts, and stats
+- [x] Add school level filter (UI and logic)
 - [x] Develop sorting options (by Rank, Name, Suburb, Type, Score, Distance)
 - [x] Implement data visualization (basic charts for rank/type distribution)
 - [x] Research geocoding options (API/database) for obtaining Lat/Lon (e.g., Geoapify, geocode.maps.co, Nominatim)
-- [ ] **Decision:** Choose a geocoding service (e.g., Geoapify, geocode.maps.co)
-- [ ] **Implementation:** Integrate the chosen geocoding service into data processing (likely `clean_data.py` or a new script) to add Lat/Lon to `school_data_final.json`
-- [ ] Implement distance calculation (e.g., Haversine formula) in `script.js` using geocoded data
-- [ ] Integrate VCAA achievement data into main dataset and analysis (Initial integration in `data_comparison.py` done)
-- [ ] Add distance display and filtering options to the UI
-- [ ] Integrate map view (requires Lat/Lon and potentially API key)
+- [x] **Decision:** Choose a geocoding service (e.g., Geoapify, geocode.maps.co) - *Chose Nominatim via `add_geocodes.py`*
+- [x] **Implementation:** Integrate the chosen geocoding service into data processing (likely `clean_data.py` or a new script) to add Lat/Lon to `school_data_final.json` - *Implemented in `add_geocodes.py`*
+- [x] Implement distance calculation (e.g., Haversine formula) in `script.js` using geocoded data
+- [x] Fully integrate VCAA achievement data (median scores) into main dataset and frontend display
+- [x] Implement distance filtering based on UI slider (`js/data.js` & `js/events.js`)
+- [x] Add distance display to results table (and ensure it's calculated and shown correctly)
+- [ ] Implement interactive map view (e.g., using Leaflet) to display school locations
+- [x] Implement side-by-side school comparison feature
+- [x] Develop a unified ranking system (`rank_schools.py`) based on combined academic metrics.
+
+- [ ] Integrate `processed_rankings.csv` into the main application/visualization.
+- [ ] Refine weighting, normalization, and school name standardization in `rank_schools.py` based on feedback or further analysis.
 
 ## Bug Fixes
 
-- [ ] Fix `update_database.py` self-copy error (Noted in CHANGELOG 0.6.0)
+- [x] Ensure distance column shows calculated values, not 'undefined km'.
+- [x] Ensure rank and distance sliders display their current values.
+- [x] Ensure Max Distance filter uses 50km and is reflected in UI.
+- [x] Use comprehensive dataset (`school_data_final.json`) for all Victorian high schools and ranking info.
+- [x] Refine rank filter to include unranked schools when slider is at max.
+- [ ] Investigate and fix `update_database.py` self-copy error (Noted in CHANGELOG 0.6.0)
 
 ## UI/UX Improvements
 
 - [x] Enhance visual appearance with updated CSS
 - [x] Improve layout and responsiveness
+- [ ] Refine UI elements for clarity and ease of use
 
 ## Documentation & Maintenance
 
-- [ ] Update `README.md` with project details and usage instructions
+- [x] Update `README.md` with comprehensive project details, setup, and usage instructions
 - [x] Maintain `CHANGELOG.md` with significant changes
-- [ ] Add comments to code
-- [ ] Write unit tests
+- [ ] Add further comments to code for clarity
+- [ ] Consider adding unit/integration tests

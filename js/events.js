@@ -64,30 +64,34 @@ async function handleResetWeights() {
 // Handles the main search functionality when the search button is clicked or Enter is pressed
 async function handleSearch() {
     const location = DOM.locationInput.value.trim();
-    console.log('[Events] Search initiated for:', location);
+    console.log('[Events] Search initiated for location:', location);
     if (!location) {
         alert('Please enter a location (suburb or postcode).');
         return;
     }
 
-    // Show loading indicator (implementation needed in UI module)
-    // UI.showLoading();
+    try {
+        // Show loading indicator (implementation needed in UI module)
+        // UI.showLoading();
 
-    // Fetch results based on the new location
-    const nearbySchools = await fetchAndDisplayResults(location);
+        // Fetch results based on the location
+        const nearbySchools = await Data.fetchAndDisplayResults(location);
 
-    // Hide loading indicator (implementation needed in UI module)
-    // UI.hideLoading();
+        // Hide loading indicator (implementation needed in UI module)
+        // UI.hideLoading();
 
-    if (nearbySchools) {
-        // If location search is successful, apply current filters to the new results
-        await handleFilter();
-    } else {
-        // Handle case where geocoding or fetching failed (error displayed in fetchAndDisplayResults)
-        // Optionally clear the table or show a specific message
-        UI.displaySchoolTable([], 'Search Error');
-        UI.displayTrendCharts({ rankDistribution: { datasets: [{ data: [] }] }, typeDistribution: { datasets: [{ data: [] }] } }, 'No Data');
-        UI.displayStatistics({ totalSchools: 0 });
+        if (nearbySchools) {
+            // If location search is successful, apply current filters to the new results
+            await handleFilter();
+        } else {
+            // Handle case where geocoding or fetching failed
+            UI.displaySchoolTable([], 'Search Error');
+            UI.displayTrendCharts({ rankDistribution: { datasets: [{ data: [] }] }, typeDistribution: { datasets: [{ data: [] }] } }, 'No Data');
+            UI.displayStatistics({ totalSchools: 0 });
+        }
+    } catch (error) {
+        console.error('[Events] Error in search:', error);
+        alert('An error occurred during search. Please try again.');
     }
 }
 
@@ -135,78 +139,131 @@ export async function handleFilter() {
     console.log('[Events] Filter button clicked or filter event triggered.');
     // UI.showLoading(); // Consider adding loading state
 
-    const rankLimit = DOM.rankSlider ? parseInt(DOM.rankSlider.value, 10) : null;
-    const typeFilter = DOM.typeFilterSelect ? DOM.typeFilterSelect.value : '';
-    const distanceLimit = DOM.distanceSlider ? parseFloat(DOM.distanceSlider.value) : null;
-    const levelFilter = DOM.levelFilterSelect ? DOM.levelFilterSelect.value : '';
+    try {
+        const rankLimit = DOM.rankSlider ? parseInt(DOM.rankSlider.value, 10) : null;
+        const typeFilter = DOM.typeFilterSelect ? DOM.typeFilterSelect.value : '';
+        const distanceLimit = DOM.distanceSlider ? parseFloat(DOM.distanceSlider.value) : null;
+        const levelFilter = DOM.levelFilterSelect ? DOM.levelFilterSelect.value : '';
 
-    console.log(`[Events:handleFilter] Current filter values - Rank: ${rankLimit}, Type: ${typeFilter}, Distance: ${distanceLimit}km, Level: ${levelFilter}`);
+        console.log(`[Events:handleFilter] Current filter values - Rank: ${rankLimit}, Type: ${typeFilter}, Distance: ${distanceLimit}km, Level: ${levelFilter}`);
 
-    // Determine which dataset to filter:
-    // If a search has been performed, filter the results of that search (getCurrentDisplayedData).
-    // Otherwise (e.g., on initial load or if filters are changed without a new search),
-    // filter the full dataset.
-    // For simplicity and consistency, let's assume filtering always starts from a base set determined by the last search,
-    // or the full set if no search has been made yet or if we want to re-filter everything.
-    // The current logic in handleSearch calls handleFilter on nearbySchools, so getCurrentDisplayedData() is appropriate there.
-    // For initial load, or direct filter button press, we might want to use getFullSchoolData() if no location search has happened.
-    // However, fetchAndDisplayResults populates currentDisplayedData, so it should be the source.
+        // Determine which dataset to filter
+        let dataToFilter;
+        const locationValue = DOM.locationInput.value.trim();
 
-    let dataToFilter;
-    const locationValue = DOM.locationInput.value.trim();
-
-    if (locationValue) {
-        // A location search is active, use the results of that search
-        dataToFilter = Data.getLocationSearchResults();
-        if (!dataToFilter || dataToFilter.length === 0) {
-            console.warn('[Events:handleFilter] Location search is active, but no locationSearchResults found. This might indicate an issue or a search that yielded no results. Falling back to full data for safety, though ideally search should populate this.');
-            // Potentially, if locationSearchResults is empty after a search, it means the search itself found nothing.
-            // So, filtering an empty set is correct. However, if it's unexpectedly empty, this log helps.
-            // For now, let's assume if locationValue is present, getLocationSearchResults is the source, even if empty.
+        if (locationValue) {
+            // A location search is active, use the results of that search
+            dataToFilter = Data.getLocationSearchResults();
+            console.log(`[Events:handleFilter] Using locationSearchResults (${dataToFilter ? dataToFilter.length : 'null'} schools) as base for filtering because location '${locationValue}' is active.`);
+            
+            // Debug: Log sample of location search results
+            if (dataToFilter && dataToFilter.length > 0) {
+                console.log('[Events:handleFilter] Sample of location search results:', 
+                    dataToFilter.slice(0, 3).map(s => ({
+                        name: s.name, 
+                        suburb: s.suburb, 
+                        rank: s.rank, 
+                        distance: s.distance,
+                        vce_data: s.Median_VCE_Score ? 'Yes' : 'No'
+                    }))
+                );
+            }
+        } else {
+            // No location search active, use the full dataset
+            dataToFilter = Data.getFullSchoolData();
+            console.log(`[Events:handleFilter] Using fullSchoolData (${dataToFilter ? dataToFilter.length : 'null'} schools) as base for filtering.`);
+            
+            // Debug: Log sample of full data
+            if (dataToFilter && dataToFilter.length > 0) {
+                console.log('[Events:handleFilter] Sample of full school data:', 
+                    dataToFilter.slice(0, 3).map(s => ({
+                        name: s.name, 
+                        suburb: s.suburb, 
+                        rank: s.rank,
+                        vce_data: s.Median_VCE_Score ? 'Yes' : 'No'
+                    }))
+                );
+            }
         }
-        console.log(`[Events:handleFilter] Using locationSearchResults (${dataToFilter.length} schools) as base for filtering because location '${locationValue}' is active.`);
-    } else {
-        // No location search active, use the full dataset
-        dataToFilter = Data.getFullSchoolData();
-        console.log(`[Events:handleFilter] Using fullSchoolData (${dataToFilter ? dataToFilter.length : 'null'}) as base for filtering. Sample:`, dataToFilter && dataToFilter.length > 0 ? JSON.stringify(dataToFilter.slice(0,1)) : "Empty or null");
+
+        // If dataToFilter is still undefined or unexpectedly empty
+        if (!dataToFilter) {
+            console.warn('[Events:handleFilter] dataToFilter is undefined. Defaulting to an empty array to prevent errors.');
+            dataToFilter = [];
+        }
+        
+        // Ensure dataToFilter is always an array
+        dataToFilter = Array.isArray(dataToFilter) ? dataToFilter : [];
+
+        let effectiveDistanceLimit = distanceLimit; // Original distanceLimit from slider
+        if (!locationValue) {
+            // No location search active, distance filter should not apply
+            effectiveDistanceLimit = null;
+            console.log(`[Events:handleFilter] No location search active. Distance filter deactivated.`);
+        } else {
+            console.log(`[Events:handleFilter] Location '${locationValue}' is active. Distance limit: ${effectiveDistanceLimit !== null ? effectiveDistanceLimit + 'km' : 'Not set'}`);
+        }
+
+        // Debug: Check for schools with specific names before filtering
+        const debugSchoolNames = ['Sirius College', 'Sirius College - Meadow Fair', 'Sirius College - Eastmeadows'];
+        debugSchoolNames.forEach(name => {
+            const found = dataToFilter.filter(s => s.name && s.name.includes(name));
+            console.log(`[Events:handleFilter] Before filtering: Found ${found.length} schools matching "${name}"`);
+            if (found.length > 0) {
+                console.log('[Events:handleFilter] Sample match:', found[0]);
+            }
+        });
+
+        const filteredSchools = Data.filterData(dataToFilter, rankLimit, typeFilter, effectiveDistanceLimit, levelFilter);
+        console.log(`[Events:handleFilter] filterData returned ${filteredSchools ? filteredSchools.length : 'null'} schools.`);
+        
+        // Debug: Check for schools with specific names after filtering
+        debugSchoolNames.forEach(name => {
+            const found = filteredSchools.filter(s => s.name && s.name.includes(name));
+            console.log(`[Events:handleFilter] After filtering: Found ${found.length} schools matching "${name}"`);
+            if (found.length > 0) {
+                console.log('[Events:handleFilter] Sample match after filtering:', found[0]);
+            }
+        });
+        
+        Data.setCurrentDisplayedData(filteredSchools); // Update the global state of displayed data
+
+        // Update UI elements with the filtered data
+        const resultsTitleText = DOM.locationInput.value.trim() ? `Schools Near ${DOM.locationInput.value.trim()} Matching Filters` : 'All Schools Matching Filters';
+        UI.displaySchoolTable(filteredSchools, resultsTitleText);
+
+        try {
+            const trendData = Data.extractTrendData(filteredSchools);
+            UI.displayTrendCharts(trendData);
+            console.log('[Events:handleFilter] Trend charts displayed successfully');
+        } catch (chartError) {
+            console.error('[Events:handleFilter] Error generating trend charts:', chartError);
+            // Provide empty chart data to prevent UI errors
+            UI.displayTrendCharts({ rankDistribution: { datasets: [{ data: [] }] }, typeDistribution: { datasets: [{ data: [] }] } }, 'Error');
+        }
+
+        try {
+            const statistics = UI.calculateStatistics(filteredSchools);
+            UI.displayStatistics(filteredSchools, DOM.locationInput.value.trim() ? { lat: null, lng: null } : null);
+            console.log('[Events:handleFilter] Statistics displayed successfully');
+        } catch (statsError) {
+            console.error('[Events:handleFilter] Error calculating statistics:', statsError);
+            UI.displayStatistics({ totalSchools: filteredSchools.length });
+        }
+
+        try {
+            UI.displayMapMarkers(filteredSchools); // Update map with filtered schools
+            console.log('[Events:handleFilter] Map markers updated successfully');
+        } catch (mapError) {
+            console.error('[Events:handleFilter] Error updating map markers:', mapError);
+        }
+
+        // UI.hideLoading();
+        console.log('[Events:handleFilter] Filtering complete. UI updated.');
+    } catch (error) {
+        console.error('[Events:handleFilter] Critical error during filtering:', error);
+        alert('An error occurred while filtering schools. Please try again.');
     }
-
-    // If dataToFilter is still undefined or unexpectedly empty (e.g. initial load before fullSchoolData is ready, though unlikely here)
-    if (!dataToFilter) {
-        console.warn('[Events:handleFilter] dataToFilter is undefined. Defaulting to an empty array to prevent errors.');
-        dataToFilter = [];
-    }
-    // Ensure dataToFilter is always an array, as getLocationSearchResults or getFullSchoolData might not always return an array
-    dataToFilter = Array.isArray(dataToFilter) ? dataToFilter : [];
-
-    let effectiveDistanceLimit = distanceLimit; // Original distanceLimit from slider
-    if (!locationValue) {
-        // No location search active, distance filter should not apply based on the slider value
-        effectiveDistanceLimit = null;
-        console.log(`[Events:handleFilter] No location search active. Distance filter based on slider is deactivated. Rank, Type, Level filters will still apply to full dataset.`);
-    } else {
-        // Location search is active, use the distanceLimit from the slider (which could be null if slider is not present or has no value)
-        console.log(`[Events:handleFilter] Location '${locationValue}' is active. Distance limit from slider (${effectiveDistanceLimit !== null ? effectiveDistanceLimit + 'km' : 'Not set/applicable'}) will be considered by filterData for location search results.`);
-    }
-
-    const filteredSchools = Data.filterData(dataToFilter, rankLimit, typeFilter, effectiveDistanceLimit, levelFilter);
-    console.log(`[Events:handleFilter] filterData returned ${filteredSchools ? filteredSchools.length : 'null'} schools. Sample:`, filteredSchools && filteredSchools.length > 0 ? JSON.stringify(filteredSchools.slice(0,1)) : "Empty or null");
-    Data.setCurrentDisplayedData(filteredSchools); // Update the global state of displayed data
-
-    // Update UI elements with the filtered data
-    const resultsTitleText = DOM.locationInput.value.trim() ? `Schools Near ${DOM.locationInput.value.trim()} Matching Filters` : 'All Schools Matching Filters';
-    UI.displaySchoolTable(filteredSchools, resultsTitleText);
-
-    const trendData = Data.extractTrendData(filteredSchools);
-    UI.displayTrendCharts(trendData);
-
-    const statistics = Data.calculateStatistics(filteredSchools);
-    UI.displayStatistics(statistics);
-
-    UI.displayMapMarkers(filteredSchools); // Update map with filtered schools
-
-    // UI.hideLoading();
-    console.log('[Events:handleFilter] Filtering complete. UI updated.');
 }
 
 

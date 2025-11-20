@@ -1,0 +1,226 @@
+[
+  {
+    "school_name": "Melbourne High School",
+    "address": "Forrest Hill, South Yarra VIC 3141",
+    "suburb": "South Yarra",
+    "postcode": "3141",
+    "latitude": -37.8353997,
+    "longitude": 144.99314
+  },
+  {
+    "school_name": "The Mac.Robertson Girls' High School",
+    "address": "350-370 Kings Way, Melbourne VIC 3004",
+    "suburb": "Melbourne",
+    "postcode": "3004",
+    "latitude": -37.8361284,
+    "longitude": 144.9718383
+  },
+  {
+    "school_name": "Nossal High School",
+    "address": "40 Sir Gustav Nossal Bvd, Berwick VIC 3806",
+    "suburb": "Berwick",
+    "postcode": "3806",
+    "latitude": -38.0390425,
+    "longitude": 145.3333836
+  },
+  {
+    "school_name": "Suzanne Cory High School",
+    "address": "225 Hoppers Ln, Werribee VIC 3030",
+    "suburb": "Werribee",
+    "postcode": "3030",
+    "latitude": -37.8935671,
+    "longitude": 144.700048
+  },
+  {
+    "school_name": "Presbyterian Ladies' College",
+    "address": "141 Burwood Hwy, Burwood VIC 3125",
+    "suburb": "Burwood",
+    "postcode": "3125",
+    "latitude": -37.8485125,
+    "longitude": 145.1071608
+  },
+  {
+    "school_name": "Fintona Girls' School",
+    "address": "79 Balwyn Rd, Balwyn VIC 3103",
+    "suburb": "Balwyn",
+    "postcode": "3103",
+    "latitude": -37.8148067,
+    "longitude": 145.0801005
+  },
+  {
+    "school_name": "Ballarat Clarendon College",
+    "address": "1425 Sturt Street, Ballarat, VIC 3350",
+    "suburb": "Ballarat",
+    "postcode": "3350",
+    "latitude": -37.560066,
+    "longitude": 143.834585
+  },
+  {
+    "school_name": "Huntingtower School",
+    "address": "77 Waimarie Dr, Mount Waverley VIC 3149",
+    "suburb": "Mount Waverley",
+    "postcode": "3149",
+    "latitude": -37.877055,
+    "longitude": 145.1352277
+  },
+  {
+    "school_name": "Camberwell Grammar School",
+    "address": "55 Mont Albert Road, Canterbury VIC 3126",
+    "suburb": "Canterbury",
+    "postcode": "3126",
+    "latitude": -37.815573,
+    "longitude": 145.067341
+  },
+  {
+    "school_name": "Haileybury College",
+    "address": "855 Springvale Rd, Keysborough VIC 3173",
+    "suburb": "Keysborough",
+    "postcode": "3173",
+    "latitude": -37.9934198,
+    "longitude": 145.1443898
+  },
+  {
+    "school_name": "Lighthouse Christian College Cranbourne",
+    "address": "1785 S Gippsland Hwy, Cranbourne East VIC 3977",
+    "suburb": "Cranbourne East",
+    "postcode": "3977",
+    "latitude": -38.1391067,
+    "longitude": 145.307312
+  },
+  {
+    "school_name": "St Andrews Christian College",
+    "address": "130 Tyner Road, Wantirna South, VIC 3152",
+    "suburb": "Wantirna South",
+    "postcode": "3152",
+    "latitude": -37.873608,
+    "longitude": 145.244827
+  },
+  {
+    "school_name": "Camberwell Girls Grammar School",
+    "address": "2 Torrington St, Canterbury VIC 3126",
+    "suburb": "Canterbury",
+    "postcode": "3126",
+    "latitude": -37.8184497,
+    "longitude": 145.0595449
+  },
+  {
+    "school_name": "Melbourne Grammar School",
+    "address": "355 St Kilda Rd, Melbourne VIC 3004",
+    "suburb": "Melbourne",
+    "postcode": "3004",
+    "latitude": -37.8334144,
+    "longitude": 144.9759836
+  },
+  {
+    "school_name": "Korowa Anglican Girls' School",
+    "address": "10/16 Ranfurlie Cres, Glen Iris VIC 3146",
+    "suburb": "Glen Iris",
+    "postcode": "3146",
+    "latitude": -37.8609844,
+    "longitude": 145.0542048
+  },
+  {
+    "school_name": "Scotch College",
+    "address": "1 Morrison St, Hawthorn VIC 3122",
+    "suburb": "Hawthorn",
+    "postcode": "3122",
+    "latitude": -37.834218,
+    "longitude": 145.0246421
+  },
+  {
+    "school_name": "Harkaway Hills College",
+    "address": "30 Derrymore Drive, Narre Warren North VIC 3804",
+    "suburb": "Narre Warren North",
+    "postcode": "3804",
+    "latitude": -37.9750201,
+    "longitude": 145.3149726
+  },
+  {
+    "school_name": "The Knox School",
+    "address": "220 Burwood Hwy, Wantirna South VIC 3152",
+    "suburb": "Wantirna South",
+    "postcode": "3152",
+    "latitude": -37.8659258,
+    "longitude": 145.2194746
+  },
+  {
+    "school_name": "Lauriston Girls' School",
+    "address": "38 Huntingtower Rd, Armadale VIC 3143",
+    "suburb": "Armadale",
+    "postcode": "3143",
+    "latitude": -37.8523161,
+    "longitude": 145.0223999
+  },
+  {
+    "school_name": "St Margaret's School",
+    "address": "27-47 Gloucester Ave, Berwick VIC 3806",
+    "suburb": "Berwick",
+    "postcode": "3806",
+    "latitude": -38.0356891,
+    "longitude": 145.347195
+  },
+  {
+    "school_name": "Methodist Ladies' College (MLC)",
+    "address": "207 Barkers Rd, Kew VIC 3101",
+    "suburb": "Kew",
+    "postcode": "3101",
+    "latitude": -37.8137016,
+    "longitude": 145.0361647
+  },
+  {
+    "school_name": "Glen Waverley Secondary College",
+    "address": "Osullivan Rd, Glen Waverley VIC 3150",
+    "suburb": "Glen Waverley",
+    "postcode": "3150",
+    "latitude": -37.8779321,
+    "longitude": 145.1619686
+  },
+  {
+    "school_name": "Strathcona Baptist Girls' Grammar School",
+    "address": "34 Scott St, Canterbury VIC 3126",
+    "suburb": "Canterbury",
+    "postcode": "3126",
+    "latitude": -37.8299494,
+    "longitude": 145.0801531
+  },
+  {
+    "school_name": "Trinity Grammar School, Kew",
+    "address": "40 Charles St, Kew VIC 3101",
+    "suburb": "Kew",
+    "postcode": "3101",
+    "latitude": -37.8099492,
+    "longitude": 145.0329541
+  },
+  {
+    "school_name": "Waverley Christian College",
+    "address": "1248 High St Rd, Wantirna South VIC 3152",
+    "suburb": "Wantirna South",
+    "postcode": "3152",
+    "latitude": -37.8804377,
+    "longitude": 145.2120906
+  },
+  {
+    "school_name": "Ivanhoe Girls' Grammar School",
+    "address": "123 Marshall St, Ivanhoe VIC 3079",
+    "suburb": "Ivanhoe",
+    "postcode": "3079",
+    "latitude": -37.7665749,
+    "longitude": 145.0473459
+  },
+  {
+    "school_name": "Ruyton Girls' School",
+    "address": "12 Selbourne Rd, Kew VIC 3101",
+    "suburb": "Kew",
+    "postcode": "3101",
+    "latitude": -37.8112151,
+    "longitude": 145.0390712
+  },
+  {
+    "school_name": "Toorak College",
+    "address": "73-93 Old Mornington Rd, Mount Eliza VIC 3930",
+    "suburb": "Mount Eliza",
+    "postcode": "3930",
+    "latitude": -38.1727825,
+    "longitude": 145.0930553
+  }
+]

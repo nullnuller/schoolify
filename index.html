@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Schoolify - Victorian School Insights</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Add Leaflet CSS and JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
+            crossorigin=""></script>
+    <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -17,12 +25,12 @@
             <input type="text" id="location-input" placeholder="e.g., Craigieburn or 3064">
             <button id="search-button">Search Schools</button>
             <div id="filter-section">
-                <label for="rank-min">Min Rank:</label>
-                <input type="number" id="rank-min" placeholder="e.g., 1">
-                <label for="rank-max">Max Rank:</label>
-                <input type="number" id="rank-max" placeholder="e.g., 100">
-                <label for="suburb-filter">Suburb:</label>
-                <input type="text" id="suburb-filter" placeholder="e.g., Carlton">
+                <label for="rank-slider">Max Rank:</label>
+                <input type="range" id="rank-slider" min="1" max="500" value="500"> <!-- Default to max rank -->
+                <span id="rank-value">500</span> <!-- Display current slider value -->
+                <label for="distance-slider">Max Distance (km):</label>
+                <input type="range" id="distance-slider" min="1" max="50" value="50"> <!-- Max distance set to 50km -->
+                <span id="distance-value">50 km</span> <!-- Display current distance value -->
                 <label for="type-filter">School Type:</label>
                 <select id="type-filter">
                     <option value="">All</option>
@@ -31,14 +39,37 @@
                     <option value="Catholic">Catholic</option>
                     <option value="Other">Other</option>
                 </select>
+                <label for="level-filter">School Level:</label>
+                <select id="level-filter">
+                    <option value="">All</option>
+                    <option value="Primary">Primary</option>
+                    <option value="Secondary" selected>Secondary</option> 
+                    <option value="Combined">Combined/Other</option> 
+                </select>
                 <button id="filter-button">Apply Filters</button>
+                <button id="toggle-advanced-metrics-button" style="margin-left: 10px;">Advanced Metrics</button>
+            </div>
+            <div id="advanced-metrics-section" style="display: none; margin-top: 15px; padding: 10px; border: 1px solid #ccc;">
+                <h4>Customize Metric Weights (0-100)</h4>
+                <div id="advanced-metrics-sliders-container">
+                    <!-- Sliders will be dynamically added here by JavaScript -->
+                </div>
+                <button id="apply-weights-button" style="margin-top: 10px;">Apply Custom Weights</button>
+                <button id="reset-weights-button" style="margin-top: 10px; margin-left: 10px;">Reset to Default Weights</button>
             </div>
         </section>
         <section id="results-section">
             <h2>Top Schools Near You</h2>
+            <button id="compare-button" style="display: none; margin-bottom: 10px;">Compare Selected Schools</button> <!-- Added Compare Button -->
+            <button id="clear-compare-button" style="display: none; margin-bottom: 10px;">Clear Comparison</button> <!-- Added Clear Compare Button -->
             <div id="school-table-container">
                 <!-- School table will be generated here -->
             </div>
+            <div id="comparison-container" style="margin-top: 20px;">
+                <!-- Comparison results will be displayed here -->
+            </div>
+            <h2>School Locations Map</h2>
+            <div id="map-container" style="height: 400px; width: 100%;"></div> <!-- Map container -->
             <h2>Ranking Trends</h2>
             <div id="charts-container">
                 <!-- Trend charts will be generated here -->
@@ -52,6 +83,9 @@
     <footer>
         <p>&copy; 2024 Schoolify</p>
     </footer>
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="js/geocode-db.js"></script>
+    <script type="module" src="js/geocoding-service.js"></script>
+    <script type="module" src="js/script.js"></script>
 </body>
 </html>

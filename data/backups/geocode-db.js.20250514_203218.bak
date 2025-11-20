@@ -1,0 +1,45 @@
+/**
+ * Geocode Database for Schoolify
+ * 
+ * This file contains a comprehensive database of Victorian suburbs with their coordinates.
+ * It is used by the geocoding service for fast local lookups without API calls.
+ * 
+ * Auto-generated on: 2025-05-14 20:12:44
+ */
+
+const geocodeDb = {
+};
+
+/**
+ * Get coordinates for a suburb from the local database
+ * @param {string} suburb - Suburb name to look up
+ * @returns {Object|null} - Object with lat and lon properties, or null if not found
+ */
+export function getSuburbCoordinates(suburb) {
+  if (!suburb) return null;
+  
+  // Normalize the suburb name for lookup
+  const normalizedSuburb = suburb.toLowerCase().trim();
+  
+  // Direct lookup
+  if (geocodeDb[normalizedSuburb]) {
+    return geocodeDb[normalizedSuburb];
+  }
+  
+  // Try with postcode removed (if present)
+  const withoutPostcode = normalizedSuburb.replace(/\s+\d{4}$/, '');
+  if (withoutPostcode !== normalizedSuburb && geocodeDb[withoutPostcode]) {
+    return geocodeDb[withoutPostcode];
+  }
+  
+  // Try flexible matching
+  for (const key in geocodeDb) {
+    // Check if the key contains the suburb or vice versa
+    if (key.includes(normalizedSuburb) || normalizedSuburb.includes(key)) {
+      return geocodeDb[key];
+    }
+  }
+  
+  // Not found
+  return null;
+}

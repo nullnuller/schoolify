@@ -197,3 +197,63 @@ canvas {
     max-width: 100%;
     height: auto;
 }
+
+/* --- Comparison Table Styles --- */
+#comparison-container {
+    margin-top: 2rem; /* Add space above the comparison */
+    padding: 1.5rem;
+    background-color: #fff; /* White background for the container */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+#comparison-container h3 {
+    color: #357ABD; /* Consistent blue heading */
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 0.5rem;
+    font-weight: 500;
+    font-size: 1.3rem;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    table-layout: fixed; /* Helps with column width consistency */
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid #dee2e6;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top; /* Align content to the top */
+    word-wrap: break-word; /* Wrap long text */
+}
+
+.comparison-table th {
+    background-color: #e9ecef;
+    font-weight: 600;
+    color: #495057;
+    text-align: center; /* Center school names */
+}
+
+.comparison-table td:first-child {
+    font-weight: bold; /* Make attribute labels bold */
+    background-color: #f8f9fa; /* Slightly different background for labels */
+    width: 150px; /* Fixed width for attribute labels */
+}
+
+/* --- Sort Indicator --- */
+.sort-indicator {
+    font-size: 0.8em;
+    margin-left: 5px;
+    color: #6c757d;
+}
+
+/* --- Checkbox Style --- */
+.school-select-checkbox {
+    cursor: pointer;
+}

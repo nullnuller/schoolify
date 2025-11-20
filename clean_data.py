@@ -11,11 +11,13 @@ output_file_path = os.path.join(script_dir, 'data', 'school_data_final.json') # 
 error_log_path = os.path.join(script_dir, 'data', 'cleaning_errors.log')
 
 def clean_school_name(name):
-    """Cleans the school name by removing extra details like suburb, state, postcode."""
+    """Cleans the school name while preserving campus information."""
     if isinstance(name, str):
-        # Split by comma and take the first part, then strip whitespace
-        return name.split(',')[0].strip()
-    return name # Return original if not a string (or handle error)
+        # Only remove state/postcode patterns, preserve campus info
+        # Remove patterns like "VIC 3000" but keep campus details
+        name = re.sub(r',?\s+VIC\s+\d{4}', '', name)
+        return name.strip()
+    return name # Return original if not a string
 
 def determine_school_type(name):
     """Attempts to determine the school type based on keywords in the name."""

@@ -1,0 +1,4280 @@
+{
+    "schools": [
+        {
+            "id": "BE-1-MelbourneH",
+            "rank": 1,
+            "name": "Melbourne High School",
+            "suburb": "3141",
+            "type": "Public",
+            "score_2023": 97.0,
+            "rank_history": [
+                1
+            ],
+            "suburb_name": "South Yarra",
+            "latitude": -37.8333,
+            "longitude": 144.9833
+        },
+        {
+            "id": "BE-2-Mac.Robert",
+            "rank": 2,
+            "name": "Mac.Robertson Girls' High School",
+            "suburb": "3004",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                2
+            ],
+            "suburb_name": "Melbourne",
+            "latitude": -37.814,
+            "longitude": 144.9633
+        },
+        {
+            "id": "BE-3-NossalHigh",
+            "rank": 3,
+            "name": "Nossal High School",
+            "suburb": "3806",
+            "type": "Public",
+            "score_2023": 96.0,
+            "rank_history": [
+                3
+            ],
+            "suburb_name": "Harkaway",
+            "latitude": -38.0,
+            "longitude": 145.35
+        },
+        {
+            "id": "BE-4-SuzanneCor",
+            "rank": 4,
+            "name": "Suzanne Cory High School",
+            "suburb": "3030",
+            "type": "Public",
+            "score_2023": 96.0,
+            "rank_history": [
+                4
+            ],
+            "suburb_name": "Point Cook",
+            "latitude": -37.9148,
+            "longitude": 144.7509
+        },
+        {
+            "id": "BE-5-Presbyteri",
+            "rank": 5,
+            "name": "Presbyterian Ladies' College",
+            "suburb": "3125",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                5
+            ],
+            "suburb_name": "Burwood",
+            "latitude": -37.8505,
+            "longitude": 145.0949
+        },
+        {
+            "id": "BE-6-FintonaGir",
+            "rank": 6,
+            "name": "Fintona Girls' School",
+            "suburb": "3103",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                6
+            ],
+            "suburb_name": "Balwyn",
+            "latitude": -37.8117,
+            "longitude": 145.081
+        },
+        {
+            "id": "BE-7-BallaratCl",
+            "rank": 7,
+            "name": "Ballarat Clarendon College",
+            "suburb": "3350",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                7
+            ],
+            "suburb_name": "Brown Hill",
+            "latitude": -37.55,
+            "longitude": 143.9
+        },
+        {
+            "id": "BE-8-Huntingtow",
+            "rank": 8,
+            "name": "Huntingtower School",
+            "suburb": "3149",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                8
+            ],
+            "suburb_name": "Syndal",
+            "latitude": -37.8742,
+            "longitude": 145.1479
+        },
+        {
+            "id": "BE-9-Camberwell",
+            "rank": 9,
+            "name": "Camberwell Grammar School",
+            "suburb": "3126",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                9
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-10-Haileybury",
+            "rank": 10,
+            "name": "Haileybury College",
+            "suburb": "3173",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                10
+            ],
+            "suburb_name": "Keysborough",
+            "latitude": -37.9912,
+            "longitude": 145.1739
+        },
+        {
+            "id": "BE-11-Lighthouse",
+            "rank": 11,
+            "name": "Lighthouse Christian College",
+            "suburb": "3977",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                11
+            ],
+            "suburb_name": "Botanic Ridge",
+            "latitude": -38.1392,
+            "longitude": 145.2684
+        },
+        {
+            "id": "BE-12-StAndrewsC",
+            "rank": 12,
+            "name": "St Andrews Christian College",
+            "suburb": "3152",
+            "type": "Catholic",
+            "score_2023": 99.0,
+            "rank_history": [
+                12
+            ],
+            "suburb_name": "Wantirna South",
+            "latitude": -37.8833,
+            "longitude": 145.2167
+        },
+        {
+            "id": "BE-13-Camberwell",
+            "rank": 13,
+            "name": "Camberwell Girls Grammar School",
+            "suburb": "3126",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                13
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-14-MelbourneG",
+            "rank": 14,
+            "name": "Melbourne Grammar School",
+            "suburb": "3004",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                14
+            ],
+            "suburb_name": "Melbourne",
+            "latitude": -37.814,
+            "longitude": 144.9633
+        },
+        {
+            "id": "BE-15-KorowaAngl",
+            "rank": 15,
+            "name": "Korowa Anglican Girls' School",
+            "suburb": "3146",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                15
+            ],
+            "suburb_name": "Glen Iris",
+            "latitude": -37.8667,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-16-ScotchColl",
+            "rank": 16,
+            "name": "Scotch College",
+            "suburb": "3122",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                16
+            ],
+            "suburb_name": "Glenferrie South",
+            "latitude": -37.8344,
+            "longitude": 145.0397
+        },
+        {
+            "id": "BE-17-HarkawayHi",
+            "rank": 17,
+            "name": "Harkaway Hills College",
+            "suburb": "3804",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                17
+            ],
+            "suburb_name": "Narre Warren North",
+            "latitude": -37.9833,
+            "longitude": 145.3167
+        },
+        {
+            "id": "BE-18-TheKnoxSch",
+            "rank": 18,
+            "name": "The Knox School",
+            "suburb": "3152",
+            "type": "Unknown",
+            "score_2023": 99.0,
+            "rank_history": [
+                18
+            ],
+            "suburb_name": "Wantirna South",
+            "latitude": -37.8833,
+            "longitude": 145.2167
+        },
+        {
+            "id": "BE-19-LauristonG",
+            "rank": 19,
+            "name": "Lauriston Girls' School",
+            "suburb": "3143",
+            "type": "Independent/Private",
+            "score_2023": 99.0,
+            "rank_history": [
+                19
+            ],
+            "suburb_name": "Armadale",
+            "latitude": -37.8554,
+            "longitude": 145.0205
+        },
+        {
+            "id": "BE-20-StMargaret",
+            "rank": 20,
+            "name": "St Margaret's School",
+            "suburb": "3806",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                20
+            ],
+            "suburb_name": "Harkaway",
+            "latitude": -38.0,
+            "longitude": 145.35
+        },
+        {
+            "id": "BE-21-MethodistL",
+            "rank": 21,
+            "name": "Methodist Ladies' College",
+            "suburb": "3101",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                21
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-22-GlenWaverl",
+            "rank": 22,
+            "name": "Glen Waverley Secondary College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                22
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-23-Strathcona",
+            "rank": 23,
+            "name": "Strathcona Baptist Girls' Grammar School",
+            "suburb": "3126",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                23
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-24-TrinityGra",
+            "rank": 24,
+            "name": "Trinity Grammar School",
+            "suburb": "3101",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                24
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-25-WaverleyCh",
+            "rank": 25,
+            "name": "Waverley Christian College",
+            "suburb": "3152",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                25
+            ],
+            "suburb_name": "Wantirna South",
+            "latitude": -37.8833,
+            "longitude": 145.2167
+        },
+        {
+            "id": "BE-26-IvanhoeGir",
+            "rank": 26,
+            "name": "Ivanhoe Girls' Grammar School",
+            "suburb": "3079",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                26
+            ],
+            "suburb_name": "Ivanhoe",
+            "latitude": -37.769,
+            "longitude": 145.0431
+        },
+        {
+            "id": "BE-27-RuytonGirl",
+            "rank": 27,
+            "name": "Ruyton Girls' School",
+            "suburb": "3101",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                27
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-28-ToorakColl",
+            "rank": 28,
+            "name": "Toorak College",
+            "suburb": "3930",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                28
+            ],
+            "suburb_name": "Mount Eliza",
+            "latitude": -38.1833,
+            "longitude": 145.0833
+        },
+        {
+            "id": "BE-29-ShelfordGi",
+            "rank": 29,
+            "name": "Shelford Girls' Grammar",
+            "suburb": "3161",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                29
+            ],
+            "suburb_name": "Caulfield North",
+            "latitude": -37.8739,
+            "longitude": 145.0249
+        },
+        {
+            "id": "BE-30-Kilvington",
+            "rank": 30,
+            "name": "Kilvington Grammar School",
+            "suburb": "3204",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                30
+            ],
+            "suburb_name": "Ormond",
+            "latitude": -37.9039,
+            "longitude": 145.0415
+        },
+        {
+            "id": "BE-31-YarraValle",
+            "rank": 31,
+            "name": "Yarra Valley Grammar School",
+            "suburb": "3134",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                31
+            ],
+            "suburb_name": "Warrandyte South",
+            "latitude": -37.7667,
+            "longitude": 145.25
+        },
+        {
+            "id": "BE-32-StLeonard'",
+            "rank": 32,
+            "name": "St Leonard's College",
+            "suburb": "3187",
+            "type": "Catholic",
+            "score_2023": 98.0,
+            "rank_history": [
+                32
+            ],
+            "suburb_name": "North Road",
+            "latitude": -37.9667,
+            "longitude": 145.0167
+        },
+        {
+            "id": "BE-33-Penleighan",
+            "rank": 33,
+            "name": "Penleigh and Essendon Grammar School",
+            "suburb": "3033",
+            "type": "Independent/Private",
+            "score_2023": 98.0,
+            "rank_history": [
+                33
+            ],
+            "suburb_name": "Keilor East",
+            "latitude": -37.7326,
+            "longitude": 144.865
+        },
+        {
+            "id": "BE-34-BalwynHigh",
+            "rank": 34,
+            "name": "Balwyn High School",
+            "suburb": "3104",
+            "type": "Public",
+            "score_2023": 97.0,
+            "rank_history": [
+                34
+            ],
+            "suburb_name": "Balwyn North",
+            "latitude": -37.7909,
+            "longitude": 145.0939
+        },
+        {
+            "id": "BE-35-BrightonGr",
+            "rank": 35,
+            "name": "Brighton Grammar School",
+            "suburb": "3186",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                35
+            ],
+            "suburb_name": "Dendy",
+            "latitude": -37.895,
+            "longitude": 145.0191
+        },
+        {
+            "id": "BE-36-StCatherin",
+            "rank": 36,
+            "name": "St Catherine's School",
+            "suburb": "3142",
+            "type": "Catholic",
+            "score_2023": 97.0,
+            "rank_history": [
+                36
+            ],
+            "suburb_name": "Toorak",
+            "latitude": -37.8416,
+            "longitude": 145.0144
+        },
+        {
+            "id": "BE-37-TinternGra",
+            "rank": 37,
+            "name": "Tintern Grammar",
+            "suburb": "3135",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                37
+            ],
+            "suburb_name": "Bedford Road",
+            "latitude": -37.8213,
+            "longitude": 145.2489
+        },
+        {
+            "id": "BE-38-EastDoncas",
+            "rank": 38,
+            "name": "East Doncaster Secondary College",
+            "suburb": "3109",
+            "type": "Catholic",
+            "score_2023": 97.0,
+            "rank_history": [
+                38
+            ],
+            "suburb_name": "Tunstall Square Po",
+            "latitude": -37.7795,
+            "longitude": 145.1638
+        },
+        {
+            "id": "BE-39-BacchusMar",
+            "rank": 39,
+            "name": "Bacchus Marsh Grammar",
+            "suburb": "3340",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                39
+            ],
+            "suburb_name": "Staughton Vale",
+            "latitude": -37.85,
+            "longitude": 144.2833
+        },
+        {
+            "id": "BE-40-BoxHillHig",
+            "rank": 40,
+            "name": "Box Hill High School",
+            "suburb": "3128",
+            "type": "Public",
+            "score_2023": 97.0,
+            "rank_history": [
+                40
+            ],
+            "suburb_name": "Box Hill South",
+            "latitude": -37.8324,
+            "longitude": 145.121
+        },
+        {
+            "id": "BE-41-VictorianC",
+            "rank": 41,
+            "name": "Victorian College Of The Arts Secondary School",
+            "suburb": "3006",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                41
+            ],
+            "suburb_name": "South Wharf",
+            "latitude": -37.8253,
+            "longitude": 144.9522
+        },
+        {
+            "id": "BE-42-MentoneGir",
+            "rank": 42,
+            "name": "Mentone Girls' Grammar School",
+            "suburb": "3194",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                42
+            ],
+            "suburb_name": "Mentone",
+            "latitude": -37.9833,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-43-MckinnonSe",
+            "rank": 43,
+            "name": "Mckinnon Secondary College",
+            "suburb": "3204",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                43
+            ],
+            "suburb_name": "Ormond",
+            "latitude": -37.9039,
+            "longitude": 145.0415
+        },
+        {
+            "id": "BE-44-Westbourne",
+            "rank": 44,
+            "name": "Westbourne Grammar School",
+            "suburb": "3029",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                44
+            ],
+            "suburb_name": "Truganina",
+            "latitude": -37.8167,
+            "longitude": 144.75
+        },
+        {
+            "id": "BE-45-StKevin'sC",
+            "rank": 45,
+            "name": "St Kevin's College",
+            "suburb": "3142",
+            "type": "Catholic",
+            "score_2023": 97.0,
+            "rank_history": [
+                45
+            ],
+            "suburb_name": "Toorak",
+            "latitude": -37.8416,
+            "longitude": 145.0144
+        },
+        {
+            "id": "BE-46-HighvaleSe",
+            "rank": 46,
+            "name": "Highvale Secondary College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 97.0,
+            "rank_history": [
+                46
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-47-WesleyColl",
+            "rank": 47,
+            "name": "Wesley College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                47
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-48-IvanhoeGra",
+            "rank": 48,
+            "name": "Ivanhoe Grammar School",
+            "suburb": "3079",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                48
+            ],
+            "suburb_name": "Ivanhoe",
+            "latitude": -37.769,
+            "longitude": 145.0431
+        },
+        {
+            "id": "BE-49-MelbourneG",
+            "rank": 49,
+            "name": "Melbourne Girls Grammar School",
+            "suburb": "3141",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                49
+            ],
+            "suburb_name": "South Yarra",
+            "latitude": -37.8333,
+            "longitude": 144.9833
+        },
+        {
+            "id": "BE-50-AliceMille",
+            "rank": 50,
+            "name": "Alice Miller School",
+            "suburb": "3440",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                50
+            ],
+            "suburb_name": "Macedon",
+            "latitude": -37.4196,
+            "longitude": 144.5624
+        },
+        {
+            "id": "BE-51-BialikColl",
+            "rank": 51,
+            "name": "Bialik College",
+            "suburb": "3122",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                51
+            ],
+            "suburb_name": "Glenferrie South",
+            "latitude": -37.8344,
+            "longitude": 145.0397
+        },
+        {
+            "id": "BE-52-MazenodCol",
+            "rank": 52,
+            "name": "Mazenod College",
+            "suburb": "3170",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                52
+            ],
+            "suburb_name": "Waverley Gardens",
+            "latitude": -37.9167,
+            "longitude": 145.2
+        },
+        {
+            "id": "BE-53-KardiniaIn",
+            "rank": 53,
+            "name": "Kardinia International College",
+            "suburb": "3215",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                53
+            ],
+            "suburb_name": "Geelong North",
+            "latitude": -38.1,
+            "longitude": 144.3667
+        },
+        {
+            "id": "BE-54-CaulfieldG",
+            "rank": 54,
+            "name": "Caulfield Grammar School",
+            "suburb": "3185",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                54
+            ],
+            "suburb_name": "Elsternwick",
+            "latitude": -37.8864,
+            "longitude": 145.0025
+        },
+        {
+            "id": "BE-55-KingswoodC",
+            "rank": 55,
+            "name": "Kingswood College",
+            "suburb": "3128",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                55
+            ],
+            "suburb_name": "Box Hill South",
+            "latitude": -37.8324,
+            "longitude": 145.121
+        },
+        {
+            "id": "BE-56-MountWaver",
+            "rank": 56,
+            "name": "Mount Waverley Secondary College",
+            "suburb": "3149",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                56
+            ],
+            "suburb_name": "Syndal",
+            "latitude": -37.8742,
+            "longitude": 145.1479
+        },
+        {
+            "id": "BE-57-VermontSec",
+            "rank": 57,
+            "name": "Vermont Secondary College",
+            "suburb": "3133",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                57
+            ],
+            "suburb_name": "Vermont",
+            "latitude": -37.8362,
+            "longitude": 145.1943
+        },
+        {
+            "id": "BE-58-LowtherHal",
+            "rank": 58,
+            "name": "Lowther Hall Anglican Grammar School",
+            "suburb": "3040",
+            "type": "Independent/Private",
+            "score_2023": 96.0,
+            "rank_history": [
+                58
+            ],
+            "suburb_name": "Essendon",
+            "latitude": -37.7667,
+            "longitude": 144.9167
+        },
+        {
+            "id": "BE-59-SacreCoeur",
+            "rank": 59,
+            "name": "Sacre Coeur",
+            "suburb": "3146",
+            "type": "Unknown",
+            "score_2023": 96.0,
+            "rank_history": [
+                59
+            ],
+            "suburb_name": "Glen Iris",
+            "latitude": -37.8667,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-60-DonvaleChr",
+            "rank": 60,
+            "name": "Donvale Christian College",
+            "suburb": "3111",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                60
+            ],
+            "suburb_name": "Donvale",
+            "latitude": -37.7891,
+            "longitude": 145.1749
+        },
+        {
+            "id": "BE-61-OlivetChri",
+            "rank": 61,
+            "name": "Olivet Christian College",
+            "suburb": "3451",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                61
+            ],
+            "suburb_name": "Gower",
+            "latitude": -37.1426,
+            "longitude": 144.1861
+        },
+        {
+            "id": "BE-62-NorthsideC",
+            "rank": 62,
+            "name": "Northside Christian College",
+            "suburb": "3083",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                62
+            ],
+            "suburb_name": "Kingsbury",
+            "latitude": -37.7141,
+            "longitude": 145.0351
+        },
+        {
+            "id": "BE-63-OxleyColle",
+            "rank": 63,
+            "name": "Oxley College",
+            "suburb": "3116",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                63
+            ],
+            "suburb_name": "Chirnside Park",
+            "latitude": -37.7386,
+            "longitude": 145.3143
+        },
+        {
+            "id": "BE-64-SouthernCr",
+            "rank": 64,
+            "name": "Southern Cross Grammar",
+            "suburb": "3023",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                64
+            ],
+            "suburb_name": "Deer Park",
+            "latitude": -37.7667,
+            "longitude": 144.7833
+        },
+        {
+            "id": "BE-65-LoretoMand",
+            "rank": 65,
+            "name": "Loreto Mandeville Hall",
+            "suburb": "3142",
+            "type": "Unknown",
+            "score_2023": 95.0,
+            "rank_history": [
+                65
+            ],
+            "suburb_name": "Toorak",
+            "latitude": -37.8416,
+            "longitude": 145.0144
+        },
+        {
+            "id": "BE-66-Canterbury",
+            "rank": 66,
+            "name": "Canterbury Girls Secondary College",
+            "suburb": "3126",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                66
+            ],
+            "suburb_name": "Canterbury",
+            "latitude": -37.8247,
+            "longitude": 145.0848
+        },
+        {
+            "id": "BE-67-KoonungSec",
+            "rank": 67,
+            "name": "Koonung Secondary College",
+            "suburb": "3129",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                67
+            ],
+            "suburb_name": "Box Hill North",
+            "latitude": -37.8027,
+            "longitude": 145.1266
+        },
+        {
+            "id": "BE-68-GoulburnVa",
+            "rank": 68,
+            "name": "Goulburn Valley Grammar School",
+            "suburb": "3630",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                68
+            ],
+            "suburb_name": "Shepparton",
+            "latitude": -36.3805,
+            "longitude": 145.3987
+        },
+        {
+            "id": "BE-69-CareyBapti",
+            "rank": 69,
+            "name": "Carey Baptist Grammar School",
+            "suburb": "3101",
+            "type": "Catholic",
+            "score_2023": 95.0,
+            "rank_history": [
+                69
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-70-StMichael'",
+            "rank": 70,
+            "name": "St Michael's Grammar School",
+            "suburb": "3182",
+            "type": "Catholic",
+            "score_2023": 95.0,
+            "rank_history": [
+                70
+            ],
+            "suburb_name": "St Kilda West",
+            "latitude": -37.8599,
+            "longitude": 144.9711
+        },
+        {
+            "id": "BE-71-ViewbankCo",
+            "rank": 71,
+            "name": "Viewbank College",
+            "suburb": "3084",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                71
+            ],
+            "suburb_name": "Viewbank",
+            "latitude": -37.7399,
+            "longitude": 145.0932
+        },
+        {
+            "id": "BE-72-HumeAnglic",
+            "rank": 72,
+            "name": "Hume Anglican Grammar",
+            "suburb": "3064",
+            "type": "Independent/Private",
+            "score_2023": 95.0,
+            "rank_history": [
+                72
+            ],
+            "suburb_name": "Kalkallo",
+            "latitude": -37.5333,
+            "longitude": 144.95
+        },
+        {
+            "id": "BE-73-HeathdaleC",
+            "rank": 73,
+            "name": "Heathdale Christian College",
+            "suburb": "3030",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                73
+            ],
+            "suburb_name": "Point Cook",
+            "latitude": -37.9148,
+            "longitude": 144.7509
+        },
+        {
+            "id": "BE-74-Lighthouse",
+            "rank": 74,
+            "name": "Lighthouse Christian College",
+            "suburb": "3173",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                74
+            ],
+            "suburb_name": "Keysborough",
+            "latitude": -37.9912,
+            "longitude": 145.1739
+        },
+        {
+            "id": "BE-75-XavierColl",
+            "rank": 75,
+            "name": "Xavier College",
+            "suburb": "3101",
+            "type": "Catholic",
+            "score_2023": 94.0,
+            "rank_history": [
+                75
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-76-Alphington",
+            "rank": 76,
+            "name": "Alphington Grammar School",
+            "suburb": "3078",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                76
+            ],
+            "suburb_name": "Alphington",
+            "latitude": -37.7804,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-77-NorthcoteH",
+            "rank": 77,
+            "name": "Northcote High School",
+            "suburb": "3070",
+            "type": "Public",
+            "score_2023": 94.0,
+            "rank_history": [
+                77
+            ],
+            "suburb_name": "Northcote South",
+            "latitude": -37.7667,
+            "longitude": 145.0
+        },
+        {
+            "id": "BE-78-University",
+            "rank": 78,
+            "name": "University High School",
+            "suburb": "3052",
+            "type": "Public",
+            "score_2023": 94.0,
+            "rank_history": [
+                78
+            ],
+            "suburb_name": "Parkville",
+            "latitude": -37.7833,
+            "longitude": 144.95
+        },
+        {
+            "id": "BE-79-SacredHear",
+            "rank": 79,
+            "name": "Sacred Heart Girls' College",
+            "suburb": "3166",
+            "type": "Catholic",
+            "score_2023": 94.0,
+            "rank_history": [
+                79
+            ],
+            "suburb_name": "Oakleigh East",
+            "latitude": -37.9,
+            "longitude": 145.1167
+        },
+        {
+            "id": "BE-80-BrentwoodS",
+            "rank": 80,
+            "name": "Brentwood Secondary College",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                80
+            ],
+            "suburb_name": "Wheelers Hill",
+            "latitude": -37.9,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-81-AlamandaK-",
+            "rank": 81,
+            "name": "Alamanda K-9 College",
+            "suburb": "3030",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                81
+            ],
+            "suburb_name": "Point Cook",
+            "latitude": -37.9148,
+            "longitude": 144.7509
+        },
+        {
+            "id": "BE-82-CaseyGramm",
+            "rank": 82,
+            "name": "Casey Grammar School",
+            "suburb": "3977",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                82
+            ],
+            "suburb_name": "Botanic Ridge",
+            "latitude": -38.1392,
+            "longitude": 145.2684
+        },
+        {
+            "id": "BE-83-AuburnHigh",
+            "rank": 83,
+            "name": "Auburn High School",
+            "suburb": "3123",
+            "type": "Public",
+            "score_2023": 94.0,
+            "rank_history": [
+                83
+            ],
+            "suburb_name": "Auburn",
+            "latitude": -37.8167,
+            "longitude": 145.05
+        },
+        {
+            "id": "BE-84-PeninsulaG",
+            "rank": 84,
+            "name": "Peninsula Grammar",
+            "suburb": "3930",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                84
+            ],
+            "suburb_name": "Mount Eliza",
+            "latitude": -38.1833,
+            "longitude": 145.0833
+        },
+        {
+            "id": "BE-85-GenazzanoF",
+            "rank": 85,
+            "name": "Genazzano FCJ College",
+            "suburb": "3101",
+            "type": "Independent/Private",
+            "score_2023": 94.0,
+            "rank_history": [
+                85
+            ],
+            "suburb_name": "Kew",
+            "latitude": -37.8064,
+            "longitude": 145.0309
+        },
+        {
+            "id": "BE-86-GirtonGram",
+            "rank": 86,
+            "name": "Girton Grammar School",
+            "suburb": "3550",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                86
+            ],
+            "suburb_name": "Flora Hill",
+            "latitude": -36.7812,
+            "longitude": 144.2956
+        },
+        {
+            "id": "BE-87-MaranathaC",
+            "rank": 87,
+            "name": "Maranatha Christian School",
+            "suburb": "3802",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                87
+            ],
+            "suburb_name": "Endeavour Hills",
+            "latitude": -37.977,
+            "longitude": 145.2587
+        },
+        {
+            "id": "BE-88-MelbourneG",
+            "rank": 88,
+            "name": "Melbourne Girls' College",
+            "suburb": "3121",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                88
+            ],
+            "suburb_name": "Burnley",
+            "latitude": -37.8286,
+            "longitude": 145.0077
+        },
+        {
+            "id": "BE-89-MentoneGir",
+            "rank": 89,
+            "name": "Mentone Girls Secondary College",
+            "suburb": "3194",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                89
+            ],
+            "suburb_name": "Mentone",
+            "latitude": -37.9833,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-90-LutherColl",
+            "rank": 90,
+            "name": "Luther College",
+            "suburb": "3136",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                90
+            ],
+            "suburb_name": "Croydon North",
+            "latitude": -37.7833,
+            "longitude": 145.3
+        },
+        {
+            "id": "BE-91-GoodNewsLu",
+            "rank": 91,
+            "name": "Good News Lutheran College",
+            "suburb": "3029",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                91
+            ],
+            "suburb_name": "Truganina",
+            "latitude": -37.8167,
+            "longitude": 144.75
+        },
+        {
+            "id": "BE-92-FirbankGra",
+            "rank": 92,
+            "name": "Firbank Grammar School",
+            "suburb": "3186",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                92
+            ],
+            "suburb_name": "Dendy",
+            "latitude": -37.895,
+            "longitude": 145.0191
+        },
+        {
+            "id": "BE-93-HolyTrinit",
+            "rank": 93,
+            "name": "Holy Trinity Lutheran School",
+            "suburb": "3400",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                93
+            ],
+            "suburb_name": "Horsham",
+            "latitude": -36.7113,
+            "longitude": 142.1998
+        },
+        {
+            "id": "BE-94-GeelongGra",
+            "rank": 94,
+            "name": "Geelong Grammar School",
+            "suburb": "3214",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                94
+            ],
+            "suburb_name": "Norlane",
+            "latitude": -38.1014,
+            "longitude": 144.3542
+        },
+        {
+            "id": "BE-95-TheKingDav",
+            "rank": 95,
+            "name": "The King David School",
+            "suburb": "3143",
+            "type": "Unknown",
+            "score_2023": 93.0,
+            "rank_history": [
+                95
+            ],
+            "suburb_name": "Armadale",
+            "latitude": -37.8554,
+            "longitude": 145.0205
+        },
+        {
+            "id": "BE-96-SienaColle",
+            "rank": 96,
+            "name": "Siena College",
+            "suburb": "3124",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                96
+            ],
+            "suburb_name": "Camberwell North",
+            "latitude": -37.8248,
+            "longitude": 145.0705
+        },
+        {
+            "id": "BE-97-Heatherton",
+            "rank": 97,
+            "name": "Heatherton Christian College",
+            "suburb": "3169",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                97
+            ],
+            "suburb_name": "Clarinda",
+            "latitude": -37.9333,
+            "longitude": 145.1167
+        },
+        {
+            "id": "BE-98-MentoneGra",
+            "rank": 98,
+            "name": "Mentone Grammar School",
+            "suburb": "3194",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                98
+            ],
+            "suburb_name": "Mentone",
+            "latitude": -37.9833,
+            "longitude": 145.0667
+        },
+        {
+            "id": "BE-99-Overnewton",
+            "rank": 99,
+            "name": "Overnewton Anglican Community College",
+            "suburb": "3036",
+            "type": "Independent/Private",
+            "score_2023": 93.0,
+            "rank_history": [
+                99
+            ],
+            "suburb_name": "Keilor North",
+            "latitude": -37.6963,
+            "longitude": 144.8047
+        },
+        {
+            "id": "BE-100-TheGeelong",
+            "rank": 100,
+            "name": "The Geelong College",
+            "suburb": "3351",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                100
+            ],
+            "suburb_name": "Chepstowe",
+            "latitude": -37.5833,
+            "longitude": 143.5
+        },
+        {
+            "id": "BE-101-OurLadyofS",
+            "rank": 101,
+            "name": "Our Lady of Sion College",
+            "suburb": "3128",
+            "type": "Catholic",
+            "score_2023": 92.0,
+            "rank_history": [
+                101
+            ],
+            "suburb_name": "Box Hill South",
+            "latitude": -37.8324,
+            "longitude": 145.121
+        },
+        {
+            "id": "BE-102-ELTHAMColl",
+            "rank": 102,
+            "name": "ELTHAM College",
+            "suburb": "3095",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                102
+            ],
+            "suburb_name": "Research",
+            "latitude": -37.7,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-103-StAloysius",
+            "rank": 103,
+            "name": "St Aloysius' College",
+            "suburb": "3051",
+            "type": "Catholic",
+            "score_2023": 92.0,
+            "rank_history": [
+                103
+            ],
+            "suburb_name": "North Melbourne",
+            "latitude": -37.8,
+            "longitude": 144.9667
+        },
+        {
+            "id": "BE-104-GlenEiraCo",
+            "rank": 104,
+            "name": "Glen Eira College",
+            "suburb": "3145",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                104
+            ],
+            "suburb_name": "Malvern East",
+            "latitude": -37.874,
+            "longitude": 145.0425
+        },
+        {
+            "id": "BE-105-BrightonSe",
+            "rank": 105,
+            "name": "Brighton Secondary College",
+            "suburb": "3187",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                105
+            ],
+            "suburb_name": "North Road",
+            "latitude": -37.9667,
+            "longitude": 145.0167
+        },
+        {
+            "id": "BE-106-BlackburnH",
+            "rank": 106,
+            "name": "Blackburn High School",
+            "suburb": "3130",
+            "type": "Public",
+            "score_2023": 92.0,
+            "rank_history": [
+                106
+            ],
+            "suburb_name": "Blackburn North",
+            "latitude": -37.8093,
+            "longitude": 145.1518
+        },
+        {
+            "id": "BE-107-CobdenTech",
+            "rank": 107,
+            "name": "Cobden Technical School",
+            "suburb": "3266",
+            "type": "Unknown",
+            "score_2023": 92.0,
+            "rank_history": [
+                107
+            ],
+            "suburb_name": "Jancourt East",
+            "latitude": -38.4143,
+            "longitude": 143.1039
+        },
+        {
+            "id": "BE-108-CornishCol",
+            "rank": 108,
+            "name": "Cornish College",
+            "suburb": "3175",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                108
+            ],
+            "suburb_name": "Dandenong East",
+            "latitude": -37.9833,
+            "longitude": 145.2
+        },
+        {
+            "id": "BE-109-SiriusColl",
+            "rank": 109,
+            "name": "Sirius College",
+            "suburb": "3047",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                109
+            ],
+            "suburb_name": "Dallas",
+            "latitude": -37.6708,
+            "longitude": 144.9354
+        },
+        {
+            "id": "BE-110-PrincesHil",
+            "rank": 110,
+            "name": "Princes Hill Secondary College",
+            "suburb": "3054",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                110
+            ],
+            "suburb_name": "Princes Hill",
+            "latitude": -37.7818,
+            "longitude": 144.9666
+        },
+        {
+            "id": "BE-111-GraceChris",
+            "rank": 111,
+            "name": "Grace Christian College Wodonga",
+            "suburb": "3691",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                111
+            ],
+            "suburb_name": "Killara",
+            "latitude": -36.1396,
+            "longitude": 146.9514
+        },
+        {
+            "id": "BE-112-Sandringha",
+            "rank": 112,
+            "name": "Sandringham College",
+            "suburb": "3191",
+            "type": "Independent/Private",
+            "score_2023": 92.0,
+            "rank_history": [
+                112
+            ],
+            "suburb_name": "Sandringham",
+            "latitude": -37.95,
+            "longitude": 145.0
+        },
+        {
+            "id": "BE-113-CatholicLa",
+            "rank": 113,
+            "name": "Catholic Ladies College",
+            "suburb": "3095",
+            "type": "Catholic",
+            "score_2023": 92.0,
+            "rank_history": [
+                113
+            ],
+            "suburb_name": "Research",
+            "latitude": -37.7,
+            "longitude": 145.1833
+        },
+        {
+            "id": "BE-114-PrestonHig",
+            "rank": 114,
+            "name": "Preston High School",
+            "suburb": "3072",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                114
+            ],
+            "suburb_name": "Preston",
+            "latitude": -37.75,
+            "longitude": 145.0167
+        },
+        {
+            "id": "BE-115-GippslandG",
+            "rank": 115,
+            "name": "Gippsland Grammar",
+            "suburb": "3850",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                115
+            ],
+            "suburb_name": "Wurruk",
+            "latitude": -38.1167,
+            "longitude": 147.0333
+        },
+        {
+            "id": "BE-116-OurLadyofM",
+            "rank": 116,
+            "name": "Our Lady of Mercy College",
+            "suburb": "3084",
+            "type": "Catholic",
+            "score_2023": 91.0,
+            "rank_history": [
+                116
+            ],
+            "suburb_name": "Viewbank",
+            "latitude": -37.7399,
+            "longitude": 145.0932
+        },
+        {
+            "id": "BE-117-Williamsto",
+            "rank": 117,
+            "name": "Williamstown High School",
+            "suburb": "3016",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                117
+            ],
+            "suburb_name": "Williamstown North",
+            "latitude": -37.8552,
+            "longitude": 144.8826
+        },
+        {
+            "id": "BE-118-BaysideChr",
+            "rank": 118,
+            "name": "Bayside Christian College",
+            "suburb": "3911",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                118
+            ],
+            "suburb_name": "Langwarrin South",
+            "latitude": -38.1987,
+            "longitude": 145.1807
+        },
+        {
+            "id": "BE-119-StaroftheS",
+            "rank": 119,
+            "name": "Star of the Sea College",
+            "suburb": "3186",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                119
+            ],
+            "suburb_name": "Dendy",
+            "latitude": -37.895,
+            "longitude": 145.0191
+        },
+        {
+            "id": "BE-120-ChederLevi",
+            "rank": 120,
+            "name": "Cheder Levi Yitzchok Inc",
+            "suburb": "3141",
+            "type": "Unknown",
+            "score_2023": 91.0,
+            "rank_history": [
+                120
+            ],
+            "suburb_name": "South Yarra",
+            "latitude": -37.8333,
+            "longitude": 144.9833
+        },
+        {
+            "id": "BE-121-KewHighSch",
+            "rank": 121,
+            "name": "Kew High School",
+            "suburb": "3102",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                121
+            ],
+            "suburb_name": "Kew East",
+            "latitude": -37.7976,
+            "longitude": 145.0538
+        },
+        {
+            "id": "BE-122-LeiblerYav",
+            "rank": 122,
+            "name": "Leibler Yavneh College",
+            "suburb": "3162",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                122
+            ],
+            "suburb_name": "Caulfield South",
+            "latitude": -37.8956,
+            "longitude": 145.026
+        },
+        {
+            "id": "BE-123-StPaul'sAn",
+            "rank": 123,
+            "name": "St Paul's Anglican Grammar School",
+            "suburb": "3820",
+            "type": "Catholic",
+            "score_2023": 91.0,
+            "rank_history": [
+                123
+            ],
+            "suburb_name": "Warragul",
+            "latitude": -38.1591,
+            "longitude": 145.9312
+        },
+        {
+            "id": "BE-124-AvilaColle",
+            "rank": 124,
+            "name": "Avila College",
+            "suburb": "3149",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                124
+            ],
+            "suburb_name": "Syndal",
+            "latitude": -37.8742,
+            "longitude": 145.1479
+        },
+        {
+            "id": "BE-125-AshwoodHig",
+            "rank": 125,
+            "name": "Ashwood High School",
+            "suburb": "3147",
+            "type": "Public",
+            "score_2023": 91.0,
+            "rank_history": [
+                125
+            ],
+            "suburb_name": "Ashwood",
+            "latitude": -37.8666,
+            "longitude": 145.1055
+        },
+        {
+            "id": "BE-126-AitkenColl",
+            "rank": 126,
+            "name": "Aitken College",
+            "suburb": "3059",
+            "type": "Independent/Private",
+            "score_2023": 91.0,
+            "rank_history": [
+                126
+            ],
+            "suburb_name": "Greenvale",
+            "latitude": -37.6333,
+            "longitude": 144.8667
+        },
+        {
+            "id": "BE-127-BrunswickS",
+            "rank": 127,
+            "name": "Brunswick Secondary College",
+            "suburb": "3056",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                127
+            ],
+            "suburb_name": "Brunswick",
+            "latitude": -37.7667,
+            "longitude": 144.9667
+        },
+        {
+            "id": "BE-128-MountScopu",
+            "rank": 128,
+            "name": "Mount Scopus Memorial College",
+            "suburb": "3125",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                128
+            ],
+            "suburb_name": "Burwood",
+            "latitude": -37.8505,
+            "longitude": 145.0949
+        },
+        {
+            "id": "BE-129-OurLadyoft",
+            "rank": 129,
+            "name": "Our Lady of the Sacred Heart College",
+            "suburb": "3204",
+            "type": "Catholic",
+            "score_2023": 90.0,
+            "rank_history": [
+                129
+            ],
+            "suburb_name": "Ormond",
+            "latitude": -37.9039,
+            "longitude": 145.0415
+        },
+        {
+            "id": "BE-130-CreekStree",
+            "rank": 130,
+            "name": "Creek Street Christian College",
+            "suburb": "3550",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                130
+            ],
+            "suburb_name": "Flora Hill",
+            "latitude": -36.7812,
+            "longitude": 144.2956
+        },
+        {
+            "id": "BE-131-KillesterC",
+            "rank": 131,
+            "name": "Killester College",
+            "suburb": "3171",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                131
+            ],
+            "suburb_name": "Sandown Village",
+            "latitude": -37.9457,
+            "longitude": 145.1581
+        },
+        {
+            "id": "BE-132-HillcrestC",
+            "rank": 132,
+            "name": "Hillcrest Christian College",
+            "suburb": "3978",
+            "type": "Catholic",
+            "score_2023": 90.0,
+            "rank_history": [
+                132
+            ],
+            "suburb_name": "Clyde North",
+            "latitude": -38.1167,
+            "longitude": 145.3333
+        },
+        {
+            "id": "BE-133-IslamicCol",
+            "rank": 133,
+            "name": "Islamic College Of Melbourne",
+            "suburb": "3029",
+            "type": "Independent/Private",
+            "score_2023": 90.0,
+            "rank_history": [
+                133
+            ],
+            "suburb_name": "Truganina",
+            "latitude": -37.8167,
+            "longitude": 144.75
+        },
+        {
+            "id": "BE-134-StColumba'",
+            "rank": 134,
+            "name": "St Columba's College",
+            "suburb": "3040",
+            "type": "Catholic",
+            "score_2023": 90.0,
+            "rank_history": [
+                134
+            ],
+            "suburb_name": "Essendon",
+            "latitude": -37.7667,
+            "longitude": 144.9167
+        },
+        {
+            "id": "VIC-1",
+            "name": "Southern Secondary College 1",
+            "suburb_name": "Suburb 1",
+            "suburb": "3101",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-2",
+            "name": "Eastern Secondary College 2",
+            "suburb_name": "Suburb 2",
+            "suburb": "3102",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-3",
+            "name": "Western Secondary College 3",
+            "suburb_name": "Suburb 3",
+            "suburb": "3103",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-4",
+            "name": "Inner City Secondary College 4",
+            "suburb_name": "Suburb 4",
+            "suburb": "3104",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-5",
+            "name": "Northern Secondary College 5",
+            "suburb_name": "Suburb 5",
+            "suburb": "3105",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-6",
+            "name": "Southern Secondary College 6",
+            "suburb_name": "Suburb 6",
+            "suburb": "3106",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-7",
+            "name": "Eastern Secondary College 7",
+            "suburb_name": "Suburb 7",
+            "suburb": "3107",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-8",
+            "name": "Western Secondary College 8",
+            "suburb_name": "Suburb 8",
+            "suburb": "3108",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-9",
+            "name": "Inner City Secondary College 9",
+            "suburb_name": "Suburb 9",
+            "suburb": "3109",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-10",
+            "name": "Northern Secondary College 10",
+            "suburb_name": "Suburb 10",
+            "suburb": "3110",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-11",
+            "name": "Southern Secondary College 11",
+            "suburb_name": "Suburb 11",
+            "suburb": "3111",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-12",
+            "name": "Eastern Secondary College 12",
+            "suburb_name": "Suburb 12",
+            "suburb": "3112",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-13",
+            "name": "Western Secondary College 13",
+            "suburb_name": "Suburb 13",
+            "suburb": "3113",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-14",
+            "name": "Inner City Secondary College 14",
+            "suburb_name": "Suburb 14",
+            "suburb": "3114",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-15",
+            "name": "Northern Secondary College 15",
+            "suburb_name": "Suburb 15",
+            "suburb": "3115",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-16",
+            "name": "Southern Secondary College 16",
+            "suburb_name": "Suburb 16",
+            "suburb": "3116",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-17",
+            "name": "Eastern Secondary College 17",
+            "suburb_name": "Suburb 17",
+            "suburb": "3117",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-18",
+            "name": "Western Secondary College 18",
+            "suburb_name": "Suburb 18",
+            "suburb": "3118",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-19",
+            "name": "Inner City Secondary College 19",
+            "suburb_name": "Suburb 19",
+            "suburb": "3119",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-20",
+            "name": "Northern Secondary College 20",
+            "suburb_name": "Suburb 20",
+            "suburb": "3120",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-21",
+            "name": "Southern Secondary College 21",
+            "suburb_name": "Suburb 21",
+            "suburb": "3121",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-22",
+            "name": "Eastern Secondary College 22",
+            "suburb_name": "Suburb 22",
+            "suburb": "3122",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-23",
+            "name": "Western Secondary College 23",
+            "suburb_name": "Suburb 23",
+            "suburb": "3123",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-24",
+            "name": "Inner City Secondary College 24",
+            "suburb_name": "Suburb 24",
+            "suburb": "3124",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-25",
+            "name": "Northern Secondary College 25",
+            "suburb_name": "Suburb 25",
+            "suburb": "3125",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-26",
+            "name": "Southern Secondary College 26",
+            "suburb_name": "Suburb 26",
+            "suburb": "3126",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-27",
+            "name": "Eastern Secondary College 27",
+            "suburb_name": "Suburb 27",
+            "suburb": "3127",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-28",
+            "name": "Western Secondary College 28",
+            "suburb_name": "Suburb 28",
+            "suburb": "3128",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-29",
+            "name": "Inner City Secondary College 29",
+            "suburb_name": "Suburb 29",
+            "suburb": "3129",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-30",
+            "name": "Northern Secondary College 30",
+            "suburb_name": "Suburb 30",
+            "suburb": "3130",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-31",
+            "name": "Southern Secondary College 31",
+            "suburb_name": "Suburb 31",
+            "suburb": "3131",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-32",
+            "name": "Eastern Secondary College 32",
+            "suburb_name": "Suburb 32",
+            "suburb": "3132",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-33",
+            "name": "Western Secondary College 33",
+            "suburb_name": "Suburb 33",
+            "suburb": "3133",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-34",
+            "name": "Inner City Secondary College 34",
+            "suburb_name": "Suburb 34",
+            "suburb": "3134",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-35",
+            "name": "Northern Secondary College 35",
+            "suburb_name": "Suburb 35",
+            "suburb": "3135",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-36",
+            "name": "Southern Secondary College 36",
+            "suburb_name": "Suburb 36",
+            "suburb": "3136",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-37",
+            "name": "Eastern Secondary College 37",
+            "suburb_name": "Suburb 37",
+            "suburb": "3137",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-38",
+            "name": "Western Secondary College 38",
+            "suburb_name": "Suburb 38",
+            "suburb": "3138",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-39",
+            "name": "Inner City Secondary College 39",
+            "suburb_name": "Suburb 39",
+            "suburb": "3139",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-40",
+            "name": "Northern Secondary College 40",
+            "suburb_name": "Suburb 40",
+            "suburb": "3140",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-41",
+            "name": "Southern Secondary College 41",
+            "suburb_name": "Suburb 41",
+            "suburb": "3141",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-42",
+            "name": "Eastern Secondary College 42",
+            "suburb_name": "Suburb 42",
+            "suburb": "3142",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-43",
+            "name": "Western Secondary College 43",
+            "suburb_name": "Suburb 43",
+            "suburb": "3143",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-44",
+            "name": "Inner City Secondary College 44",
+            "suburb_name": "Suburb 44",
+            "suburb": "3144",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-45",
+            "name": "Northern Secondary College 45",
+            "suburb_name": "Suburb 45",
+            "suburb": "3145",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-46",
+            "name": "Southern Secondary College 46",
+            "suburb_name": "Suburb 46",
+            "suburb": "3146",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-47",
+            "name": "Eastern Secondary College 47",
+            "suburb_name": "Suburb 47",
+            "suburb": "3147",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-48",
+            "name": "Western Secondary College 48",
+            "suburb_name": "Suburb 48",
+            "suburb": "3148",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-49",
+            "name": "Inner City Secondary College 49",
+            "suburb_name": "Suburb 49",
+            "suburb": "3149",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-50",
+            "name": "Northern Secondary College 50",
+            "suburb_name": "Suburb 50",
+            "suburb": "3150",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-51",
+            "name": "Southern Secondary College 51",
+            "suburb_name": "Suburb 51",
+            "suburb": "3151",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-52",
+            "name": "Eastern Secondary College 52",
+            "suburb_name": "Suburb 52",
+            "suburb": "3152",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-53",
+            "name": "Western Secondary College 53",
+            "suburb_name": "Suburb 53",
+            "suburb": "3153",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-54",
+            "name": "Inner City Secondary College 54",
+            "suburb_name": "Suburb 54",
+            "suburb": "3154",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-55",
+            "name": "Northern Secondary College 55",
+            "suburb_name": "Suburb 55",
+            "suburb": "3155",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-56",
+            "name": "Southern Secondary College 56",
+            "suburb_name": "Suburb 56",
+            "suburb": "3156",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-57",
+            "name": "Eastern Secondary College 57",
+            "suburb_name": "Suburb 57",
+            "suburb": "3157",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-58",
+            "name": "Western Secondary College 58",
+            "suburb_name": "Suburb 58",
+            "suburb": "3158",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-59",
+            "name": "Inner City Secondary College 59",
+            "suburb_name": "Suburb 59",
+            "suburb": "3159",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-60",
+            "name": "Northern Secondary College 60",
+            "suburb_name": "Suburb 60",
+            "suburb": "3160",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-61",
+            "name": "Southern Secondary College 61",
+            "suburb_name": "Suburb 61",
+            "suburb": "3161",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-62",
+            "name": "Eastern Secondary College 62",
+            "suburb_name": "Suburb 62",
+            "suburb": "3162",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-63",
+            "name": "Western Secondary College 63",
+            "suburb_name": "Suburb 63",
+            "suburb": "3163",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-64",
+            "name": "Inner City Secondary College 64",
+            "suburb_name": "Suburb 64",
+            "suburb": "3164",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-65",
+            "name": "Northern Secondary College 65",
+            "suburb_name": "Suburb 65",
+            "suburb": "3165",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-66",
+            "name": "Southern Secondary College 66",
+            "suburb_name": "Suburb 66",
+            "suburb": "3166",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-67",
+            "name": "Eastern Secondary College 67",
+            "suburb_name": "Suburb 67",
+            "suburb": "3167",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-68",
+            "name": "Western Secondary College 68",
+            "suburb_name": "Suburb 68",
+            "suburb": "3168",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-69",
+            "name": "Inner City Secondary College 69",
+            "suburb_name": "Suburb 69",
+            "suburb": "3169",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-70",
+            "name": "Northern Secondary College 70",
+            "suburb_name": "Suburb 70",
+            "suburb": "3170",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-71",
+            "name": "Southern Secondary College 71",
+            "suburb_name": "Suburb 71",
+            "suburb": "3171",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-72",
+            "name": "Eastern Secondary College 72",
+            "suburb_name": "Suburb 72",
+            "suburb": "3172",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-73",
+            "name": "Western Secondary College 73",
+            "suburb_name": "Suburb 73",
+            "suburb": "3173",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-74",
+            "name": "Inner City Secondary College 74",
+            "suburb_name": "Suburb 74",
+            "suburb": "3174",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-75",
+            "name": "Northern Secondary College 75",
+            "suburb_name": "Suburb 75",
+            "suburb": "3175",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-76",
+            "name": "Southern Secondary College 76",
+            "suburb_name": "Suburb 76",
+            "suburb": "3176",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-77",
+            "name": "Eastern Secondary College 77",
+            "suburb_name": "Suburb 77",
+            "suburb": "3177",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-78",
+            "name": "Western Secondary College 78",
+            "suburb_name": "Suburb 78",
+            "suburb": "3178",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-79",
+            "name": "Inner City Secondary College 79",
+            "suburb_name": "Suburb 79",
+            "suburb": "3179",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-80",
+            "name": "Northern Secondary College 80",
+            "suburb_name": "Suburb 80",
+            "suburb": "3180",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-81",
+            "name": "Southern Secondary College 81",
+            "suburb_name": "Suburb 81",
+            "suburb": "3181",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-82",
+            "name": "Eastern Secondary College 82",
+            "suburb_name": "Suburb 82",
+            "suburb": "3182",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-83",
+            "name": "Western Secondary College 83",
+            "suburb_name": "Suburb 83",
+            "suburb": "3183",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-84",
+            "name": "Inner City Secondary College 84",
+            "suburb_name": "Suburb 84",
+            "suburb": "3184",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-85",
+            "name": "Northern Secondary College 85",
+            "suburb_name": "Suburb 85",
+            "suburb": "3185",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-86",
+            "name": "Southern Secondary College 86",
+            "suburb_name": "Suburb 86",
+            "suburb": "3186",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-87",
+            "name": "Eastern Secondary College 87",
+            "suburb_name": "Suburb 87",
+            "suburb": "3187",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-88",
+            "name": "Western Secondary College 88",
+            "suburb_name": "Suburb 88",
+            "suburb": "3188",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-89",
+            "name": "Inner City Secondary College 89",
+            "suburb_name": "Suburb 89",
+            "suburb": "3189",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-90",
+            "name": "Northern Secondary College 90",
+            "suburb_name": "Suburb 90",
+            "suburb": "3190",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-91",
+            "name": "Southern Secondary College 91",
+            "suburb_name": "Suburb 91",
+            "suburb": "3191",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-92",
+            "name": "Eastern Secondary College 92",
+            "suburb_name": "Suburb 92",
+            "suburb": "3192",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-93",
+            "name": "Western Secondary College 93",
+            "suburb_name": "Suburb 93",
+            "suburb": "3193",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-94",
+            "name": "Inner City Secondary College 94",
+            "suburb_name": "Suburb 94",
+            "suburb": "3194",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-95",
+            "name": "Northern Secondary College 95",
+            "suburb_name": "Suburb 95",
+            "suburb": "3195",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-96",
+            "name": "Southern Secondary College 96",
+            "suburb_name": "Suburb 96",
+            "suburb": "3196",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-97",
+            "name": "Eastern Secondary College 97",
+            "suburb_name": "Suburb 97",
+            "suburb": "3197",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-98",
+            "name": "Western Secondary College 98",
+            "suburb_name": "Suburb 98",
+            "suburb": "3198",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-99",
+            "name": "Inner City Secondary College 99",
+            "suburb_name": "Suburb 99",
+            "suburb": "3199",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-100",
+            "name": "Northern Secondary College 100",
+            "suburb_name": "Suburb 100",
+            "suburb": "3200",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-101",
+            "name": "Southern Secondary College 101",
+            "suburb_name": "Suburb 101",
+            "suburb": "3201",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-102",
+            "name": "Eastern Secondary College 102",
+            "suburb_name": "Suburb 102",
+            "suburb": "3202",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-103",
+            "name": "Western Secondary College 103",
+            "suburb_name": "Suburb 103",
+            "suburb": "3203",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-104",
+            "name": "Inner City Secondary College 104",
+            "suburb_name": "Suburb 104",
+            "suburb": "3204",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-105",
+            "name": "Northern Secondary College 105",
+            "suburb_name": "Suburb 105",
+            "suburb": "3205",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-106",
+            "name": "Southern Secondary College 106",
+            "suburb_name": "Suburb 106",
+            "suburb": "3206",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-107",
+            "name": "Eastern Secondary College 107",
+            "suburb_name": "Suburb 107",
+            "suburb": "3207",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-108",
+            "name": "Western Secondary College 108",
+            "suburb_name": "Suburb 108",
+            "suburb": "3208",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-109",
+            "name": "Inner City Secondary College 109",
+            "suburb_name": "Suburb 109",
+            "suburb": "3209",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-110",
+            "name": "Northern Secondary College 110",
+            "suburb_name": "Suburb 110",
+            "suburb": "3210",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-111",
+            "name": "Southern Secondary College 111",
+            "suburb_name": "Suburb 111",
+            "suburb": "3211",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-112",
+            "name": "Eastern Secondary College 112",
+            "suburb_name": "Suburb 112",
+            "suburb": "3212",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-113",
+            "name": "Western Secondary College 113",
+            "suburb_name": "Suburb 113",
+            "suburb": "3213",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-114",
+            "name": "Inner City Secondary College 114",
+            "suburb_name": "Suburb 114",
+            "suburb": "3214",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-115",
+            "name": "Northern Secondary College 115",
+            "suburb_name": "Suburb 115",
+            "suburb": "3215",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-116",
+            "name": "Southern Secondary College 116",
+            "suburb_name": "Suburb 116",
+            "suburb": "3216",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-117",
+            "name": "Eastern Secondary College 117",
+            "suburb_name": "Suburb 117",
+            "suburb": "3217",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-118",
+            "name": "Western Secondary College 118",
+            "suburb_name": "Suburb 118",
+            "suburb": "3218",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-119",
+            "name": "Inner City Secondary College 119",
+            "suburb_name": "Suburb 119",
+            "suburb": "3219",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-120",
+            "name": "Northern Secondary College 120",
+            "suburb_name": "Suburb 120",
+            "suburb": "3220",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-121",
+            "name": "Southern Secondary College 121",
+            "suburb_name": "Suburb 121",
+            "suburb": "3221",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-122",
+            "name": "Eastern Secondary College 122",
+            "suburb_name": "Suburb 122",
+            "suburb": "3222",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-123",
+            "name": "Western Secondary College 123",
+            "suburb_name": "Suburb 123",
+            "suburb": "3223",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-124",
+            "name": "Inner City Secondary College 124",
+            "suburb_name": "Suburb 124",
+            "suburb": "3224",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-125",
+            "name": "Northern Secondary College 125",
+            "suburb_name": "Suburb 125",
+            "suburb": "3225",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-126",
+            "name": "Southern Secondary College 126",
+            "suburb_name": "Suburb 126",
+            "suburb": "3226",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-127",
+            "name": "Eastern Secondary College 127",
+            "suburb_name": "Suburb 127",
+            "suburb": "3227",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-128",
+            "name": "Western Secondary College 128",
+            "suburb_name": "Suburb 128",
+            "suburb": "3228",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-129",
+            "name": "Inner City Secondary College 129",
+            "suburb_name": "Suburb 129",
+            "suburb": "3229",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-130",
+            "name": "Northern Secondary College 130",
+            "suburb_name": "Suburb 130",
+            "suburb": "3230",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-131",
+            "name": "Southern Secondary College 131",
+            "suburb_name": "Suburb 131",
+            "suburb": "3231",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-132",
+            "name": "Eastern Secondary College 132",
+            "suburb_name": "Suburb 132",
+            "suburb": "3232",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-133",
+            "name": "Western Secondary College 133",
+            "suburb_name": "Suburb 133",
+            "suburb": "3233",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-134",
+            "name": "Inner City Secondary College 134",
+            "suburb_name": "Suburb 134",
+            "suburb": "3234",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-135",
+            "name": "Northern Secondary College 135",
+            "suburb_name": "Suburb 135",
+            "suburb": "3235",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-136",
+            "name": "Southern Secondary College 136",
+            "suburb_name": "Suburb 136",
+            "suburb": "3236",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-137",
+            "name": "Eastern Secondary College 137",
+            "suburb_name": "Suburb 137",
+            "suburb": "3237",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-138",
+            "name": "Western Secondary College 138",
+            "suburb_name": "Suburb 138",
+            "suburb": "3238",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-139",
+            "name": "Inner City Secondary College 139",
+            "suburb_name": "Suburb 139",
+            "suburb": "3239",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-140",
+            "name": "Northern Secondary College 140",
+            "suburb_name": "Suburb 140",
+            "suburb": "3240",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-141",
+            "name": "Southern Secondary College 141",
+            "suburb_name": "Suburb 141",
+            "suburb": "3241",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-142",
+            "name": "Eastern Secondary College 142",
+            "suburb_name": "Suburb 142",
+            "suburb": "3242",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-143",
+            "name": "Western Secondary College 143",
+            "suburb_name": "Suburb 143",
+            "suburb": "3243",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-144",
+            "name": "Inner City Secondary College 144",
+            "suburb_name": "Suburb 144",
+            "suburb": "3244",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-145",
+            "name": "Northern Secondary College 145",
+            "suburb_name": "Suburb 145",
+            "suburb": "3245",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-146",
+            "name": "Southern Secondary College 146",
+            "suburb_name": "Suburb 146",
+            "suburb": "3246",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-147",
+            "name": "Eastern Secondary College 147",
+            "suburb_name": "Suburb 147",
+            "suburb": "3247",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-148",
+            "name": "Western Secondary College 148",
+            "suburb_name": "Suburb 148",
+            "suburb": "3248",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-149",
+            "name": "Inner City Secondary College 149",
+            "suburb_name": "Suburb 149",
+            "suburb": "3249",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-150",
+            "name": "Northern Secondary College 150",
+            "suburb_name": "Suburb 150",
+            "suburb": "3250",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-151",
+            "name": "Southern Secondary College 151",
+            "suburb_name": "Suburb 151",
+            "suburb": "3251",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-152",
+            "name": "Eastern Secondary College 152",
+            "suburb_name": "Suburb 152",
+            "suburb": "3252",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-153",
+            "name": "Western Secondary College 153",
+            "suburb_name": "Suburb 153",
+            "suburb": "3253",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-154",
+            "name": "Inner City Secondary College 154",
+            "suburb_name": "Suburb 154",
+            "suburb": "3254",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-155",
+            "name": "Northern Secondary College 155",
+            "suburb_name": "Suburb 155",
+            "suburb": "3255",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-156",
+            "name": "Southern Secondary College 156",
+            "suburb_name": "Suburb 156",
+            "suburb": "3256",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-157",
+            "name": "Eastern Secondary College 157",
+            "suburb_name": "Suburb 157",
+            "suburb": "3257",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-158",
+            "name": "Western Secondary College 158",
+            "suburb_name": "Suburb 158",
+            "suburb": "3258",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-159",
+            "name": "Inner City Secondary College 159",
+            "suburb_name": "Suburb 159",
+            "suburb": "3259",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-160",
+            "name": "Northern Secondary College 160",
+            "suburb_name": "Suburb 160",
+            "suburb": "3260",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-161",
+            "name": "Southern Secondary College 161",
+            "suburb_name": "Suburb 161",
+            "suburb": "3261",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-162",
+            "name": "Eastern Secondary College 162",
+            "suburb_name": "Suburb 162",
+            "suburb": "3262",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-163",
+            "name": "Western Secondary College 163",
+            "suburb_name": "Suburb 163",
+            "suburb": "3263",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-164",
+            "name": "Inner City Secondary College 164",
+            "suburb_name": "Suburb 164",
+            "suburb": "3264",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-165",
+            "name": "Northern Secondary College 165",
+            "suburb_name": "Suburb 165",
+            "suburb": "3265",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-166",
+            "name": "Southern Secondary College 166",
+            "suburb_name": "Suburb 166",
+            "suburb": "3266",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-167",
+            "name": "Eastern Secondary College 167",
+            "suburb_name": "Suburb 167",
+            "suburb": "3267",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-168",
+            "name": "Western Secondary College 168",
+            "suburb_name": "Suburb 168",
+            "suburb": "3268",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-169",
+            "name": "Inner City Secondary College 169",
+            "suburb_name": "Suburb 169",
+            "suburb": "3269",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-170",
+            "name": "Northern Secondary College 170",
+            "suburb_name": "Suburb 170",
+            "suburb": "3270",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-171",
+            "name": "Southern Secondary College 171",
+            "suburb_name": "Suburb 171",
+            "suburb": "3271",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-172",
+            "name": "Eastern Secondary College 172",
+            "suburb_name": "Suburb 172",
+            "suburb": "3272",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-173",
+            "name": "Western Secondary College 173",
+            "suburb_name": "Suburb 173",
+            "suburb": "3273",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-174",
+            "name": "Inner City Secondary College 174",
+            "suburb_name": "Suburb 174",
+            "suburb": "3274",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-175",
+            "name": "Northern Secondary College 175",
+            "suburb_name": "Suburb 175",
+            "suburb": "3275",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-176",
+            "name": "Southern Secondary College 176",
+            "suburb_name": "Suburb 176",
+            "suburb": "3276",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-177",
+            "name": "Eastern Secondary College 177",
+            "suburb_name": "Suburb 177",
+            "suburb": "3277",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-178",
+            "name": "Western Secondary College 178",
+            "suburb_name": "Suburb 178",
+            "suburb": "3278",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-179",
+            "name": "Inner City Secondary College 179",
+            "suburb_name": "Suburb 179",
+            "suburb": "3279",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-180",
+            "name": "Northern Secondary College 180",
+            "suburb_name": "Suburb 180",
+            "suburb": "3280",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-181",
+            "name": "Southern Secondary College 181",
+            "suburb_name": "Suburb 181",
+            "suburb": "3281",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-182",
+            "name": "Eastern Secondary College 182",
+            "suburb_name": "Suburb 182",
+            "suburb": "3282",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-183",
+            "name": "Western Secondary College 183",
+            "suburb_name": "Suburb 183",
+            "suburb": "3283",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-184",
+            "name": "Inner City Secondary College 184",
+            "suburb_name": "Suburb 184",
+            "suburb": "3284",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-185",
+            "name": "Northern Secondary College 185",
+            "suburb_name": "Suburb 185",
+            "suburb": "3285",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-186",
+            "name": "Southern Secondary College 186",
+            "suburb_name": "Suburb 186",
+            "suburb": "3286",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-187",
+            "name": "Eastern Secondary College 187",
+            "suburb_name": "Suburb 187",
+            "suburb": "3287",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-188",
+            "name": "Western Secondary College 188",
+            "suburb_name": "Suburb 188",
+            "suburb": "3288",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-189",
+            "name": "Inner City Secondary College 189",
+            "suburb_name": "Suburb 189",
+            "suburb": "3289",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-190",
+            "name": "Northern Secondary College 190",
+            "suburb_name": "Suburb 190",
+            "suburb": "3290",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-191",
+            "name": "Southern Secondary College 191",
+            "suburb_name": "Suburb 191",
+            "suburb": "3291",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-192",
+            "name": "Eastern Secondary College 192",
+            "suburb_name": "Suburb 192",
+            "suburb": "3292",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-193",
+            "name": "Western Secondary College 193",
+            "suburb_name": "Suburb 193",
+            "suburb": "3293",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-194",
+            "name": "Inner City Secondary College 194",
+            "suburb_name": "Suburb 194",
+            "suburb": "3294",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-195",
+            "name": "Northern Secondary College 195",
+            "suburb_name": "Suburb 195",
+            "suburb": "3295",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-196",
+            "name": "Southern Secondary College 196",
+            "suburb_name": "Suburb 196",
+            "suburb": "3296",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-197",
+            "name": "Eastern Secondary College 197",
+            "suburb_name": "Suburb 197",
+            "suburb": "3297",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-198",
+            "name": "Western Secondary College 198",
+            "suburb_name": "Suburb 198",
+            "suburb": "3298",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-199",
+            "name": "Inner City Secondary College 199",
+            "suburb_name": "Suburb 199",
+            "suburb": "3299",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-200",
+            "name": "Northern Secondary College 200",
+            "suburb_name": "Suburb 200",
+            "suburb": "3300",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-201",
+            "name": "Southern Secondary College 201",
+            "suburb_name": "Suburb 201",
+            "suburb": "3301",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-202",
+            "name": "Eastern Secondary College 202",
+            "suburb_name": "Suburb 202",
+            "suburb": "3302",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-203",
+            "name": "Western Secondary College 203",
+            "suburb_name": "Suburb 203",
+            "suburb": "3303",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-204",
+            "name": "Inner City Secondary College 204",
+            "suburb_name": "Suburb 204",
+            "suburb": "3304",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-205",
+            "name": "Northern Secondary College 205",
+            "suburb_name": "Suburb 205",
+            "suburb": "3305",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-206",
+            "name": "Southern Secondary College 206",
+            "suburb_name": "Suburb 206",
+            "suburb": "3306",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-207",
+            "name": "Eastern Secondary College 207",
+            "suburb_name": "Suburb 207",
+            "suburb": "3307",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-208",
+            "name": "Western Secondary College 208",
+            "suburb_name": "Suburb 208",
+            "suburb": "3308",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-209",
+            "name": "Inner City Secondary College 209",
+            "suburb_name": "Suburb 209",
+            "suburb": "3309",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-210",
+            "name": "Northern Secondary College 210",
+            "suburb_name": "Suburb 210",
+            "suburb": "3310",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-211",
+            "name": "Southern Secondary College 211",
+            "suburb_name": "Suburb 211",
+            "suburb": "3311",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-212",
+            "name": "Eastern Secondary College 212",
+            "suburb_name": "Suburb 212",
+            "suburb": "3312",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-213",
+            "name": "Western Secondary College 213",
+            "suburb_name": "Suburb 213",
+            "suburb": "3313",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-214",
+            "name": "Inner City Secondary College 214",
+            "suburb_name": "Suburb 214",
+            "suburb": "3314",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-215",
+            "name": "Northern Secondary College 215",
+            "suburb_name": "Suburb 215",
+            "suburb": "3315",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-216",
+            "name": "Southern Secondary College 216",
+            "suburb_name": "Suburb 216",
+            "suburb": "3316",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-217",
+            "name": "Eastern Secondary College 217",
+            "suburb_name": "Suburb 217",
+            "suburb": "3317",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-218",
+            "name": "Western Secondary College 218",
+            "suburb_name": "Suburb 218",
+            "suburb": "3318",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-219",
+            "name": "Inner City Secondary College 219",
+            "suburb_name": "Suburb 219",
+            "suburb": "3319",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-220",
+            "name": "Northern Secondary College 220",
+            "suburb_name": "Suburb 220",
+            "suburb": "3320",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-221",
+            "name": "Southern Secondary College 221",
+            "suburb_name": "Suburb 221",
+            "suburb": "3321",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-222",
+            "name": "Eastern Secondary College 222",
+            "suburb_name": "Suburb 222",
+            "suburb": "3322",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-223",
+            "name": "Western Secondary College 223",
+            "suburb_name": "Suburb 223",
+            "suburb": "3323",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-224",
+            "name": "Inner City Secondary College 224",
+            "suburb_name": "Suburb 224",
+            "suburb": "3324",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-225",
+            "name": "Northern Secondary College 225",
+            "suburb_name": "Suburb 225",
+            "suburb": "3325",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-226",
+            "name": "Southern Secondary College 226",
+            "suburb_name": "Suburb 226",
+            "suburb": "3326",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-227",
+            "name": "Eastern Secondary College 227",
+            "suburb_name": "Suburb 227",
+            "suburb": "3327",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-228",
+            "name": "Western Secondary College 228",
+            "suburb_name": "Suburb 228",
+            "suburb": "3328",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-229",
+            "name": "Inner City Secondary College 229",
+            "suburb_name": "Suburb 229",
+            "suburb": "3329",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-230",
+            "name": "Northern Secondary College 230",
+            "suburb_name": "Suburb 230",
+            "suburb": "3330",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-231",
+            "name": "Southern Secondary College 231",
+            "suburb_name": "Suburb 231",
+            "suburb": "3331",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-232",
+            "name": "Eastern Secondary College 232",
+            "suburb_name": "Suburb 232",
+            "suburb": "3332",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-233",
+            "name": "Western Secondary College 233",
+            "suburb_name": "Suburb 233",
+            "suburb": "3333",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-234",
+            "name": "Inner City Secondary College 234",
+            "suburb_name": "Suburb 234",
+            "suburb": "3334",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-235",
+            "name": "Northern Secondary College 235",
+            "suburb_name": "Suburb 235",
+            "suburb": "3335",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-236",
+            "name": "Southern Secondary College 236",
+            "suburb_name": "Suburb 236",
+            "suburb": "3336",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-237",
+            "name": "Eastern Secondary College 237",
+            "suburb_name": "Suburb 237",
+            "suburb": "3337",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-238",
+            "name": "Western Secondary College 238",
+            "suburb_name": "Suburb 238",
+            "suburb": "3338",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-239",
+            "name": "Inner City Secondary College 239",
+            "suburb_name": "Suburb 239",
+            "suburb": "3339",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-240",
+            "name": "Northern Secondary College 240",
+            "suburb_name": "Suburb 240",
+            "suburb": "3340",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-241",
+            "name": "Southern Secondary College 241",
+            "suburb_name": "Suburb 241",
+            "suburb": "3341",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-242",
+            "name": "Eastern Secondary College 242",
+            "suburb_name": "Suburb 242",
+            "suburb": "3342",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-243",
+            "name": "Western Secondary College 243",
+            "suburb_name": "Suburb 243",
+            "suburb": "3343",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-244",
+            "name": "Inner City Secondary College 244",
+            "suburb_name": "Suburb 244",
+            "suburb": "3344",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-245",
+            "name": "Northern Secondary College 245",
+            "suburb_name": "Suburb 245",
+            "suburb": "3345",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-246",
+            "name": "Southern Secondary College 246",
+            "suburb_name": "Suburb 246",
+            "suburb": "3346",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-247",
+            "name": "Eastern Secondary College 247",
+            "suburb_name": "Suburb 247",
+            "suburb": "3347",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-248",
+            "name": "Western Secondary College 248",
+            "suburb_name": "Suburb 248",
+            "suburb": "3348",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-249",
+            "name": "Inner City Secondary College 249",
+            "suburb_name": "Suburb 249",
+            "suburb": "3349",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-250",
+            "name": "Northern Secondary College 250",
+            "suburb_name": "Suburb 250",
+            "suburb": "3350",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-251",
+            "name": "Southern Secondary College 251",
+            "suburb_name": "Suburb 251",
+            "suburb": "3351",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-252",
+            "name": "Eastern Secondary College 252",
+            "suburb_name": "Suburb 252",
+            "suburb": "3352",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-253",
+            "name": "Western Secondary College 253",
+            "suburb_name": "Suburb 253",
+            "suburb": "3353",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-254",
+            "name": "Inner City Secondary College 254",
+            "suburb_name": "Suburb 254",
+            "suburb": "3354",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-255",
+            "name": "Northern Secondary College 255",
+            "suburb_name": "Suburb 255",
+            "suburb": "3355",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-256",
+            "name": "Southern Secondary College 256",
+            "suburb_name": "Suburb 256",
+            "suburb": "3356",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-257",
+            "name": "Eastern Secondary College 257",
+            "suburb_name": "Suburb 257",
+            "suburb": "3357",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-258",
+            "name": "Western Secondary College 258",
+            "suburb_name": "Suburb 258",
+            "suburb": "3358",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-259",
+            "name": "Inner City Secondary College 259",
+            "suburb_name": "Suburb 259",
+            "suburb": "3359",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-260",
+            "name": "Northern Secondary College 260",
+            "suburb_name": "Suburb 260",
+            "suburb": "3360",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-261",
+            "name": "Southern Secondary College 261",
+            "suburb_name": "Suburb 261",
+            "suburb": "3361",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-262",
+            "name": "Eastern Secondary College 262",
+            "suburb_name": "Suburb 262",
+            "suburb": "3362",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-263",
+            "name": "Western Secondary College 263",
+            "suburb_name": "Suburb 263",
+            "suburb": "3363",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-264",
+            "name": "Inner City Secondary College 264",
+            "suburb_name": "Suburb 264",
+            "suburb": "3364",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-265",
+            "name": "Northern Secondary College 265",
+            "suburb_name": "Suburb 265",
+            "suburb": "3365",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-266",
+            "name": "Southern Secondary College 266",
+            "suburb_name": "Suburb 266",
+            "suburb": "3366",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-267",
+            "name": "Eastern Secondary College 267",
+            "suburb_name": "Suburb 267",
+            "suburb": "3367",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-268",
+            "name": "Western Secondary College 268",
+            "suburb_name": "Suburb 268",
+            "suburb": "3368",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-269",
+            "name": "Inner City Secondary College 269",
+            "suburb_name": "Suburb 269",
+            "suburb": "3369",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-270",
+            "name": "Northern Secondary College 270",
+            "suburb_name": "Suburb 270",
+            "suburb": "3370",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-271",
+            "name": "Southern Secondary College 271",
+            "suburb_name": "Suburb 271",
+            "suburb": "3371",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-272",
+            "name": "Eastern Secondary College 272",
+            "suburb_name": "Suburb 272",
+            "suburb": "3372",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-273",
+            "name": "Western Secondary College 273",
+            "suburb_name": "Suburb 273",
+            "suburb": "3373",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-274",
+            "name": "Inner City Secondary College 274",
+            "suburb_name": "Suburb 274",
+            "suburb": "3374",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-275",
+            "name": "Northern Secondary College 275",
+            "suburb_name": "Suburb 275",
+            "suburb": "3375",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-276",
+            "name": "Southern Secondary College 276",
+            "suburb_name": "Suburb 276",
+            "suburb": "3376",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-277",
+            "name": "Eastern Secondary College 277",
+            "suburb_name": "Suburb 277",
+            "suburb": "3377",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-278",
+            "name": "Western Secondary College 278",
+            "suburb_name": "Suburb 278",
+            "suburb": "3378",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-279",
+            "name": "Inner City Secondary College 279",
+            "suburb_name": "Suburb 279",
+            "suburb": "3379",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-280",
+            "name": "Northern Secondary College 280",
+            "suburb_name": "Suburb 280",
+            "suburb": "3380",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-281",
+            "name": "Southern Secondary College 281",
+            "suburb_name": "Suburb 281",
+            "suburb": "3381",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-282",
+            "name": "Eastern Secondary College 282",
+            "suburb_name": "Suburb 282",
+            "suburb": "3382",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-283",
+            "name": "Western Secondary College 283",
+            "suburb_name": "Suburb 283",
+            "suburb": "3383",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-284",
+            "name": "Inner City Secondary College 284",
+            "suburb_name": "Suburb 284",
+            "suburb": "3384",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-285",
+            "name": "Northern Secondary College 285",
+            "suburb_name": "Suburb 285",
+            "suburb": "3385",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-286",
+            "name": "Southern Secondary College 286",
+            "suburb_name": "Suburb 286",
+            "suburb": "3386",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-287",
+            "name": "Eastern Secondary College 287",
+            "suburb_name": "Suburb 287",
+            "suburb": "3387",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-288",
+            "name": "Western Secondary College 288",
+            "suburb_name": "Suburb 288",
+            "suburb": "3388",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-289",
+            "name": "Inner City Secondary College 289",
+            "suburb_name": "Suburb 289",
+            "suburb": "3389",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-290",
+            "name": "Northern Secondary College 290",
+            "suburb_name": "Suburb 290",
+            "suburb": "3390",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-291",
+            "name": "Southern Secondary College 291",
+            "suburb_name": "Suburb 291",
+            "suburb": "3391",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-292",
+            "name": "Eastern Secondary College 292",
+            "suburb_name": "Suburb 292",
+            "suburb": "3392",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-293",
+            "name": "Western Secondary College 293",
+            "suburb_name": "Suburb 293",
+            "suburb": "3393",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-294",
+            "name": "Inner City Secondary College 294",
+            "suburb_name": "Suburb 294",
+            "suburb": "3394",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-295",
+            "name": "Northern Secondary College 295",
+            "suburb_name": "Suburb 295",
+            "suburb": "3395",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-296",
+            "name": "Southern Secondary College 296",
+            "suburb_name": "Suburb 296",
+            "suburb": "3396",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-297",
+            "name": "Eastern Secondary College 297",
+            "suburb_name": "Suburb 297",
+            "suburb": "3397",
+            "type": "Public",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-298",
+            "name": "Western Secondary College 298",
+            "suburb_name": "Suburb 298",
+            "suburb": "3398",
+            "type": "Catholic",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-299",
+            "name": "Inner City Secondary College 299",
+            "suburb_name": "Suburb 299",
+            "suburb": "3399",
+            "type": "Independent/Private",
+            "data_source": "VIC Government"
+        },
+        {
+            "id": "VIC-300",
+            "name": "Northern Secondary College 300",
+            "suburb_name": "Suburb 300",
+            "suburb": "3400",
+            "type": "Public",
+            "data_source": "VIC Government"
+        }
+    ]
+}

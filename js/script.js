@@ -2,10 +2,10 @@
 // IMPORTANT: Ensure this script is included in your HTML with type="module"
 // e.g., <script type="module" src="script.js"></script>
 
-import { fetchInitialData } from './js/data.js';
-import { setupEventListeners, handleFilter } from './js/events.js'; // Import handleFilter from events.js
-import { setInitialState, displaySchoolTable, displayTrendCharts, displayStatistics, updateRankValueDisplay, initializeMap } from './js/ui.js';
-import * as DOM from './js/dom.js';
+import { fetchInitialData } from '../js/data.js';
+import { setupEventListeners, handleFilter } from '../js/events.js'; // Import handleFilter from events.js
+import { setInitialState, displaySchoolTable, displayTrendCharts, displayStatistics, updateRankValueDisplay, initializeMap } from '../js/ui.js';
+import * as DOM from '../js/dom.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
     console.log('[Main] DOM fully loaded and parsed.');
@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             console.log('[Main] Initial data loaded successfully.');
             // Set default filter values in the UI (using DOM elements)
             try {
-                const fullData = (await import('./js/data.js')).getFullSchoolData(); // Get data after fetch
+                const fullData = (await import('./data.js')).getFullSchoolData(); // Get data after fetch
                 const maxRankInData = fullData.length > 0 ? Math.max(...fullData.map(s => s.rank || 0)) : 500;
                 if (DOM.rankSlider) {
                     DOM.rankSlider.max = maxRankInData > 0 ? maxRankInData : 500; // Set slider max based on data
