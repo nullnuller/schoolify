@@ -1,26 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Schoolify - Victorian School Insights</title>
+    <title>Schoolify - Find Top Schools in Victoria | Rankings & Reviews</title>
+    <meta name="description"
+        content="Find the best schools in Victoria, Australia. Compare rankings, VCE scores, and location. Free tool for parents to make informed education decisions.">
+    <meta name="keywords"
+        content="schools victoria, school rankings, best schools melbourne, vce scores, school comparison, public schools, private schools">
+    <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE_HERE"> <!-- Placeholder for Search Console -->
     <link rel="stylesheet" href="style.css">
     <!-- Add Leaflet CSS and JS -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
-          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
-          crossorigin=""/>
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
-            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
-            crossorigin=""></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
+
 <body>
     <header>
         <h1>Schoolify Dashboard</h1>
     </header>
     <main>
         <section id="search-section">
+            <!-- AdSense Top Banner Placeholder -->
+            <div id="ad-banner-top"
+                style="width: 100%; height: 90px; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; border: 1px dashed #ccc;">
+                <span style="color: #888;">Advertisement Space</span>
+            </div>
             <label for="location-input">Enter Suburb or Postcode:</label>
             <input type="text" id="location-input" placeholder="e.g., Craigieburn or 3064">
             <button id="search-button">Search Schools</button>
@@ -43,31 +53,83 @@
                 <select id="level-filter">
                     <option value="">All</option>
                     <option value="Primary">Primary</option>
-                    <option value="Secondary" selected>Secondary</option> 
-                    <option value="Combined">Combined/Other</option> 
+                    <option value="Secondary" selected>Secondary</option>
+                    <option value="Combined">Combined/Other</option>
                 </select>
                 <button id="filter-button">Apply Filters</button>
                 <button id="toggle-advanced-metrics-button" style="margin-left: 10px;">Advanced Metrics</button>
             </div>
-            <div id="advanced-metrics-section" style="display: none; margin-top: 15px; padding: 10px; border: 1px solid #ccc;">
+            <div id="advanced-metrics-section"
+                style="display: none; margin-top: 15px; padding: 10px; border: 1px solid #ccc;">
                 <h4>Customize Metric Weights (0-100)</h4>
                 <div id="advanced-metrics-sliders-container">
                     <!-- Sliders will be dynamically added here by JavaScript -->
                 </div>
                 <button id="apply-weights-button" style="margin-top: 10px;">Apply Custom Weights</button>
-                <button id="reset-weights-button" style="margin-top: 10px; margin-left: 10px;">Reset to Default Weights</button>
+                <button id="reset-weights-button" style="margin-top: 10px; margin-left: 10px;">Reset to Default
+                    Weights</button>
+            </div>
+        </section>
+        <section id="results-section">
+            </div>
+            <label for="location-input">Enter Suburb or Postcode:</label>
+            <input type="text" id="location-input" placeholder="e.g., Craigieburn or 3064">
+            <button id="search-button">Search Schools</button>
+            <div id="filter-section">
+                <label for="rank-slider">Max Rank:</label>
+                <input type="range" id="rank-slider" min="1" max="500" value="500"> <!-- Default to max rank -->
+                <span id="rank-value">500</span> <!-- Display current slider value -->
+                <label for="distance-slider">Max Distance (km):</label>
+                <input type="range" id="distance-slider" min="1" max="50" value="50"> <!-- Max distance set to 50km -->
+                <span id="distance-value">50 km</span> <!-- Display current distance value -->
+                <label for="type-filter">School Type:</label>
+                <select id="type-filter">
+                    <option value="">All</option>
+                    <option value="Public">Public</option>
+                    <option value="Private">Private</option>
+                    <option value="Catholic">Catholic</option>
+                    <option value="Other">Other</option>
+                </select>
+                <label for="level-filter">School Level:</label>
+                <select id="level-filter">
+                    <option value="">All</option>
+                    <option value="Primary">Primary</option>
+                    <option value="Secondary" selected>Secondary</option>
+                    <option value="Combined">Combined/Other</option>
+                </select>
+                <button id="filter-button">Apply Filters</button>
+                <button id="toggle-advanced-metrics-button" style="margin-left: 10px;">Advanced Metrics</button>
+            </div>
+            <div id="advanced-metrics-section"
+                style="display: none; margin-top: 15px; padding: 10px; border: 1px solid #ccc;">
+                <h4>Customize Metric Weights (0-100)</h4>
+                <div id="advanced-metrics-sliders-container">
+                    <!-- Sliders will be dynamically added here by JavaScript -->
+                </div>
+                <button id="apply-weights-button" style="margin-top: 10px;">Apply Custom Weights</button>
+                <button id="reset-weights-button" style="margin-top: 10px; margin-left: 10px;">Reset to Default
+                    Weights</button>
             </div>
         </section>
         <section id="results-section">
             <h2>Top Schools Near You</h2>
-            <button id="compare-button" style="display: none; margin-bottom: 10px;">Compare Selected Schools</button> <!-- Added Compare Button -->
-            <button id="clear-compare-button" style="display: none; margin-bottom: 10px;">Clear Comparison</button> <!-- Added Clear Compare Button -->
+            <button id="compare-button" style="display: none; margin-bottom: 10px;">Compare Selected Schools</button>
+            <!-- Added Compare Button -->
+            <button id="clear-compare-button" style="display: none; margin-bottom: 10px;">Clear Comparison</button>
+            <!-- Added Clear Compare Button -->
             <div id="school-table-container">
                 <!-- School table will be generated here -->
             </div>
             <div id="comparison-container" style="margin-top: 20px;">
                 <!-- Comparison results will be displayed here -->
             </div>
+
+            <!-- AdSense Middle Placeholder -->
+            <div id="ad-banner-middle"
+                style="width: 100%; height: 250px; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center; margin: 20px 0; border: 1px dashed #ccc;">
+                <span style="color: #888;">Advertisement Space</span>
+            </div>
+
             <h2>School Locations Map</h2>
             <div id="map-container" style="height: 400px; width: 100%;"></div> <!-- Map container -->
             <h2>Ranking Trends</h2>
@@ -81,11 +143,18 @@
         </section>
     </main>
     <footer>
-        <p>&copy; 2024 Schoolify</p>
+        <p>&copy; 2024 Schoolify. All rights reserved.</p>
+        <p>
+            <a href="privacy.html">Privacy Policy</a> |
+            <a href="terms.html">Terms of Use</a> |
+            <a href="resources.html">Resources</a> |
+            <a href="mailto:info@ausdais.au">Contact</a>
+        </p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script type="module" src="js/geocode-db.js"></script>
     <script type="module" src="js/geocoding-service.js"></script>
     <script type="module" src="js/script.js"></script>
 </body>
+
 </html>
