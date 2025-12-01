@@ -25,11 +25,11 @@ async function handleApplyCustomWeights() {
 
     try {
         const fallbackActive = await Data.recalculateRankingsWithCustomWeights(customWeights);
-        
+
         // The function returns true if fallback was activated, not if it failed
         console.log('[Events] Rankings recalculated with custom weights. Fallback active:', fallbackActive);
         console.log('[Events] Now re-filtering and updating UI.');
-        
+
         // After recalculating rankings, we need to re-apply existing filters and update the display
         await handleFilter();
     } catch (error) {
@@ -46,9 +46,9 @@ async function handleResetWeights() {
     // After resetting sliders, we should re-apply the default weights to the data
     // and then re-filter and update the UI.
     // Get the default weights (which resetAdvancedMetricSliders sets the UI to, and getAdvancedMetricWeights will now read)
-    const defaultWeights = UI.getAdvancedMetricWeights(); 
+    const defaultWeights = UI.getAdvancedMetricWeights();
     console.log('[Events] Applying default weights after reset:', defaultWeights);
-    
+
     // UI.showLoading();
     const success = await Data.recalculateRankingsWithCustomWeights(defaultWeights); // Recalculate with defaults
     if (success) {
@@ -155,14 +155,14 @@ export async function handleFilter() {
             // A location search is active, use the results of that search
             dataToFilter = Data.getLocationSearchResults();
             console.log(`[Events:handleFilter] Using locationSearchResults (${dataToFilter ? dataToFilter.length : 'null'} schools) as base for filtering because location '${locationValue}' is active.`);
-            
+
             // Debug: Log sample of location search results
             if (dataToFilter && dataToFilter.length > 0) {
-                console.log('[Events:handleFilter] Sample of location search results:', 
+                console.log('[Events:handleFilter] Sample of location search results:',
                     dataToFilter.slice(0, 3).map(s => ({
-                        name: s.name, 
-                        suburb: s.suburb, 
-                        rank: s.rank, 
+                        name: s.name,
+                        suburb: s.suburb,
+                        rank: s.rank,
                         distance: s.distance,
                         vce_data: s.Median_VCE_Score ? 'Yes' : 'No'
                     }))
@@ -172,13 +172,13 @@ export async function handleFilter() {
             // No location search active, use the full dataset
             dataToFilter = Data.getFullSchoolData();
             console.log(`[Events:handleFilter] Using fullSchoolData (${dataToFilter ? dataToFilter.length : 'null'} schools) as base for filtering.`);
-            
+
             // Debug: Log sample of full data
             if (dataToFilter && dataToFilter.length > 0) {
-                console.log('[Events:handleFilter] Sample of full school data:', 
+                console.log('[Events:handleFilter] Sample of full school data:',
                     dataToFilter.slice(0, 3).map(s => ({
-                        name: s.name, 
-                        suburb: s.suburb, 
+                        name: s.name,
+                        suburb: s.suburb,
                         rank: s.rank,
                         vce_data: s.Median_VCE_Score ? 'Yes' : 'No'
                     }))
@@ -191,7 +191,7 @@ export async function handleFilter() {
             console.warn('[Events:handleFilter] dataToFilter is undefined. Defaulting to an empty array to prevent errors.');
             dataToFilter = [];
         }
-        
+
         // Ensure dataToFilter is always an array
         dataToFilter = Array.isArray(dataToFilter) ? dataToFilter : [];
 
@@ -216,7 +216,7 @@ export async function handleFilter() {
 
         const filteredSchools = Data.filterData(dataToFilter, rankLimit, typeFilter, effectiveDistanceLimit, levelFilter);
         console.log(`[Events:handleFilter] filterData returned ${filteredSchools ? filteredSchools.length : 'null'} schools.`);
-        
+
         // Debug: Check for schools with specific names after filtering
         debugSchoolNames.forEach(name => {
             const found = filteredSchools.filter(s => s.name && s.name.includes(name));
@@ -225,7 +225,7 @@ export async function handleFilter() {
                 console.log('[Events:handleFilter] Sample match after filtering:', found[0]);
             }
         });
-        
+
         Data.setCurrentDisplayedData(filteredSchools); // Update the global state of displayed data
 
         // Update UI elements with the filtered data
@@ -274,28 +274,6 @@ export function setupEventListeners() {
     // Search functionality
     // Advanced Metrics functionality
     if (DOM.toggleAdvancedMetricsButton) {
-        DOM.toggleAdvancedMetricsButton.addEventListener('click', handleToggleAdvancedMetrics);
-    } else {
-        console.error('[Events] Toggle Advanced Metrics button not found in DOM.');
-    }
-
-    if (DOM.applyWeightsButton) {
-        DOM.applyWeightsButton.addEventListener('click', handleApplyCustomWeights);
-    } else {
-        console.error('[Events] Apply Weights button not found in DOM.');
-    }
-
-    if (DOM.resetWeightsButton) {
-        DOM.resetWeightsButton.addEventListener('click', handleResetWeights);
-    } else {
-        console.error('[Events] Reset Weights button not found in DOM.');
-    }
-
-    // Search functionality
-    if (DOM.searchButton) {
-        DOM.searchButton.addEventListener('click', handleSearch);
-    } else {
-        console.error('[Events] Search button not found in DOM.');
     }
     if (DOM.locationInput) {
         DOM.locationInput.addEventListener('keypress', (event) => {

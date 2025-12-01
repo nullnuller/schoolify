@@ -63,14 +63,18 @@ export function getIsFallbackRankingActive() {
     return isFallbackRankingActive;
 }
 
+export function getSchoolById(id) {
+    return fullSchoolData.find(school => school.id == id);
+}
+
 // Function to fetch all school data initially
 export async function fetchInitialData() {
     try {
         console.log('[Data] Starting initial data fetch...');
-        
+
         // Load VCE rankings data first
         await loadVceRankingsData();
-        
+
         const response = await fetch('./data/school_data_final.json');
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
@@ -122,7 +126,7 @@ export async function fetchInitialData() {
             'Completion_Rate': 10,
             'Tertiary_Application_Rate': 10
         };
-        
+
         await recalculateRankingsWithCustomWeights(initialDefaultWeights);
 
         console.log('[Data] Initial school data processed and ranked:', fullSchoolData.length, 'schools');
@@ -151,14 +155,14 @@ export async function fetchAndDisplayResults(location) {
         console.log(`[Data] Geocoded ${location} to:`, coords);
 
         const baseDataForDistanceCalc = fullSchoolData; // Use the globally ranked fullSchoolData
-        
+
         // Debug: Check for specific schools before distance calculation
         const debugSchoolNames = ['Sirius College', 'Sirius College - Meadow Fair', 'Sirius College - Eastmeadows'];
         debugSchoolNames.forEach(name => {
             const found = baseDataForDistanceCalc.filter(s => s.name && s.name.includes(name));
             console.log(`[Data:fetchAndDisplayResults] Before distance calc: Found ${found.length} schools matching "${name}"`);
             if (found.length > 0) {
-                console.log(`[Data:fetchAndDisplayResults] Sample school details:`, 
+                console.log(`[Data:fetchAndDisplayResults] Sample school details:`,
                     found.map(s => ({
                         name: s.name,
                         latitude: s.latitude,
@@ -190,7 +194,7 @@ export async function fetchAndDisplayResults(location) {
             const found = schoolsWithDistances.filter(s => s.name && s.name.includes(name));
             console.log(`[Data:fetchAndDisplayResults] After distance calc: Found ${found.length} schools matching "${name}"`);
             if (found.length > 0) {
-                console.log(`[Data:fetchAndDisplayResults] Sample school distances:`, 
+                console.log(`[Data:fetchAndDisplayResults] Sample school distances:`,
                     found.map(s => ({
                         name: s.name,
                         distance: s.distance,
@@ -202,34 +206,34 @@ export async function fetchAndDisplayResults(location) {
 
         // NEW CODE: Deduplicate schools by keeping only the most recent entry for each unique school
         const uniqueSchools = {};
-        
+
         // First pass: Group schools by a unique identifier
         schoolsWithDistances.forEach(school => {
             // Create a unique key for each school (using ID if available, otherwise name+suburb)
             const schoolKey = school.id || `${school.name}-${school.suburb}`;
-            
+
             // If this is the first time we're seeing this school, or if this entry has a lower rank
             // (assuming lower rank = more recent/better data)
-            if (!uniqueSchools[schoolKey] || 
-                (typeof school.rank === 'number' && 
-                 typeof uniqueSchools[schoolKey].rank === 'number' && 
-                 school.rank < uniqueSchools[schoolKey].rank)) {
-                
+            if (!uniqueSchools[schoolKey] ||
+                (typeof school.rank === 'number' &&
+                    typeof uniqueSchools[schoolKey].rank === 'number' &&
+                    school.rank < uniqueSchools[schoolKey].rank)) {
+
                 uniqueSchools[schoolKey] = school;
             }
         });
-        
+
         // Convert back to array
         const deduplicatedSchools = Object.values(uniqueSchools);
-        
+
         console.log(`[Data] Deduplicated schools: ${schoolsWithDistances.length} → ${deduplicatedSchools.length}`);
-        
+
         // Debug: Check for specific schools after deduplication
         debugSchoolNames.forEach(name => {
             const found = deduplicatedSchools.filter(s => s.name && s.name.includes(name));
             console.log(`[Data:fetchAndDisplayResults] After deduplication: Found ${found.length} schools matching "${name}"`);
             if (found.length > 0) {
-                console.log(`[Data:fetchAndDisplayResults] Deduplicated school data:`, 
+                console.log(`[Data:fetchAndDisplayResults] Deduplicated school data:`,
                     found.map(s => ({
                         name: s.name,
                         rank: s.rank,
@@ -253,14 +257,14 @@ export async function fetchAndDisplayResults(location) {
 // Function to filter data
 export function filterData(schoolsToFilter, rankLimit, typeFilter, distanceLimit, levelFilter) {
     console.log(`[Data:filterData] Starting filter. Input schools: ${schoolsToFilter.length}. Rank <= ${rankLimit}, Type: ${typeFilter || 'All'}, Distance <= ${distanceLimit} km, Level: ${levelFilter || 'All'}`);
-    
+
     // Debug: Check for specific schools before filtering
     const debugSchoolNames = ['Sirius College', 'Sirius College - Meadow Fair', 'Sirius College - Eastmeadows'];
     debugSchoolNames.forEach(name => {
         const found = schoolsToFilter.filter(s => s.name && s.name.includes(name));
         console.log(`[Data:filterData] Before filtering: Found ${found.length} schools matching "${name}"`);
         if (found.length > 0) {
-            console.log(`[Data:filterData] Sample match details:`, 
+            console.log(`[Data:filterData] Sample match details:`,
                 found.map(s => ({
                     name: s.name,
                     rank: s.rank,
@@ -272,7 +276,7 @@ export function filterData(schoolsToFilter, rankLimit, typeFilter, distanceLimit
             );
         }
     });
-    
+
     let filtered = [...schoolsToFilter]; // Work on a copy
 
     // Apply rank filter
@@ -292,15 +296,15 @@ export function filterData(schoolsToFilter, rankLimit, typeFilter, distanceLimit
             }
         });
         console.log(`[Data:filterData] After rank filter (Limit: ${rankLimit}, Fallback: ${getIsFallbackRankingActive()}): ${filtered.length} schools. Removed: ${beforeCount - filtered.length}`);
-        
+
         // Debug: Check which schools with VCE data were filtered out by rank
         if (beforeCount > filtered.length) {
             const removedSchools = schoolsToFilter.filter(s => !filtered.includes(s) && s.Median_VCE_Score);
             if (removedSchools.length > 0) {
-                console.log(`[Data:filterData] ${removedSchools.length} schools with VCE data were filtered out by rank limit:`, 
+                console.log(`[Data:filterData] ${removedSchools.length} schools with VCE data were filtered out by rank limit:`,
                     removedSchools.slice(0, 5).map(s => ({
-                        name: s.name, 
-                        rank: s.rank, 
+                        name: s.name,
+                        rank: s.rank,
                         median_vce: s.Median_VCE_Score
                     }))
                 );
@@ -342,7 +346,7 @@ export function filterData(schoolsToFilter, rankLimit, typeFilter, distanceLimit
         const found = filtered.filter(s => s.name && s.name.includes(name));
         console.log(`[Data:filterData] After all filtering: Found ${found.length} schools matching "${name}"`);
         if (found.length > 0) {
-            console.log(`[Data:filterData] Sample match details after filtering:`, 
+            console.log(`[Data:filterData] Sample match details after filtering:`,
                 found.map(s => ({
                     name: s.name,
                     rank: s.rank,
@@ -414,8 +418,8 @@ export function extractTrendData(schools) {
     const schoolsWithHistory = schools
         .filter(school => {
             const normalizedName = normalizeSchoolName(school.name);
-            return schoolHistoricalData[normalizedName] && 
-                   schoolHistoricalData[normalizedName].length > 1;
+            return schoolHistoricalData[normalizedName] &&
+                schoolHistoricalData[normalizedName].length > 1;
         })
         .sort((a, b) => {
             const rankA = a.rank ? parseInt(a.rank) : Infinity;
@@ -423,29 +427,29 @@ export function extractTrendData(schools) {
             return rankA - rankB;
         })
         .slice(0, 5);
-    
+
     if (schoolsWithHistory.length > 0) {
         // Determine the years to display (from the first school's history)
         const firstSchoolName = normalizeSchoolName(schoolsWithHistory[0].name);
         const firstSchoolHistory = schoolHistoricalData[firstSchoolName] || [];
-        
+
         // Get up to 5 most recent years
         const years = firstSchoolHistory
             .map(entry => entry.year)
             .sort((a, b) => parseInt(b) - parseInt(a))
             .slice(0, 5)
             .reverse();
-        
+
         trendData.rankTrends.labels = years;
-        
+
         // Add datasets for each school
         schoolsWithHistory.forEach((school, index) => {
             const normalizedName = normalizeSchoolName(school.name);
             const history = schoolHistoricalData[normalizedName] || [];
-            
+
             // Sort history by year
             history.sort((a, b) => parseInt(a.year) - parseInt(b.year));
-            
+
             // Create a dataset for this school
             const hue = (index * 137.5) % 360;
             const dataset = {
@@ -457,13 +461,13 @@ export function extractTrendData(schools) {
                 tension: 0.1,
                 fill: false
             };
-            
+
             // Fill in data for each year
             years.forEach(year => {
                 const yearData = history.find(entry => entry.year === year);
                 dataset.data.push(yearData ? yearData.rank : null);
             });
-            
+
             trendData.rankTrends.datasets.push(dataset);
         });
     }
@@ -519,19 +523,19 @@ export function calculateStatistics(schools) {
 // Add this helper function to normalize school names for matching
 function normalizeSchoolName(name) {
     if (!name) return '';
-    
+
     // Convert to lowercase
     let normalized = name.toLowerCase();
-    
+
     // Remove common suffixes
     normalized = normalized.replace(/ campus$/, '');
-    
+
     // Replace variations in campus indicators
     normalized = normalized.replace(/ - /, ' ');
-    
+
     // Remove extra spaces
     normalized = normalized.replace(/\s+/g, ' ').trim();
-    
+
     return normalized;
 }
 
@@ -546,25 +550,25 @@ export async function loadVceRankingsData() {
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
         }
-        
+
         const csvText = await response.text();
         const rows = csvText.split('\n');
         const headers = rows[0].split(',');
-        
+
         // Create a map of normalized school names to their VCE data
         for (let i = 1; i < rows.length; i++) {
             const values = rows[i].split(',');
             if (values.length < headers.length) continue;
-            
+
             const schoolData = {};
             for (let j = 0; j < headers.length; j++) {
                 schoolData[headers[j]] = values[j];
             }
-            
+
             const schoolName = schoolData.School;
             const normalizedName = normalizeSchoolName(schoolName);
             const year = schoolData.Year;
-            
+
             // Store data for the most recent year in vceDataByNormalizedName
             if (year === '2024') {
                 vceRankingsData[normalizedName] = {
@@ -575,16 +579,16 @@ export async function loadVceRankingsData() {
                     rank: parseInt(schoolData.Rank),
                     year: year
                 };
-                
+
                 // Also store in vceDataByNormalizedName for consistency
                 vceDataByNormalizedName[normalizedName] = vceRankingsData[normalizedName];
             }
-            
+
             // Store historical data for all years
             if (!schoolHistoricalData[normalizedName]) {
                 schoolHistoricalData[normalizedName] = [];
             }
-            
+
             schoolHistoricalData[normalizedName].push({
                 year: year,
                 rank: parseInt(schoolData.Rank),
@@ -592,15 +596,15 @@ export async function loadVceRankingsData() {
                 Pct_Scores_40_Plus: parseFloat(schoolData.Pct_Scores_40_Plus)
             });
         }
-        
+
         // Sort historical data by year (newest first)
         for (const school in schoolHistoricalData) {
             schoolHistoricalData[school].sort((a, b) => parseInt(b.year) - parseInt(a.year));
         }
-        
+
         console.log(`[Data] Loaded VCE rankings data for ${Object.keys(vceRankingsData).length} schools`);
         console.log(`[Data] Loaded historical data for ${Object.keys(schoolHistoricalData).length} schools`);
-        
+
         // Debug: Check if specific schools are in the rankings data
         ['sirius college eastmeadows', 'sirius college meadow fair'].forEach(name => {
             console.log(`[Data] VCE data for "${name}": ${vceDataByNormalizedName[name] ? 'Found' : 'Not found'}`);
@@ -608,7 +612,7 @@ export async function loadVceRankingsData() {
                 console.log(`[Data] Historical data for "${name}": ${schoolHistoricalData[name].length} years`);
             }
         });
-        
+
         return true;
     } catch (error) {
         console.error('Error loading VCE rankings data:', error);
@@ -630,32 +634,32 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
 
     const schoolsForVceRanking = [];
     const schoolsForAlphabeticalRank = []; // Schools that don't qualify for VCE ranking
-    
+
     // Add debugging for specific schools
     const debugSchools = ['Sirius College'];
-    
+
     // First pass: collect VCE data from schools that have it
     originalSchoolMetrics.forEach(school => {
         // Try to find VCE data using normalized name
         const normalizedName = normalizeSchoolName(school.name);
         const matchedVceData = vceRankingsData[normalizedName];
-        
+
         // If we found matching VCE data but the original school doesn't have it, use the matched data
-        if (matchedVceData && 
+        if (matchedVceData &&
             (!school.Median_VCE_Score || !school.Pct_Scores_40_Plus)) {
-            
+
             console.log(`[Data] Found VCE data match for "${school.name}" using normalized name "${normalizedName}"`);
-            
+
             // Create a copy with the VCE data
             const schoolCopy = { ...school };
-            
+
             // Copy the VCE data to the school
             schoolCopy.Median_VCE_Score = matchedVceData.Median_VCE_Score;
             schoolCopy.Pct_Scores_40_Plus = matchedVceData.Pct_Scores_40_Plus;
             schoolCopy.Completion_Rate = matchedVceData.Completion_Rate || schoolCopy.Completion_Rate;
             schoolCopy.Tertiary_Application_Rate = matchedVceData.Tertiary_Application_Rate || schoolCopy.Tertiary_Application_Rate;
             schoolCopy.rank = matchedVceData.rank;
-            
+
             // Debug specific schools
             if (debugSchools.some(name => schoolCopy.name && schoolCopy.name.includes(name))) {
                 console.log(`[Data] Debug for ${schoolCopy.name}:`, {
@@ -668,11 +672,11 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
                     rank: schoolCopy.rank
                 });
             }
-            
+
             // Check for presence of primary VCE metrics needed for CWAS
             const hasMedianVCE = schoolCopy.Median_VCE_Score !== null && schoolCopy.Median_VCE_Score !== undefined && String(schoolCopy.Median_VCE_Score).trim() !== "";
             const hasPct40Plus = schoolCopy.Pct_Scores_40_Plus !== null && schoolCopy.Pct_Scores_40_Plus !== undefined && String(schoolCopy.Pct_Scores_40_Plus).trim() !== "";
-            
+
             if (hasMedianVCE && hasPct40Plus) {
                 schoolsForVceRanking.push(schoolCopy);
             } else {
@@ -681,11 +685,11 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
         } else {
             // Use original school data
             const schoolCopy = { ...school };
-            
+
             // Check for presence of primary VCE metrics needed for CWAS
             const hasMedianVCE = schoolCopy.Median_VCE_Score !== null && schoolCopy.Median_VCE_Score !== undefined && String(schoolCopy.Median_VCE_Score).trim() !== "";
             const hasPct40Plus = schoolCopy.Pct_Scores_40_Plus !== null && schoolCopy.Pct_Scores_40_Plus !== undefined && String(schoolCopy.Pct_Scores_40_Plus).trim() !== "";
-            
+
             // Debug specific schools
             if (debugSchools.some(name => schoolCopy.name && schoolCopy.name.includes(name))) {
                 console.log(`[Data] Debug for ${schoolCopy.name}:`, {
@@ -700,7 +704,7 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
                     rank: schoolCopy.rank
                 });
             }
-            
+
             if (hasMedianVCE && hasPct40Plus) {
                 schoolsForVceRanking.push(schoolCopy);
             } else {
@@ -708,21 +712,21 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
             }
         }
     });
-    
+
     // Second pass: process all schools, using VCE data from normalized names if available
     originalSchoolMetrics.forEach(school => {
         const schoolCopy = JSON.parse(JSON.stringify(school)); // Deep copy
-        
+
         // Try to find VCE data using normalized name
         const normalizedName = normalizeSchoolName(schoolCopy.name);
         const matchedVceData = vceDataByNormalizedName[normalizedName];
-        
+
         // If we found matching VCE data but the original school doesn't have it, use the matched data
-        if (matchedVceData && 
+        if (matchedVceData &&
             (!schoolCopy.Median_VCE_Score || !schoolCopy.Pct_Scores_40_Plus)) {
-            
+
             console.log(`[Data] Found VCE data match for "${schoolCopy.name}" using normalized name "${normalizedName}"`);
-            
+
             // Copy the VCE data to the school
             schoolCopy.Median_VCE_Score = matchedVceData.Median_VCE_Score;
             schoolCopy.Pct_Scores_40_Plus = matchedVceData.Pct_Scores_40_Plus;
@@ -730,7 +734,7 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
             schoolCopy.Tertiary_Application_Rate = matchedVceData.Tertiary_Application_Rate || schoolCopy.Tertiary_Application_Rate;
             schoolCopy.rank = matchedVceData.rank;
         }
-        
+
         // Check for presence of primary VCE metrics needed for CWAS
         const hasMedianVCE = schoolCopy.Median_VCE_Score !== null && schoolCopy.Median_VCE_Score !== undefined && String(schoolCopy.Median_VCE_Score).trim() !== "";
         const hasPct40Plus = schoolCopy.Pct_Scores_40_Plus !== null && schoolCopy.Pct_Scores_40_Plus !== undefined && String(schoolCopy.Pct_Scores_40_Plus).trim() !== "";
@@ -756,7 +760,7 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
             schoolsForAlphabeticalRank.push(schoolCopy);
         }
     });
-    
+
     console.log(`[Data] VCE Data Check: ${schoolsForVceRanking.length} schools have both primary VCE metrics. ${schoolsForAlphabeticalRank.length} schools are missing one or both.`);
 
     // Determine if fallback ranking should be active globally
@@ -804,7 +808,7 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
         // Normalize CWAS if only partial weights were used (e.g. a metric was null but others were present)
         // This ensures the score is scaled as if it was out of 100.
         if (totalWeightUsed > 0 && totalWeightUsed < 1) {
-             // school.cwas = cwas / totalWeightUsed; // Scales score as if total weight was 1 (or 100%)
+            // school.cwas = cwas / totalWeightUsed; // Scales score as if total weight was 1 (or 100%)
         }
         school.cwas = cwas; // Store raw CWAS
         return school;
@@ -842,7 +846,7 @@ export async function recalculateRankingsWithCustomWeights(customWeights) {
             school.rank = index + 1;
         });
     } else { // No valid CWAS scores to normalize, treat all as unrankable by VCE
-         rankedVceSchools.forEach(school => {
+        rankedVceSchools.forEach(school => {
             school.normalized_cwas = null;
             school.rank = "N/A (No VCE Data)";
         });
@@ -905,12 +909,12 @@ export function sortData(schools, column, direction) {
         if (column === 'distance') {
             valA = (valA === null || valA === Infinity) ? Infinity : parseFloat(valA);
             valB = (valB === null || valB === Infinity) ? Infinity : parseFloat(valB);
-             if (valA === Infinity && valB === Infinity) return 0;
-             if (valA === Infinity) return 1; // Infinity (no distance) sorts last
-             if (valB === Infinity) return -1;
+            if (valA === Infinity && valB === Infinity) return 0;
+            if (valA === Infinity) return 1; // Infinity (no distance) sorts last
+            if (valB === Infinity) return -1;
             return direction === 'asc' ? valA - valB : valB - valA;
         }
-        
+
         // Handle other VCE metrics which might be null
         if (RANKING_METRICS_KEYS.includes(column) || column === 'cwas' || column === 'normalized_cwas') {
             valA = (valA === null || valA === undefined || String(valA).trim() === "") ? (direction === 'asc' ? Infinity : -Infinity) : parseFloat(valA);
@@ -942,22 +946,22 @@ export function sortData(schools, column, direction) {
 export function getApproximateCoordsForLocation(location) {
     console.log(`[Data] Looking for approximate coordinates for: ${location}`);
     if (!location || !fullSchoolData || fullSchoolData.length === 0) return null;
-    
+
     const locationLower = location.toLowerCase().trim();
-    
+
     // Try to find schools in the given location
     const schoolsInLocation = fullSchoolData.filter(school => {
         const suburb = (school.suburb_name || '').toLowerCase();
         const postcode = String(school.suburb || '').toLowerCase();
         return suburb === locationLower || postcode === locationLower;
     });
-    
+
     if (schoolsInLocation.length > 0) {
         // Find the first school with valid coordinates
-        const schoolWithCoords = schoolsInLocation.find(s => 
-            s.latitude != null && s.longitude != null && 
+        const schoolWithCoords = schoolsInLocation.find(s =>
+            s.latitude != null && s.longitude != null &&
             !isNaN(s.latitude) && !isNaN(s.longitude));
-        
+
         if (schoolWithCoords) {
             return {
                 lat: schoolWithCoords.latitude,
@@ -965,7 +969,7 @@ export function getApproximateCoordsForLocation(location) {
             };
         }
     }
-    
+
     return null;
 }
 
@@ -977,27 +981,27 @@ export function getApproximateCoordsForLocation(location) {
 export function getFlexibleCoordsForLocation(location) {
     console.log(`[Data] Looking for flexible match coordinates for: ${location}`);
     if (!location || !fullSchoolData || fullSchoolData.length === 0) return null;
-    
+
     const locationLower = location.toLowerCase().trim();
-    
+
     // Try partial matching
     const schoolsWithPartialMatch = fullSchoolData.filter(school => {
         const suburb = (school.suburb_name || '').toLowerCase();
         const postcode = String(school.suburb || '').toLowerCase();
         const name = (school.name || '').toLowerCase();
-        
-        return suburb.includes(locationLower) || 
-               locationLower.includes(suburb) ||
-               postcode.includes(locationLower) ||
-               name.includes(locationLower);
+
+        return suburb.includes(locationLower) ||
+            locationLower.includes(suburb) ||
+            postcode.includes(locationLower) ||
+            name.includes(locationLower);
     });
-    
+
     if (schoolsWithPartialMatch.length > 0) {
         // Find the first school with valid coordinates
-        const schoolWithCoords = schoolsWithPartialMatch.find(s => 
-            s.latitude != null && s.longitude != null && 
+        const schoolWithCoords = schoolsWithPartialMatch.find(s =>
+            s.latitude != null && s.longitude != null &&
             !isNaN(s.latitude) && !isNaN(s.longitude));
-        
+
         if (schoolWithCoords) {
             return {
                 lat: schoolWithCoords.latitude,
@@ -1005,7 +1009,7 @@ export function getFlexibleCoordsForLocation(location) {
             };
         }
     }
-    
+
     return null;
 }
 
@@ -1044,26 +1048,26 @@ export function findSchoolsByName(query, schools = fullSchoolData, options = {})
     }
 
     console.log(`[Data:findSchoolsByName] Searching for "${normalizedQuery}" in ${schools.length} schools`);
-    
+
     // Debug: Log first 5 schools to verify data structure
     if (debugMode && schools.length > 0) {
-        console.log('[Data:findSchoolsByName] Sample school data structure:', 
-            schools.slice(0, 5).map(s => ({name: s.name, suburb: s.suburb, type: s.type})));
+        console.log('[Data:findSchoolsByName] Sample school data structure:',
+            schools.slice(0, 5).map(s => ({ name: s.name, suburb: s.suburb, type: s.type })));
     }
 
     // Results container with scoring
     const results = [];
-    
+
     // Stage 1: Exact matching (case-insensitive)
-    const exactMatches = schools.filter(school => 
+    const exactMatches = schools.filter(school =>
         school.name && school.name.toLowerCase() === normalizedQuery
     );
-    
+
     if (debugMode) {
-        console.log(`[Data:findSchoolsByName] Exact matches (${exactMatches.length}):`, 
+        console.log(`[Data:findSchoolsByName] Exact matches (${exactMatches.length}):`,
             exactMatches.map(s => s.name));
     }
-    
+
     exactMatches.forEach(school => {
         results.push({
             school,
@@ -1079,23 +1083,23 @@ export function findSchoolsByName(query, schools = fullSchoolData, options = {})
     }
 
     // Stage 2: Partial matching (contains)
-    const partialMatches = schools.filter(school => 
-        school.name && 
+    const partialMatches = schools.filter(school =>
+        school.name &&
         school.name.toLowerCase().includes(normalizedQuery) &&
         !exactMatches.includes(school) // Exclude exact matches
     );
-    
+
     if (debugMode) {
-        console.log(`[Data:findSchoolsByName] Partial matches (${partialMatches.length}):`, 
+        console.log(`[Data:findSchoolsByName] Partial matches (${partialMatches.length}):`,
             partialMatches.map(s => s.name));
     }
-    
+
     partialMatches.forEach(school => {
         const nameLength = school.name.length;
         const queryLength = normalizedQuery.length;
         // Score based on how much of the school name is matched
         const score = 0.9 * (queryLength / nameLength);
-        
+
         results.push({
             school,
             score,
@@ -1104,25 +1108,25 @@ export function findSchoolsByName(query, schools = fullSchoolData, options = {})
     });
 
     // Stage 3: Campus/Branch matching - specifically for multi-campus schools
-    const campusMatches = schools.filter(school => 
-        school.name && 
+    const campusMatches = schools.filter(school =>
+        school.name &&
         !exactMatches.includes(school) &&
         !partialMatches.includes(school) &&
         (
             // Check if query is part of a campus name (e.g. "Sirius" matches "Sirius College - Meadow Fair")
-            (school.name.toLowerCase().includes(' - ') && 
-             school.name.toLowerCase().split(' - ')[0].includes(normalizedQuery)) ||
+            (school.name.toLowerCase().includes(' - ') &&
+                school.name.toLowerCase().split(' - ')[0].includes(normalizedQuery)) ||
             // Or if query includes campus (e.g. "Meadow Fair" matches "Sirius College - Meadow Fair")
-            (school.name.toLowerCase().includes(' - ') && 
-             school.name.toLowerCase().split(' - ')[1].includes(normalizedQuery))
+            (school.name.toLowerCase().includes(' - ') &&
+                school.name.toLowerCase().split(' - ')[1].includes(normalizedQuery))
         )
     );
-    
+
     if (debugMode) {
-        console.log(`[Data:findSchoolsByName] Campus matches (${campusMatches.length}):`, 
+        console.log(`[Data:findSchoolsByName] Campus matches (${campusMatches.length}):`,
             campusMatches.map(s => s.name));
     }
-    
+
     campusMatches.forEach(school => {
         results.push({
             school,
@@ -1133,26 +1137,26 @@ export function findSchoolsByName(query, schools = fullSchoolData, options = {})
 
     // Stage 4: Levenshtein distance for fuzzy matching
     if (results.length < maxResults) {
-        const remainingSchools = schools.filter(school => 
-            !exactMatches.includes(school) && 
+        const remainingSchools = schools.filter(school =>
+            !exactMatches.includes(school) &&
             !partialMatches.includes(school) &&
             !campusMatches.includes(school)
         );
-        
+
         // Debug: Log how many schools we're checking with Levenshtein
         if (debugMode) {
             console.log(`[Data:findSchoolsByName] Checking ${remainingSchools.length} remaining schools with Levenshtein distance`);
         }
-        
+
         let fuzzyMatchCount = 0;
         for (const school of remainingSchools) {
             if (!school.name) continue;
-            
+
             const schoolName = school.name.toLowerCase();
             const distance = levenshteinDistance(normalizedQuery, schoolName);
             const maxLength = Math.max(normalizedQuery.length, schoolName.length);
             const score = 1 - (distance / maxLength); // Normalize to 0-1 range
-            
+
             if (score >= threshold) {
                 results.push({
                     school,
@@ -1160,17 +1164,17 @@ export function findSchoolsByName(query, schools = fullSchoolData, options = {})
                     matchType: 'levenshtein'
                 });
                 fuzzyMatchCount++;
-                
+
                 // Debug: Log each fuzzy match that passes the threshold
                 if (debugMode) {
                     console.log(`[Data:findSchoolsByName] Fuzzy match: "${schoolName}" with score ${score.toFixed(2)}`);
                 }
             }
-            
+
             // Early exit if we have enough results
             if (results.length >= maxResults * 2) break; // Get more than needed for sorting
         }
-        
+
         if (debugMode) {
             console.log(`[Data:findSchoolsByName] Found ${fuzzyMatchCount} fuzzy matches above threshold ${threshold}`);
         }
@@ -1178,17 +1182,17 @@ export function findSchoolsByName(query, schools = fullSchoolData, options = {})
 
     // Sort results by score (descending)
     results.sort((a, b) => b.score - a.score);
-    
+
     // Debug: Log all matches with their scores before returning
     if (debugMode) {
-        console.log('[Data:findSchoolsByName] All matches with scores:', 
-            results.map(r => ({name: r.school.name, score: r.score.toFixed(2), type: r.matchType})));
+        console.log('[Data:findSchoolsByName] All matches with scores:',
+            results.map(r => ({ name: r.school.name, score: r.score.toFixed(2), type: r.matchType })));
     }
-    
+
     // Return the top results (schools only, not the scoring details)
     const topResults = results.slice(0, maxResults).map(r => r.school);
     console.log(`[Data:findSchoolsByName] Returning top ${topResults.length} schools matching "${normalizedQuery}"`);
-    
+
     return topResults;
 }
 

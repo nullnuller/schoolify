@@ -3,8 +3,8 @@
 // e.g., <script type="module" src="script.js"></script>
 
 import { fetchInitialData } from '../js/data.js';
-import { setupEventListeners, handleFilter } from '../js/events.js'; // Import handleFilter from events.js
-import { setInitialState, displaySchoolTable, displayTrendCharts, displayStatistics, updateRankValueDisplay, initializeMap } from '../js/ui.js';
+import { setupEventListeners, handleFilter } from '../js/events.js';
+import { setInitialState, displaySchoolTable, displayTrendCharts, displayStatistics, updateRankValueDisplay, initializeMap, populateAdvancedMetricSliders } from '../js/ui.js';
 import * as DOM from '../js/dom.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -13,6 +13,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
         // Set the initial state of the UI elements
         setInitialState();
+
+        // Initialize Advanced Metrics sliders
+        populateAdvancedMetricSliders();
 
         // Initialize the Leaflet map
         initializeMap();

@@ -1,6 +1,8 @@
 import os
 import json
 import shutil
+import csv
+import re
 from datetime import datetime
 
 # File paths
@@ -36,6 +38,95 @@ def backup_existing_files():
                 print(f"Created backup: {backup_path}")
             except Exception as e:
                 print(f"Error creating backup of {file_path}: {e}")
+
+def normalize_school_name(name):
+    """Normalize school name for matching."""
+    if not name:
+        return ''
+    # Convert to lowercase
+    normalized = name.lower()
+    # Remove common suffixes
+    normalized = re.sub(r'\s+campus$', '', normalized)
+    # Replace variations in campus indicators
+    normalized = normalized.replace(' - ', ' ')
+    # Remove extra spaces
+    normalized = re.sub(r'\s+', ' ', normalized).strip()
+    return normalized
+
+def merge_rankings_data():
+    """Merge rankings data from CSV into the main JSON database."""
+    rankings_file = os.path.join(DATA_DIR, "processed_rankings.csv")
+    
+    if not os.path.exists(rankings_file):
+        print(f"Rankings file not found at {rankings_file}")
+        return False
+        
+    if not os.path.exists(EXISTING_SCHOOL_DATA):
+        print(f"Existing school data not found at {EXISTING_SCHOOL_DATA}")
+        return False
+
+    print(f"Loading rankings from {rankings_file}...")
+    
+    # Load rankings data
+    rankings_data = {}
+    try:
+        with open(rankings_file, 'r', encoding='utf-8') as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                # Only process if we have a valid rank and it's the latest year (2024)
+                # The CSV contains multiple years, we want to update the main record with the latest
+                if row.get('Year') == '2024':
+                    name = row.get('School')
+                    if name:
+                        normalized_name = normalize_school_name(name)
+                        rankings_data[normalized_name] = row
+    except Exception as e:
+        print(f"Error reading rankings CSV: {e}")
+        return False
+
+    print(f"Loaded rankings for {len(rankings_data)} schools (Year 2024).")
+
+    # Load existing school data
+    try:
+        with open(EXISTING_SCHOOL_DATA, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+            schools = data.get('schools', [])
+    except Exception as e:
+        print(f"Error loading existing school data: {e}")
+        return False
+
+    updated_count = 0
+    
+    for school in schools:
+        school_name = school.get('name')
+        if not school_name:
+            continue
+            
+        normalized_name = normalize_school_name(school_name)
+        
+        if normalized_name in rankings_data:
+            ranking_info = rankings_data[normalized_name]
+            
+            # Update fields
+            school['Median_VCE_Score'] = float(ranking_info['Median_VCE_Score']) if ranking_info.get('Median_VCE_Score') else None
+            school['Pct_Scores_40_Plus'] = float(ranking_info['Pct_Scores_40_Plus']) if ranking_info.get('Pct_Scores_40_Plus') else None
+            school['Completion_Rate'] = float(ranking_info['Completion_Rate']) if ranking_info.get('Completion_Rate') else None
+            school['Tertiary_Application_Rate'] = float(ranking_info['Tertiary_Application_Rate']) if ranking_info.get('Tertiary_Application_Rate') else None
+            school['rank'] = int(float(ranking_info['Rank'])) if ranking_info.get('Rank') else None
+            school['score_2023'] = float(ranking_info['Weighted_Score']) if ranking_info.get('Weighted_Score') else None # Mapping Weighted_Score to score_2023 for now as generic score
+            
+            updated_count += 1
+
+    # Save updated data
+    try:
+        with open(EXISTING_SCHOOL_DATA, 'w', encoding='utf-8') as f:
+            json.dump(data, f, indent=4, ensure_ascii=False)
+        print(f"Successfully merged rankings into school database.")
+        print(f" - {updated_count} schools updated with ranking data.")
+        return True
+    except Exception as e:
+        print(f"Error saving updated school data: {e}")
+        return False
 
 def update_school_database():
     """Update the existing school database with comprehensive data."""
@@ -140,6 +231,11 @@ def update_geocode_database():
         print("Please ensure it's generated (e.g., by comprehensive_scraper.py or similar) and named correctly before running this update script.")
         return False
     
+    # Check if source and destination are the same file
+    if os.path.abspath(SOURCE_GEOCODE_FROM_DATA_DIR) == os.path.abspath(TARGET_GEOCODE_IN_JS_DIR):
+        print(f"Skipping geocode update: Source and destination are the same file ({SOURCE_GEOCODE_FROM_DATA_DIR}).")
+        return True
+
     try:
         shutil.copy2(SOURCE_GEOCODE_FROM_DATA_DIR, TARGET_GEOCODE_IN_JS_DIR)
         print(f"Successfully updated geocode database by copying '{SOURCE_GEOCODE_FROM_DATA_DIR}' to '{TARGET_GEOCODE_IN_JS_DIR}'")
@@ -161,6 +257,10 @@ def main():
     # Update school database
     print("\nUpdating school database...")
     update_school_database()
+
+    # Merge rankings data
+    print("\nMerging rankings data...")
+    merge_rankings_data()
     
     # Update geocode database
     print("\nUpdating geocode database...")
